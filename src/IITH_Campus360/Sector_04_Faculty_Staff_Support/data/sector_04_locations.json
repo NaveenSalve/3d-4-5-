@@ -1,0 +1,23 @@
+{
+  "sector": "Sector 04 — Faculty, Staff & Support Facilities",
+  "origin": { "lat": 17.5949, "lon": 78.1230 },
+  "locations": [
+    { "id": "IGH-RECEP", "buildingId": "IITH-SUP-IGH-001", "name": "International Guest House — Main Reception", "floor": "Ground", "zone": "IGH" },
+    { "id": "IGH-COURT", "buildingId": "IITH-SUP-IGH-001", "name": "IGH Central Tri-Courtyard Garden", "floor": "Ground", "zone": "IGH" },
+    { "id": "CCE-OFFICE", "buildingId": "IITH-SUP-CCE-001", "name": "CCE Office (Block E, Ground Floor)", "floor": "Ground", "zone": "Convention Centre" },
+    { "id": "CCE-AUD1", "buildingId": "IITH-SUP-CCE-001", "name": "Convention Centre Auditorium 1 (430 seats)", "floor": "Ground", "zone": "Convention Centre" },
+    { "id": "CCE-SEMINAR", "buildingId": "IITH-SUP-CCE-001", "name": "CCE Seminar & Meeting Halls", "floor": "Ground–2nd", "zone": "Convention Centre" },
+    { "id": "TRP-DRY", "buildingId": "IITH-SUP-TRP-001", "name": "TRP 27 Dry Research Labs", "floor": "1st–4th", "zone": "TRP" },
+    { "id": "TRP-WET", "buildingId": "IITH-SUP-TRP-001", "name": "TRP 20 Wet Research Labs", "floor": "Ground–3rd", "zone": "TRP" },
+    { "id": "TRP-CONF", "buildingId": "IITH-SUP-TRP-001", "name": "TRP 15 Conference & 2 Seminar Rooms", "floor": "All Levels", "zone": "TRP" },
+    { "id": "TIP-ITIC", "buildingId": "IITH-SUP-TIP-001", "name": "iTIC Incubator Headquarters", "floor": "1st–2nd", "zone": "TIP" },
+    { "id": "TIP-STARTUP", "buildingId": "IITH-SUP-TIP-001", "name": "TIP Startup Incubation & Modular Labs", "floor": "2nd–4th", "zone": "TIP" },
+    { "id": "TIP-OCS", "buildingId": "IITH-SUP-TIP-001", "name": "Career & Placement Offices (OCS)", "floor": "Ground/1st", "zone": "TIP" },
+    { "id": "IST-CIR", "buildingId": "IITH-SUP-IST-001", "name": "Isthara Circle (Spatial Roundabout)", "floor": "Ground", "zone": "Road Spine" },
+    { "id": "IST-COURT", "buildingId": "IITH-SUP-IST-001", "name": "Isthara Food Court", "floor": "Ground", "zone": "East of TRP" },
+    { "id": "SCH-COURT", "buildingId": "IITH-SUP-SCH-001", "name": "IITH School Assembly Courtyard", "floor": "Ground", "zone": "School" },
+    { "id": "PGL-BAY1", "buildingId": "IITH-SUP-PGL-001", "name": "PG Labs Bay A — Manufacturing & Materials", "floor": "Ground", "zone": "PG Labs" },
+    { "id": "BDS-COURT", "buildingId": "IITH-SUP-BDS-001", "name": "Badminton Shed (Linked: IITH-SPT-BAD-001)", "floor": "Ground", "zone": "Sector 03 Link" },
+    { "id": "SPS-POOL", "buildingId": "IITH-SUP-SPS-001", "name": "Swimming Pool Shed (Linked: IITH-SPT-SWP-001)", "floor": "Ground", "zone": "Sector 03 Link" }
+  ]
+}

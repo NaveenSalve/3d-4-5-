@@ -1,0 +1,30 @@
+{
+  "auditDate": "2027-01-01",
+  "approvalRequiredBeforeImplementation": true,
+  "phases": [
+    {
+      "phase": "Phase 1 — High-Priority Authenticity Corrections (Mandatory on Approval)",
+      "items": [
+        { "id": "IMP-01", "building": "IITH-HR-HOSP-001", "action": "Switch teal fins & bright red canopy to JICA-authentic fair-faced exposed concrete with restrained medical signage.", "effort": "Low" },
+        { "id": "IMP-02", "building": "IITH-SUP-CCE-001", "action": "Upgrade 14 pavilion roofs to sweeping variable-radius cantilevers (up to 9 m) and remove unverified Block E red trim.", "effort": "Medium" },
+        { "id": "IMP-03", "building": "IITH-SUP-TIP-001", "action": "Replace speculative bengara red entrance portico with neutral exposed concrete / dark aluminum canopy.", "effort": "Low" },
+        { "id": "IMP-04", "building": "IITH-RES-FT2-001 / FT3-001", "action": "Harmonize terracotta/bengara vertical fins to neutral grey/charcoal concrete palette.", "effort": "Low" }
+      ]
+    },
+    {
+      "phase": "Phase 2 — Facade & Structural Realism Upgrades",
+      "items": [
+        { "id": "IMP-05", "building": "IITH-SUP-TRP-001", "action": "Add procedural curtain-wall mullion textures, tension cables to central tensile sail, and 7-block covered walkway lab wing.", "effort": "Medium" },
+        { "id": "IMP-06", "building": "IITH-SUP-IGH-001", "action": "Confirm middle courtyard reflecting pool vs dry planted court; add exterior steel egress stair cores.", "effort": "Medium" },
+        { "id": "IMP-07", "building": "IITH-HR-CWS-001 / SHED-02A / 02B", "action": "Add procedural corrugated sheet-metal roof/wall normal & albedo maps and portal frame ribbing on Sheds 02A & 02B.", "effort": "Medium" }
+      ]
+    },
+    {
+      "phase": "Phase 3 — Live OSM Polygon & Field Photography Verification",
+      "items": [
+        { "id": "IMP-08", "building": "MSH-A/B, ST-1/2, School, PG Labs, Substation", "action": "Replace conservative rectangular footprints with exported Overpass/OSM polygons and field-verified floor counts.", "effort": "High" },
+        { "id": "IMP-09", "building": "IITH-SUP-BDS-001", "action": "Add steel portal ribs, gable louvers, and double entrance doors.", "effort": "Low" }
+      ]
+    }
+  ]
+}

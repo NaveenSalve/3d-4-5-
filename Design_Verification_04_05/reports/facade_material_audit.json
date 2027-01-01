@@ -1,0 +1,12 @@
+{
+  "auditDate": "2027-01-01",
+  "facadeAndMaterialNotes": [
+    { "building": "IITH-SUP-IGH-001", "current": "Board-formed concrete + bengara red (#a63c2d/#7e2a1e)", "verified": "MATCH — APLdw confirms exposed RC + bengara iron-oxide red." },
+    { "building": "IITH-SUP-CCE-001", "current": "Warm plaster + exposed RC + bengara trim on Block E", "verified": "PARTIAL — Exposed RC + AAC mortar trowel matches; remove unverified Block E red trim." },
+    { "building": "IITH-SUP-TRP-001", "current": "Exposed RC + warm plaster + smooth glass", "verified": "PARTIAL — Material palette aligns; glass panels lack fine vertical/horizontal mullion normal/albedo maps." },
+    { "building": "IITH-SUP-TIP-001", "current": "Exposed RC podium + cream blocks + bengara portico", "verified": "MISMATCH ON PORTICO — Remove bengara portico bleed from IGH." },
+    { "building": "IITH-HR-HOSP-001", "current": "Cream plaster + teal fins + bright red emergency canopy", "verified": "MISMATCH — Official JICA hospital exterior uses fair-faced natural grey exposed concrete." },
+    { "building": "IITH-RES-FT1/2/3", "current": "Cream plaster + concrete/terracotta/bengara fins", "verified": "PARTIAL — Shift accent fins toward neutral light grey / charcoal framing." },
+    { "building": "IITH-HR-CWS-001 / SHED-02A / 02B", "current": "Concrete dado + smooth metal/plaster", "verified": "PARTIAL — Needs corrugated sheet-metal procedural texture map." }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "auditDate": "2027-01-01",
+  "discrepancies": [
+    {
+      "issueId": "DISC-S05-001",
+      "sector": "Sector 05",
+      "buildingId": "IITH-HR-HOSP-001",
+      "severity": "HIGH",
+      "mandatory": true,
+      "currentAppearance": "Uses teal vertical fins (#1e6c78) and bright red emergency canopy (#c0322b) over cream plaster.",
+      "originalEvidence": "JICA-supported G+1 Hospital built in IIT Hyderabad fair-faced exposed concrete (natural grey) with clean concrete overhangs and subtle signage.",
+      "exactDiscrepancy": "Over-stylized hospital color accents deviate from actual raw exposed concrete campus aesthetic.",
+      "recommendedImprovement": "Replace teal fins and bright red slab canopy with fair-faced exposed concrete columns/eaves and restrained signage fascia after photo verification.",
+      "confidence": "HIGH",
+      "expectedVisualImpact": "Major authenticity gain in Sector 05 centerpiece."
+    },
+    {
+      "issueId": "DISC-S04-001",
+      "sector": "Sector 04",
+      "buildingId": "IITH-SUP-CCE-001",
+      "severity": "HIGH",
+      "mandatory": true,
+      "currentAppearance": "Rounded rectangular beveled roof extrusions (3.6–4.8 m overhang) and unverified bengara red trim on Block E.",
+      "originalEvidence": "Archello / ArchDaily document 36 distinct curved cantilevers reaching up to 9 m in exposed concrete with water-repellent finish and AAC mortar trowel walls.",
+      "exactDiscrepancy": "Roof curvature radius and overhang span understate dramatic real-world cantilever profile; Block E red trim unconfirmed.",
+      "recommendedImprovement": "Sculpt authentic variable-radius sweeping curved eaves up to 9 m where verified, and convert Block E fascia to exposed concrete/neutral dark mullion.",
+      "confidence": "HIGH",
+      "expectedVisualImpact": "Dramatic architectural silhouette accuracy on Convention Centre."
+    },
+    {
+      "issueId": "DISC-S04-002",
+      "sector": "Sector 04",
+      "buildingId": "IITH-SUP-TIP-001",
+      "severity": "HIGH",
+      "mandatory": true,
+      "currentAppearance": "Includes bright bengara red north entrance portico canopy.",
+      "originalEvidence": "iTIC & OCS references show concrete/neutral institutional facade; bengara red belongs specifically to IGH.",
+      "exactDiscrepancy": "Unintended palette bleed from International Guest House onto TIP.",
+      "recommendedImprovement": "Replace TIP portico fascia with exposed concrete / anodized dark aluminum canopy pending direct photo comparison.",
+      "confidence": "MEDIUM",
+      "expectedVisualImpact": "Clearer visual distinction between TIP and IGH."
+    },
+    {
+      "issueId": "DISC-S04-003",
+      "sector": "Sector 04",
+      "buildingId": "IITH-RES-FT2-001",
+      "severity": "HIGH",
+      "mandatory": false,
+      "currentAppearance": "FT-2 uses terracotta fins and FT-3 uses bengara red vertical fins.",
+      "originalEvidence": "Faculty Tower documentation emphasizes neutral off-white, light gray, and exposed concrete tones with dark window framing.",
+      "exactDiscrepancy": "Artificial per-tower color coding deviates from neutral unified campus palette.",
+      "recommendedImprovement": "Harmonize FT-1/2/3 vertical accent fins to neutral concrete/charcoal tones while preserving distinct 2BHK/3BHK/4BHK floor-plate geometry.",
+      "confidence": "MEDIUM",
+      "expectedVisualImpact": "Realistic skyline integration."
+    },
+    {
+      "issueId": "DISC-S04-004",
+      "sector": "Sector 04",
+      "buildingId": "IITH-SUP-IGH-001",
+      "severity": "MEDIUM",
+      "mandatory": false,
+      "currentAppearance": "Central courtyard contains a shallow reflecting pool.",
+      "originalEvidence": "APLdw / Arch2O describe three ventilated courtyards with greenery and paving; no large reflecting pool confirmed.",
+      "exactDiscrepancy": "Unverified water feature in middle courtyard.",
+      "recommendedImprovement": "Verify central courtyard treatment against aerial photography; replace with dry paved/planted court if unconfirmed.",
+      "confidence": "MEDIUM",
+      "expectedVisualImpact": "Higher fidelity in close-up aerial views."
+    },
+    {
+      "issueId": "DISC-S04-005",
+      "sector": "Sector 04",
+      "buildingId": "IITH-SUP-TRP-001",
+      "severity": "MEDIUM",
+      "mandatory": false,
+      "currentAppearance": "11 perimeter blocks around central tensile canopy; lab wing walkways omitted.",
+      "originalEvidence": "Official TRP documentation mentions 7 differently sized lab blocks linked by covered walkways alongside the 11 towers; lab counts vary between older (16/16) and brochure (27 dry / 20 wet) texts.",
+      "exactDiscrepancy": "Missing covered walkway lab annex articulation; glass curtain walls lack fine aluminum mullion grids.",
+      "recommendedImprovement": "Add procedural curtain-wall mullion textures and verify exact TRP lab annex geometry from May 2024 brochure PDF.",
+      "confidence": "MEDIUM",
+      "expectedVisualImpact": "Sharper mid-distance facade realism."
+    },
+    {
+      "issueId": "DISC-S04-006",
+      "sector": "Sector 04",
+      "buildingId": "IITH-SUP-BDS-001",
+      "severity": "LOW",
+      "mandatory": false,
+      "currentAppearance": "Simple 5-part extruded arch shell without door openings or structural truss ribs.",
+      "originalEvidence": "Steel portal frame shed typology.",
+      "exactDiscrepancy": "Under-detailed gable ends and missing entrance vestibule.",
+      "recommendedImprovement": "Add external steel portal ribs, gable louvers, and double entrance doors.",
+      "confidence": "HIGH",
+      "expectedVisualImpact": "Stronger close-up craft."
+    },
+    {
+      "issueId": "DISC-S05-002",
+      "sector": "Sector 05",
+      "buildingId": "IITH-HR-MSH-001",
+      "severity": "MEDIUM",
+      "mandatory": true,
+      "currentAppearance": "Conservative G+5 / G+4 blocks with terracotta and bengara dark balcony rails.",
+      "originalEvidence": "39th BoG Minutes confirm inauguration (6 Apr 2022) and Master Plan plots, but direct facade photos were inaccessible via search snippets.",
+      "exactDiscrepancy": "Height, floor count, and balcony rail colors remain unverified assumptions.",
+      "recommendedImprovement": "Obtain field elevation photographs or tender drawings before locking final height and facade color.",
+      "confidence": "LOW",
+      "expectedVisualImpact": "Moves MSH from PENDING_VERIFICATION to VERIFIED."
+    },
+    {
+      "issueId": "DISC-S05-003",
+      "sector": "Sector 05",
+      "buildingId": "IITH-HR-SHED-02A",
+      "severity": "MEDIUM",
+      "mandatory": false,
+      "currentAppearance": "Low-poly 6-part rectangular box shed with bengara door.",
+      "originalEvidence": "Official MAE page confirms Shed No. 2A beside Central Workshop.",
+      "exactDiscrepancy": "Simplified industrial wall detailing and unverified bengara door tint.",
+      "recommendedImprovement": "Add exposed steel frame bays, corrugated cladding texture, and neutral galvanized steel door.",
+      "confidence": "MEDIUM",
+      "expectedVisualImpact": "Consistent industrial craft alongside Central Workshop."
+    }
+  ]
+}

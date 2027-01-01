@@ -1,0 +1,14 @@
+{
+  "auditDate": "2027-01-01",
+  "proportionAudit": [
+    { "id": "IITH-SUP-IGH-001", "modeled": "112×64×16.2 m (5 floors, 2.85 m f2f)", "reference": "30,123 m², 11 m bar width, 2.85 m floor-to-floor", "assessment": "HIGH_MATCH" },
+    { "id": "IITH-RES-FT1-001", "modeled": "32×24×58.5 m (19 floors)", "reference": "19 storeys, Type-C 2BHK", "assessment": "GOOD_HEIGHT_MATCH_FOOTPRINT_ESTIMATED" },
+    { "id": "IITH-RES-FT2-001", "modeled": "36×26×59.5 m (19 floors)", "reference": "19 storeys, Type-B 3BHK", "assessment": "GOOD_HEIGHT_MATCH_FOOTPRINT_ESTIMATED" },
+    { "id": "IITH-RES-FT3-001", "modeled": "40×28×61.0 m (19 floors)", "reference": "19 storeys, Type-A 4BHK", "assessment": "GOOD_HEIGHT_MATCH_FOOTPRINT_ESTIMATED" },
+    { "id": "IITH-SUP-TRP-001", "modeled": "96×68×21.5 m (3–5 floors)", "reference": "~150,000 sq.ft., 11 towers", "assessment": "GOOD_SCALE_MATCH" },
+    { "id": "IITH-SUP-TIP-001", "modeled": "92×58×20.4 m (G+2 to G+4)", "reference": "~1.5 lakh sq.ft., 11 blocks", "assessment": "GOOD_SCALE_MATCH" },
+    { "id": "IITH-HR-HOSP-001", "modeled": "56×36×9.8 m (G+1)", "reference": "G+1 JICA-supported hospital", "assessment": "FLOOR_MATCH_FOOTPRINT_PENDING_OSM" },
+    { "id": "IITH-HR-CWS-001", "modeled": "44×22×9.6 m (~10,400 sq.ft.)", "reference": "~10,000 sq.ft. CSR proposal", "assessment": "HIGH_AREA_MATCH" },
+    { "id": "IITH-HR-SHED-02B", "modeled": "26×14 m + 15×4.3 m ext.", "reference": "NIT07 tender: 15 m × 4.3 m adjacent shed", "assessment": "EXTENSION_EXACT_MATCH" }
+  ]
+}

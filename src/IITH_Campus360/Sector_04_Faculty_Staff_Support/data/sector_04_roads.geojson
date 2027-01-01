@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "name": "IITH_Sector_04_Roads",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "RD-SPINE-EW", "name": "Central Campus Spine (Isthara Circle to TRP/Isthara)", "widthM": 11 },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.1208, 17.59411],
+          [78.12353, 17.59411],
+          [78.12545, 17.59407]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "RD-NORTH-LOOP", "name": "IGH & Faculty Residential Approach Road", "widthM": 9 },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.12145, 17.59578],
+          [78.12353, 17.59578],
+          [78.12465, 17.59578]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "RD-NS-AVENUE", "name": "Faculty–CCE–Isthara Avenue", "widthM": 10 },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.12353, 17.59645],
+          [78.12353, 17.59411],
+          [78.12353, 17.59295]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "RD-TIP-DIV", "name": "TRP–TIP Dividing Access Road", "widthM": 8.5 },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.12353, 17.59362],
+          [78.12517, 17.59362]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "validationDate": "2027-01-01",
+  "sector": "Sector 05 — Hospital & Research Facilities",
+  "tenderReference": "Tendernotice_20_3rdCall-2026.pdf#page=14 — Zone 2",
+  "compassAlignment": {
+    "sourcePdfNorthDirection": "RIGHT (+X)",
+    "digitalTwinNorthDirection": "-Z axis (standard North-Up ENU)",
+    "rotationAppliedDeg": -90,
+    "verified": true
+  },
+  "duplicateAudit": {
+    "adminBuildingDuplicated": false,
+    "krcDuplicated": false,
+    "rccDuplicated": false,
+    "oldSportsDuplicated": false,
+    "badmintonShedDuplicated": false,
+    "mshConfusedWithSector02Hostels": false,
+    "shed02BAssignedWholeWorkshop": false
+  },
+  "navigationValidation": {
+    "nodesInsideBuildings": 0,
+    "edgesThroughBuildings": 0,
+    "verifiedRoutes": [
+      "MSH Block A → Hospital",
+      "MSH Block B → Hospital",
+      "Hospital → Core Labs",
+      "Core Labs → Central Workshop",
+      "MSH → Main Campus Road",
+      "Hospital → Main Campus Road",
+      "Central Workshop → Shed Lab 02A (IML) & Shed Lab 02B"
+    ],
+    "restrictedEdgesEnforced": [
+      "ENT_HOSP_AMB (ambulance-only)",
+      "ENT_UTIL (high-voltage substation)"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "auditDate": "2027-01-01",
+  "sector": "Sector 05 — Hospital & Research Facilities",
+  "auditType": "DESIGN_ONLY_NO_MODIFICATIONS",
+  "overallScores": {
+    "architecturalAccuracy": 5.7,
+    "buildingProportions": 6.5,
+    "facadeAccuracy": 5.1,
+    "materialAccuracy": 4.9,
+    "roofAccuracy": 6.2,
+    "visualRealism": 6.0
+  },
+  "keyFindings": [
+    "IIT Hyderabad Hospital (IITH-HR-HOSP-001) correctly models G+1 clinical massing, unobstructed BLS/ICU ambulance drive, and floor-level POIs (Apollo Pharmacy, Casualty, OPD, ECG), but uses unverified teal/red facade accents instead of documented JICA fair-faced exposed concrete.",
+    "Central Workshop (IITH-HR-CWS-001) matches ~10,000 sq.ft. portal-frame industrial shed typology well, with clear roller shutters and ridge monitor ventilation.",
+    "Shed Lab 02A (Impact Mechanics Lab) and Shed Lab 02B (including documented 15 m × 4.3 m extension) are accurately separated from the main workshop.",
+    "Married Student Housing (MSH-A, MSH-B) are kept strictly distinct from Sector 02 student hostels, but exact floor counts and balcony finishes remain PENDING_VERIFICATION.",
+    "Cross-sector duplicate audit is LIMITED to canonical ID metadata inside Sectors 04 and 05 because Sectors 01, 02, and 03 live in another workspace."
+  ],
+  "crossSectorLimitation": "Admin Building, KRC, RCC (Sector 01) and Old Sports / Badminton Shed (Sector 03) are verified as canonical reference entries only — zero duplicate 3D geometry created inside Sector 05."
+}

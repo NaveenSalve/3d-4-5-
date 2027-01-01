@@ -1,0 +1,23 @@
+{
+  "auditDate": "2027-01-01",
+  "sector": "Sector 04 — Faculty, Staff & Support Facilities",
+  "auditType": "DESIGN_ONLY_NO_MODIFICATIONS",
+  "overallScores": {
+    "architecturalAccuracy": 6.4,
+    "buildingProportions": 6.9,
+    "facadeAccuracy": 6.1,
+    "materialAccuracy": 6.2,
+    "roofAccuracy": 6.0,
+    "visualRealism": 6.8
+  },
+  "keyFindings": [
+    "International Guest House (IITH-SUP-IGH-001) achieves highest fidelity (7.76/10) with accurate crisscross igeta layout, 3 courtyards, and bengara red structural columns.",
+    "Convention Centre (IITH-SUP-CCE-001) correctly captures 14 house-like village pavilions and sky alleys, but needs deeper sweeping curved cantilevers (up to 9 m) and neutral Block E fascia.",
+    "Faculty Towers FT-1/2/3 preserve distinct 2BHK/3BHK/4BHK floor plates, but FT-2 terracotta and FT-3 bengara accent fins should be re-audited against neutral off-white/grey campus finishes.",
+    "TIP (IITH-SUP-TIP-001) is properly separated from TRP, but should remove the unverified bengara red entrance portico.",
+    "Staff Towers, School, PG Labs, and Support Sheds require direct field photography and live Overpass OSM polygon alignment to exit PENDING_VERIFICATION status."
+  ],
+  "unavailableSources": [
+    "Direct high-res binary download of PDF/JPG images inside sandboxed browser environment (reference URLs documented only, no screenshots fabricated)."
+  ]
+}

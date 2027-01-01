@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    { "id": "ENT_MSH1", "label": "MSH Block A Entrance", "x": -372, "z": -118, "kind": "entrance", "buildingId": "IITH-HR-MSH-001" },
+    { "id": "ENT_MSH2", "label": "MSH Block B Entrance", "x": -372, "z": -64, "kind": "entrance", "buildingId": "IITH-HR-MSH-002" },
+    { "id": "J_MSH_MID", "label": "MSH North–South Path", "x": -388, "z": -22, "kind": "junction" },
+    { "id": "ENT_HOSP_MAIN", "label": "Hospital Main Pedestrian Entrance", "x": -352, "z": 48, "kind": "entrance", "buildingId": "IITH-HR-HOSP-001" },
+    { "id": "ENT_HOSP_AMB", "label": "Hospital Ambulance Bay (Restricted)", "x": -318, "z": 24, "kind": "restricted_service", "buildingId": "IITH-HR-HOSP-001", "restricted": true },
+    { "id": "J_HOSP_NW", "label": "Hospital West Walk Junction", "x": -388, "z": 48, "kind": "junction" },
+    { "id": "ROAD_MAIN_W", "label": "Main Campus Road (West)", "x": -388, "z": 80, "kind": "road_link" },
+    { "id": "ROAD_MAIN_SPINE", "label": "Main Campus Road (Spine Crossing)", "x": -352, "z": 80, "kind": "road_link" },
+    { "id": "J_SOUTH_CL", "label": "Core Labs Approach Path", "x": -388, "z": 100, "kind": "junction" },
+    { "id": "ENT_CORELAB", "label": "Core Labs Entrance", "x": -410, "z": 128, "kind": "entrance", "buildingId": "IITH-HR-CORELAB-001" },
+    { "id": "J_CWS_CROSS", "label": "Workshop Pedestrian Link", "x": -356, "z": 100, "kind": "junction" },
+    { "id": "ENT_CWS", "label": "Central Workshop Entrance", "x": -356, "z": 132, "kind": "entrance", "buildingId": "IITH-HR-CWS-001" },
+    { "id": "J_SHED_PATH", "label": "Shed Labs Walkway", "x": -328, "z": 132, "kind": "junction" },
+    { "id": "ENT_SHED_02A", "label": "Shed Lab 02A (IML) Entrance", "x": -324, "z": 128, "kind": "entrance", "buildingId": "IITH-HR-SHED-02A" },
+    { "id": "ENT_SHED_02B", "label": "Shed Lab 02B Entrance", "x": -324, "z": 164, "kind": "entrance", "buildingId": "IITH-HR-SHED-02B" },
+    { "id": "ENT_UTIL", "label": "Zone 2 Substation (Restricted)", "x": -440, "z": 24, "kind": "restricted_service", "buildingId": "IITH-HR-UTIL-001", "restricted": true }
+  ],
+  "edges": [
+    { "from": "ENT_MSH1", "to": "ENT_MSH2" },
+    { "from": "ENT_MSH2", "to": "J_MSH_MID" },
+    { "from": "J_MSH_MID", "to": "J_HOSP_NW" },
+    { "from": "J_HOSP_NW", "to": "ENT_HOSP_MAIN" },
+    { "from": "ENT_HOSP_MAIN", "to": "ROAD_MAIN_SPINE" },
+    { "from": "J_HOSP_NW", "to": "ROAD_MAIN_W" },
+    { "from": "ROAD_MAIN_W", "to": "ROAD_MAIN_SPINE" },
+    { "from": "ROAD_MAIN_W", "to": "J_SOUTH_CL" },
+    { "from": "ROAD_MAIN_SPINE", "to": "J_CWS_CROSS" },
+    { "from": "J_SOUTH_CL", "to": "J_CWS_CROSS" },
+    { "from": "J_SOUTH_CL", "to": "ENT_CORELAB" },
+    { "from": "J_CWS_CROSS", "to": "ENT_CWS" },
+    { "from": "ENT_CWS", "to": "J_SHED_PATH" },
+    { "from": "J_SHED_PATH", "to": "ENT_SHED_02A" },
+    { "from": "J_SHED_PATH", "to": "ENT_SHED_02B" },
+    { "from": "ENT_HOSP_MAIN", "to": "ENT_HOSP_AMB", "restricted": true, "restrictionReason": "Ambulance-only emergency lane — restricted from ordinary pedestrian routing." },
+    { "from": "ROAD_MAIN_W", "to": "ENT_UTIL", "restricted": true, "restrictionReason": "High-voltage electrical substation yard — authorized maintenance personnel only." }
+  ]
+}

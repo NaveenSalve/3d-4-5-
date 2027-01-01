@@ -1,0 +1,54 @@
+{
+  "manifestVersion": "1.0",
+  "sector": "Sector 04 — Faculty, Staff & Support Facilities",
+  "copyrightPolicy": "No third-party copyrighted photographs are downloaded or redistributed in this bundle. Original URLs below serve strictly as architectural research references.",
+  "folders": {
+    "international-guest-house": [
+      { "url": "https://www.apldw.co.jp/iith-2", "source": "APL design workshop", "angle": "Elevations, courtyards, bengara columns", "year": "2022", "licensing": "Reference only — third-party copyright" },
+      { "url": "https://architectures.jidipi.com/j00110596/en/international-guest-house-iit-hyderabad", "source": "JIDIPI Architecture", "angle": "Exterior & courtyard photography", "year": "2022", "licensing": "Reference only — third-party copyright" },
+      { "url": "https://ir.iith.ac.in/photo_gallery", "source": "IIT Hyderabad International Relations", "angle": "Campus hospitality views", "year": "2022–2025", "licensing": "Official institute reference" }
+    ],
+    "convention-centre": [
+      { "url": "https://cce.iith.ac.in/img/gallery/convention_center_main.jpg", "source": "IITH CCE Official", "angle": "Main exterior elevation", "year": "2022–2025", "licensing": "Official institute reference" },
+      { "url": "https://cce.iith.ac.in/gallery.html", "source": "IITH CCE Official", "angle": "Courtyards, curved eaves, interiors", "year": "2022–2025", "licensing": "Official institute reference" },
+      { "url": "https://cce.iith.ac.in/meeting-halls.html", "source": "IITH CCE Official", "angle": "Auditorium 1 & seminar rooms", "year": "2024–2025", "licensing": "Official institute reference" },
+      { "url": "https://cce.iith.ac.in/files/IITH_CCE_Brochure_v2.pdf", "source": "IITH CCE Brochure v2", "angle": "Facility overview & Block E office reference", "year": "2024", "licensing": "Official institute reference" }
+    ],
+    "technology-research-park": [
+      { "url": "https://trp.iith.ac.in/images/trp.jpg", "source": "IITH TRP Official", "angle": "Primary exterior facade", "year": "2024", "licensing": "Official institute reference" },
+      { "url": "https://trp.iith.ac.in/gallery/index.html", "source": "IITH TRP Official", "angle": "Courtyard tensile canopy & facades", "year": "2024", "licensing": "Official institute reference" },
+      { "url": "https://trp.iith.ac.in/TRP%20Brochure%20May%202024.pdf", "source": "IITH TRP Brochure", "angle": "11-block layout, 27 dry / 20 wet labs record", "year": "2024", "licensing": "Official institute reference" }
+    ],
+    "technology-innovation-park": [
+      { "url": "https://itic.iith.ac.in/static/media/iTIC%20Annual%20Report%202022-23.pdf#page=79", "source": "iTIC Incubator Annual Report 2022–23", "angle": "TIP inauguration & 1.5 lakh sq.ft. description", "year": "2023", "licensing": "Official institute reference" },
+      { "url": "https://ocs.iith.ac.in/Placement%20Brochures/MDI%20Placement%20Brochure%202026.pdf", "source": "IITH OCS Brochure 2026", "angle": "Architectural exterior & campus context", "year": "2026", "licensing": "Official institute reference" }
+    ],
+    "faculty-tower-ft1": [
+      { "url": "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13", "source": "IITH Maintenance Tender Zone 1", "angle": "Inventory verification (Type-C 2BHK, 19 floors)", "year": "2026", "licensing": "Official public tender" }
+    ],
+    "faculty-tower-ft2": [
+      { "url": "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13", "source": "IITH Maintenance Tender Zone 1", "angle": "Inventory verification (Type-B 3BHK, 19 floors)", "year": "2026", "licensing": "Official public tender" }
+    ],
+    "faculty-tower-ft3": [
+      { "url": "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13", "source": "IITH Maintenance Tender Zone 1", "angle": "Inventory verification (Type-A 4BHK, 19 floors)", "year": "2026", "licensing": "Official public tender" }
+    ],
+    "staff-tower-st1": [
+      { "url": "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13", "source": "IITH Maintenance Tender Zone 1", "angle": "Inventory verification (Staff Tower 1)", "year": "2026", "licensing": "Official public tender" }
+    ],
+    "staff-tower-st2": [
+      { "url": "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13", "source": "IITH Maintenance Tender Zone 1", "angle": "Inventory verification (Staff Tower 2)", "year": "2026", "licensing": "Official public tender" }
+    ],
+    "school-building": [
+      { "url": "https://www.iith.ac.in/about/campus_services/", "source": "IITH Campus Services", "angle": "On-campus school listing & Zone 1 reference", "year": "2025", "licensing": "Official institute reference" }
+    ],
+    "pg-labs": [
+      { "url": "https://people.iith.ac.in/cws/", "source": "IITH Central Workshop", "angle": "Workshop bays & shed references", "year": "2025", "licensing": "Official institute reference" },
+      { "url": "https://mae.iith.ac.in/labs/submanuf/index.html", "source": "IITH MAE Manufacturing Lab", "angle": "High-bay lab equipment context", "year": "2025", "licensing": "Official institute reference" },
+      { "url": "https://mae.iith.ac.in/labs/iml/index.html", "source": "IITH Impact Mechanics Lab", "angle": "Lab infrastructure reference", "year": "2025", "licensing": "Official institute reference" }
+    ],
+    "support-sheds": [
+      { "url": "https://www.iith.ac.in/assets/files/tenders/NIT07_newshedatWorkshopsheds_digital.pdf", "source": "IITH Civil Works NIT", "angle": "Steel shed construction specification", "year": "2024", "licensing": "Official public tender" },
+      { "url": "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13", "source": "IITH Maintenance Tender Zone 1", "angle": "Badminton Shed & Swimming Pool Shed listing", "year": "2026", "licensing": "Official public tender" }
+    ]
+  }
+}

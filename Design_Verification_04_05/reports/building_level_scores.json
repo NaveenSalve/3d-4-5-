@@ -1,0 +1,132 @@
+{
+  "auditDate": "2027-01-01",
+  "scoringScale": "0–10 per dimension (based strictly on verified documentation; never awarded 10/10 without direct multi-angle photographic comparison)",
+  "sector04Summary": {
+    "architecturalAccuracy": 6.4,
+    "buildingProportions": 6.9,
+    "facadeAccuracy": 6.1,
+    "materialAccuracy": 6.2,
+    "roofAccuracy": 6.0,
+    "visualRealism": 6.8
+  },
+  "sector05Summary": {
+    "architecturalAccuracy": 5.7,
+    "buildingProportions": 6.5,
+    "facadeAccuracy": 5.1,
+    "materialAccuracy": 4.9,
+    "roofAccuracy": 6.2,
+    "visualRealism": 6.0
+  },
+  "buildings": [
+    {
+      "id": "IITH-SUP-IGH-001", "sector": "Sector 04", "name": "International Guest House", "status": "VERIFIED",
+      "scores": { "resemblance": 8.2, "massing": 8.4, "floors": 8.5, "roof": 7.0, "facade": 8.0, "windows": 6.5, "entrance": 7.4, "materials": 8.3, "details": 7.5, "environment": 7.8 },
+      "overall": 7.76, "note": "Strongest match in campus. Crisscross igeta grid, 3 courtyards, and bengara red columns align closely with APLdw/Arch2O docs."
+    },
+    {
+      "id": "IITH-SUP-CCE-001", "sector": "Sector 04", "name": "Convention Centre / CCE", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 7.4, "massing": 7.6, "floors": 7.2, "roof": 6.2, "facade": 6.6, "windows": 5.8, "entrance": 6.4, "materials": 6.8, "details": 6.5, "environment": 7.4 },
+      "overall": 6.79, "note": "14-pavilion village concept and sky alleys are well represented; curved cantilevers fall short of documented 9 m organic sweeps."
+    },
+    {
+      "id": "IITH-SUP-TRP-001", "sector": "Sector 04", "name": "Technology Research Park (TRP)", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 7.2, "massing": 7.4, "floors": 7.5, "roof": 7.4, "facade": 6.6, "windows": 6.0, "entrance": 6.8, "materials": 7.1, "details": 6.4, "environment": 7.5 },
+      "overall": 6.99, "note": "11-block stepped layout, cantilevered slabs, and tensile canopy match TRP brochure well; misses 7-block covered walkway lab wing."
+    },
+    {
+      "id": "IITH-SUP-IST-001", "sector": "Sector 04", "name": "Isthara Food Court (Reference)", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.0, "massing": 5.6, "floors": 6.0, "roof": 5.4, "facade": 4.8, "windows": 4.5, "entrance": 4.8, "materials": 5.0, "details": 4.2, "environment": 6.5 },
+      "overall": 5.18, "note": "Reference landmark canopy pavilion; lacks verified multi-angle photographs for material and structural detail confirmation."
+    },
+    {
+      "id": "IITH-SUP-TIP-001", "sector": "Sector 04", "name": "Technology Innovation Park (TIP)", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 6.6, "massing": 7.1, "floors": 7.4, "roof": 6.5, "facade": 5.8, "windows": 5.4, "entrance": 4.8, "materials": 5.6, "details": 5.8, "environment": 7.0 },
+      "overall": 6.20, "note": "Separate from TRP with Mega Lab base + 11 blocks, but uses speculative bengara red entrance portico not backed by TIP photos."
+    },
+    {
+      "id": "IITH-RES-FT1-001", "sector": "Sector 04", "name": "Faculty Tower 1 (FT-1)", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 6.5, "massing": 7.2, "floors": 8.0, "roof": 6.0, "facade": 6.0, "windows": 5.2, "entrance": 5.5, "materials": 6.4, "details": 5.2, "environment": 7.2 },
+      "overall": 6.32
+    },
+    {
+      "id": "IITH-RES-FT2-001", "sector": "Sector 04", "name": "Faculty Tower 2 (FT-2)", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 6.1, "massing": 7.0, "floors": 8.0, "roof": 6.0, "facade": 5.6, "windows": 5.2, "entrance": 5.5, "materials": 5.2, "details": 5.0, "environment": 7.2 },
+      "overall": 6.08, "note": "Speculative terracotta fins contrast against documented neutral grey/off-white concrete facade."
+    },
+    {
+      "id": "IITH-RES-FT3-001", "sector": "Sector 04", "name": "Faculty Tower 3 (FT-3)", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 6.0, "massing": 7.0, "floors": 8.0, "roof": 6.0, "facade": 5.4, "windows": 5.2, "entrance": 5.5, "materials": 4.9, "details": 5.0, "environment": 7.2 },
+      "overall": 6.02, "note": "Speculative bengara red accent fins lack photographic confirmation."
+    },
+    {
+      "id": "IITH-RES-ST1-001", "sector": "Sector 04", "name": "Staff Tower 1 (ST-1)", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.2, "massing": 6.0, "floors": 5.8, "roof": 5.5, "facade": 5.0, "windows": 4.8, "entrance": 5.0, "materials": 5.0, "details": 4.5, "environment": 6.8 },
+      "overall": 5.36
+    },
+    {
+      "id": "IITH-RES-ST2-001", "sector": "Sector 04", "name": "Staff Tower 2 (ST-2)", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.2, "massing": 6.1, "floors": 5.8, "roof": 5.5, "facade": 5.0, "windows": 4.8, "entrance": 5.0, "materials": 5.0, "details": 4.5, "environment": 6.8 },
+      "overall": 5.37
+    },
+    {
+      "id": "IITH-SUP-SCH-001", "sector": "Sector 04", "name": "IITH School Building (DAV)", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.0, "massing": 5.8, "floors": 5.5, "roof": 5.2, "facade": 4.8, "windows": 4.5, "entrance": 5.0, "materials": 5.2, "details": 4.4, "environment": 6.4 },
+      "overall": 5.18
+    },
+    {
+      "id": "IITH-SUP-PGL-001", "sector": "Sector 04", "name": "PG Labs Complex", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.4, "massing": 6.0, "floors": 6.0, "roof": 6.4, "facade": 5.2, "windows": 4.8, "entrance": 4.8, "materials": 5.8, "details": 4.8, "environment": 6.2 },
+      "overall": 5.54
+    },
+    {
+      "id": "IITH-SUP-BDS-001", "sector": "Sector 04", "name": "Badminton Shed", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.5, "massing": 6.2, "floors": 6.5, "roof": 6.2, "facade": 5.0, "windows": 4.5, "entrance": 4.0, "materials": 5.5, "details": 4.0, "environment": 5.8 },
+      "overall": 5.32
+    },
+    {
+      "id": "IITH-SUP-SPS-001", "sector": "Sector 04", "name": "Swimming Pool Shed", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.6, "massing": 6.2, "floors": 6.5, "roof": 6.4, "facade": 5.2, "windows": 4.8, "entrance": 4.4, "materials": 5.8, "details": 4.4, "environment": 6.0 },
+      "overall": 5.53
+    },
+    {
+      "id": "IITH-HR-HOSP-001", "sector": "Sector 05", "name": "IIT Hyderabad Hospital", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 5.8, "massing": 7.0, "floors": 8.0, "roof": 6.8, "facade": 4.8, "windows": 5.4, "entrance": 6.2, "materials": 4.2, "details": 5.4, "environment": 7.8 },
+      "overall": 6.14, "note": "G+1 massing and ambulance lane are strong, but teal louver fins & bright red canopy deviate from JICA fair-faced exposed concrete exterior."
+    },
+    {
+      "id": "IITH-HR-MSH-001", "sector": "Sector 05", "name": "Married Student Housing — Block A", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.2, "massing": 6.2, "floors": 5.4, "roof": 5.6, "facade": 5.0, "windows": 4.8, "entrance": 5.2, "materials": 4.8, "details": 4.4, "environment": 6.6 },
+      "overall": 5.32
+    },
+    {
+      "id": "IITH-HR-MSH-002", "sector": "Sector 05", "name": "Married Student Housing — Block B", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.0, "massing": 6.0, "floors": 5.2, "roof": 5.6, "facade": 4.8, "windows": 4.8, "entrance": 5.0, "materials": 4.6, "details": 4.2, "environment": 6.6 },
+      "overall": 5.18
+    },
+    {
+      "id": "IITH-HR-CORELAB-001", "sector": "Sector 05", "name": "Core Labs Building", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 5.8, "massing": 6.6, "floors": 6.4, "roof": 6.4, "facade": 5.4, "windows": 5.2, "entrance": 5.2, "materials": 5.8, "details": 5.0, "environment": 6.4 },
+      "overall": 5.82
+    },
+    {
+      "id": "IITH-HR-CWS-001", "sector": "Sector 05", "name": "Central Workshop", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 6.6, "massing": 7.4, "floors": 7.6, "roof": 7.2, "facade": 6.2, "windows": 5.8, "entrance": 6.4, "materials": 6.2, "details": 5.8, "environment": 6.8 },
+      "overall": 6.60
+    },
+    {
+      "id": "IITH-HR-SHED-02A", "sector": "Sector 05", "name": "Shed Lab 02A — Impact Mechanics Lab", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 6.0, "massing": 6.6, "floors": 7.0, "roof": 6.5, "facade": 5.4, "windows": 4.8, "entrance": 5.2, "materials": 5.4, "details": 4.4, "environment": 6.2 },
+      "overall": 5.75
+    },
+    {
+      "id": "IITH-HR-SHED-02B", "sector": "Sector 05", "name": "Shed Lab 02B & 15×4.3 m Extension", "status": "PARTIALLY_VERIFIED",
+      "scores": { "resemblance": 6.1, "massing": 6.8, "floors": 7.0, "roof": 6.4, "facade": 5.2, "windows": 4.6, "entrance": 5.0, "materials": 5.2, "details": 4.8, "environment": 6.0 },
+      "overall": 5.71
+    },
+    {
+      "id": "IITH-HR-UTIL-001", "sector": "Sector 05", "name": "Zone 2 Substation & Utility Block", "status": "PENDING_VERIFICATION",
+      "scores": { "resemblance": 5.0, "massing": 5.8, "floors": 6.5, "roof": 5.6, "facade": 4.8, "windows": 4.2, "entrance": 4.2, "materials": 5.0, "details": 4.0, "environment": 5.6 },
+      "overall": 5.07
+    }
+  ]
+}

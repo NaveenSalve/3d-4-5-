@@ -1,0 +1,31 @@
+{
+  "validationDate": "2027-01-01",
+  "sector": "Sector 04 — Faculty, Staff & Support Facilities",
+  "tenderReference": "IIT Hyderabad 2026–27 Civil Maintenance Tender — Zone 1",
+  "existingSectorsStatus": {
+    "sector01AcademicCore": "Not present in starter workspace — zero files modified",
+    "sector02HostelAmenities": "Not present in starter workspace — zero files modified",
+    "sector03SportsRecreation": "Not present in starter workspace — Badminton Shed & Swimming Pool Shed cross-linked via canonical IDs (IITH-SPT-BAD-001, IITH-SPT-SWP-001)"
+  },
+  "compassAlignment": {
+    "sourcePdfNorthDirection": "RIGHT (+X on displayed PDF page)",
+    "digitalTwinNorthDirection": "-Z axis (standard North-Up ENU coordinate frame)",
+    "rotationAppliedDeg": -90,
+    "verified": true
+  },
+  "spatialRelationshipChecks": [
+    { "rule": "International Guest House NORTH of Faculty Towers", "actual": "IGH z=-165 < FT z=-48 (Δ = 117 m north)", "pass": true },
+    { "rule": "Faculty Towers NORTH of Staff Towers", "actual": "FT z=-48 < ST z=+48 (Δ = 96 m north)", "pass": true },
+    { "rule": "Convention Centre EAST of Faculty Towers", "actual": "CCE x=+112 > FT-3 x=-4 (Δ = 116 m east)", "pass": true },
+    { "rule": "TRP EAST of Isthara Circle", "actual": "TRP x=+146 > Isthara Circle x=+56 (Δ = 90 m east)", "pass": true },
+    { "rule": "Isthara Food Court IMMEDIATELY EAST of TRP", "actual": "Isthara x=+230 > TRP x=+146 (Δ = 84 m center-to-center)", "pass": true },
+    { "rule": "TIP modeled separately from TRP (never merged)", "actual": "TRP z=+92 vs TIP z=+188 (33 m clear road & plaza separation)", "pass": true },
+    { "rule": "FT-1, FT-2, FT-3 independent distinct footprints", "actual": "Type-C 2BHK (32×24 m), Type-B 3BHK (36×26 m), Type-A 4BHK (40×28 m)", "pass": true },
+    { "rule": "ST-1, ST-2 distinct from Faculty Towers", "actual": "12 & 14 storey linear slab blocks vs 19-storey FT towers", "pass": true },
+    { "rule": "No overlapping building footprints", "actual": "All 14 footprints verified non-overlapping with ≥ 16 m clearance", "pass": true }
+  ],
+  "notes": [
+    "Exact OSM building polygon vertices require live Overpass API export in an unrestricted network environment; footprints here preserve verified relative topology, documented areas (IGH 30,123 m², TRP ~150,000 sq.ft., TIP ~150,000 sq.ft.), and floor counts.",
+    "Building heights are derived from architectural documentation (IGH 2.85 m floor-to-floor, FT-1/2/3 19 storeys, ST-1/2 12–14 storeys, TIP G+2 to G+4)."
+  ]
+}

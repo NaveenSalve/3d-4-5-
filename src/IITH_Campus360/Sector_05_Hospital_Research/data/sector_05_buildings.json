@@ -1,0 +1,277 @@
+[
+  {
+    "id": "IITH-HR-HOSP-001",
+    "name": "IIT Hyderabad Hospital",
+    "shortName": "Hospital",
+    "category": "hospital",
+    "zone": "Zone 2 — Healthcare Services",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -352, "z": 24 },
+    "entranceNodeId": "ENT_HOSP_MAIN",
+    "wgs84": { "lat": 17.59468, "lon": 78.11968 },
+    "footprint": { "width": 56, "depth": 36, "rotationDeg": 0 },
+    "floors": 2,
+    "floorLabel": "G+1 (2 storeys)",
+    "heightM": 9.8,
+    "areaNote": "Primary 24×7 campus hospital with OPD, Casualty & Apollo Pharmacy",
+    "completed": "2022",
+    "osmReference": "Pending live Overpass polygon verification (Kandi Hospital plot)",
+    "verificationStatus": "VERIFIED",
+    "summary": "Official 24×7 campus healthcare facility serving students, faculty, and staff. Ground floor houses Emergency/Casualty, diagnostics, physiotherapy, speciality clinics, and Apollo Pharmacy; First floor accommodates OPD clinics and ECG.",
+    "architecturalFeatures": [
+      "Clean two-storey horizontal clinical massing with sun-shading eaves",
+      "Distinct Emergency & Casualty portico on east ambulance drive loop",
+      "Unobstructed BLS/ICU ambulance approach road linking Main Campus Spine",
+      "South pedestrian entrance portico separated from ambulance bay",
+      "Rooftop solar array & HVAC equipment louver screens"
+    ],
+    "pois": [
+      { "id": "HOSP-CAS", "name": "24×7 Emergency & Casualty Ward", "category": "Emergency", "floor": "Ground", "description": "Round-the-clock trauma stabilization and ambulance dispatch.", "restricted": true },
+      { "id": "HOSP-PHARM", "name": "Apollo Pharmacy (24×7)", "category": "Pharmacy", "floor": "Ground", "description": "Integrated on-campus pharmacy supporting cashless/reimbursement prescriptions." },
+      { "id": "HOSP-DIAG", "name": "X-Ray, Ultrasound & Diagnostic Lab", "category": "Diagnostics", "floor": "Ground", "description": "Sample collection laboratory, radiography, and ultrasound imaging." },
+      { "id": "HOSP-PHYSIO", "name": "Physiotherapy & Speciality Clinics", "category": "Clinic", "floor": "Ground", "description": "Physiotherapy, Homeopathy, and Ophthalmology clinics." },
+      { "id": "HOSP-OPD", "name": "General, Dental, Paediatric & Pulmonology OPD", "category": "OPD", "floor": "1st Floor", "description": "Primary outpatient consultation suites and patient waiting lobby." },
+      { "id": "HOSP-ECG", "name": "ECG Room", "category": "Diagnostics", "floor": "1st Floor", "description": "Cardiac screening adjacent to General OPD." },
+      { "id": "HOSP-AMB", "name": "Ambulance Bay (BLS & ICU)", "category": "Emergency Access", "floor": "Ground Exterior", "description": "Dedicated unobstructed emergency vehicle bay.", "restricted": true }
+    ],
+    "cameraOffset": { "dx": 58, "dy": 34, "dz": 66 },
+    "sourceRefs": [
+      "https://hospital.iith.ac.in/",
+      "https://iith.ac.in/assets/files/tenders/Tendernotice_20_3rdCall-2026.pdf#page=14",
+      "https://www.iith.ac.in/assets/files/pdf/BoG_MoM/39th%20BoG%20Minutes.pdf#page=8"
+    ]
+  },
+  {
+    "id": "IITH-HR-MSH-001",
+    "name": "Married Student Housing — Block A",
+    "shortName": "MSH-A",
+    "category": "msh",
+    "zone": "Zone 2 — Married Research Scholar Housing",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -348, "z": -118 },
+    "entranceNodeId": "ENT_MSH1",
+    "wgs84": { "lat": 17.59597, "lon": 78.11972 },
+    "footprint": { "width": 42, "depth": 20, "rotationDeg": 0 },
+    "floors": 6,
+    "floorLabel": "G+5 (6 storeys — pending elevation confirmation)",
+    "heightM": 19.2,
+    "areaNote": "Independent family apartment typology (distinct from Sector 02 hostels)",
+    "completed": "2022 (Inaugurated 6 April 2022)",
+    "osmReference": "Master Plan MSH plot reference",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "summary": "Apartment-style residential block for married research scholars (PhD/postdoc families), inaugurated on 6 April 2022 per the 39th Board of Governors Minutes. Deliberately distinct from Sector 02 student hostels.",
+    "architecturalFeatures": [
+      "Family apartment layout with deep shaded utility balconies",
+      "Recessed cross-ventilated stair cores and lift lobby",
+      "Warm precast concrete & muted ochre horizontal shading fins",
+      "Landscaped family court & pram-friendly paved paths"
+    ],
+    "pois": [
+      { "id": "MSH1-LOBBY", "name": "MSH Block A Entry & Mail Lobby", "category": "Residential", "floor": "Ground", "description": "Connects directly to north–south shaded walkway toward Hospital." }
+    ],
+    "cameraOffset": { "dx": 52, "dy": 34, "dz": 56 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/pdf/BoG_MoM/39th%20BoG%20Minutes.pdf#page=8",
+      "https://iith.ac.in/assets/files/tenders/Tendernotice_20_3rdCall-2026.pdf#page=14"
+    ]
+  },
+  {
+    "id": "IITH-HR-MSH-002",
+    "name": "Married Student Housing — Block B",
+    "shortName": "MSH-B",
+    "category": "msh",
+    "zone": "Zone 2 — Married Research Scholar Housing",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -348, "z": -64 },
+    "entranceNodeId": "ENT_MSH2",
+    "wgs84": { "lat": 17.59548, "lon": 78.11972 },
+    "footprint": { "width": 38, "depth": 20, "rotationDeg": 0 },
+    "floors": 5,
+    "floorLabel": "G+4 (5 storeys — pending elevation confirmation)",
+    "heightM": 16.2,
+    "areaNote": "Distinct secondary MSH apartment wing",
+    "completed": "2022",
+    "osmReference": "Master Plan MSH secondary plot reference",
+    "verificationStatus": "PENDING_VERIFICATION",
+    "summary": "Secondary Married Student Housing block south of MSH Block A. Modeled with conservative stepped massing and distinct height/footprint pending field photograph elevation verification.",
+    "architecturalFeatures": [
+      "Distinct 5-storey massing with offset stair tower",
+      "Shared landscaped play lawn between Block A and Block B",
+      "Covered bicycle & two-wheeler apron"
+    ],
+    "pois": [
+      { "id": "MSH2-LOBBY", "name": "MSH Block B Entry & Court", "category": "Residential", "floor": "Ground", "description": "Direct pedestrian connection south to Hospital and Main Campus Road." }
+    ],
+    "cameraOffset": { "dx": -48, "dy": 30, "dz": 52 },
+    "sourceRefs": [
+      "https://iith.ac.in/assets/files/tenders/IITHCMDELENIT2024-2507tendernotice.pdf#page=160",
+      "https://iith.ac.in/assets/files/tenders/Tendernotice_20_3rdCall-2026.pdf#page=14"
+    ]
+  },
+  {
+    "id": "IITH-HR-CORELAB-001",
+    "name": "Core Labs Building",
+    "shortName": "Core Labs",
+    "category": "core_labs",
+    "zone": "Zone 2 — Institutional Research",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -448, "z": 128 },
+    "entranceNodeId": "ENT_CORELAB",
+    "wgs84": { "lat": 17.59374, "lon": 78.11878 },
+    "footprint": { "width": 68, "depth": 38, "rotationDeg": 0 },
+    "floors": 3,
+    "floorLabel": "G+2 (3 storeys + MEP roof deck)",
+    "heightM": 14.8,
+    "areaNote": "Shared multi-departmental research building (plot CL)",
+    "osmReference": "2024–25 Master Plan plot 'CL'",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "summary": "Core Labs facility housing shared departmental laboratories across Electrical Engineering, Mechanical & Aerospace Engineering, and Chemical Engineering. Individual labs are recorded strictly as internal POIs rather than separate exterior buildings.",
+    "architecturalFeatures": [
+      "Modular structural concrete lab frame with deep sun louvers",
+      "Heavy service loading bay and exterior chiller yard on west flank",
+      "Rooftop exhaust stacks and MEP penthouse enclosure",
+      "Shaded north entry vestibule facing Main Campus Spine"
+    ],
+    "pois": [
+      { "id": "CL-EE", "name": "EE Instrumentation & Power Core Lab", "category": "Laboratory", "floor": "Ground–1st", "description": "Electrical Engineering technical staff and teaching/research lab suite.", "restricted": true },
+      { "id": "CL-MAE", "name": "MAE Thermal & Fluid Diagnostics Lab", "category": "Laboratory", "floor": "1st Floor", "description": "Shared experimental research rig rooms.", "restricted": true },
+      { "id": "CL-CHE", "name": "Chemical Process & Materials Characterization Lab", "category": "Laboratory", "floor": "2nd Floor", "description": "Fume-hood ventilated analytical laboratory bays.", "restricted": true }
+    ],
+    "cameraOffset": { "dx": -64, "dy": 42, "dz": 74 },
+    "sourceRefs": [
+      "https://research.iith.ac.in/",
+      "https://ee.iith.ac.in/People/Staff.html",
+      "https://iith.ac.in/assets/files/tenders/IITHCMDELENIT2024-2507tendernotice.pdf#page=160"
+    ]
+  },
+  {
+    "id": "IITH-HR-CWS-001",
+    "name": "Central Workshop",
+    "shortName": "Central Workshop",
+    "category": "workshop",
+    "zone": "Zone 2 — Fabrication & Industrial Sheds",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -356, "z": 148 },
+    "entranceNodeId": "ENT_CWS",
+    "wgs84": { "lat": 17.59356, "lon": 78.11965 },
+    "footprint": { "width": 44, "depth": 22, "rotationDeg": 0 },
+    "floors": 1,
+    "floorLabel": "High-bay industrial shed + mezzanine",
+    "heightM": 9.6,
+    "areaSqm": 929,
+    "areaNote": "~10,000 sq.ft. (per CSR Infrastructure Proposal)",
+    "osmReference": "Central Workshop main industrial shed footprint",
+    "verificationStatus": "VERIFIED",
+    "summary": "Primary ~10,000 sq.ft. industrial model-shed facility supporting CNC machining, milling, welding, carpentry, fitting, FRP/plastics, fluid power systems, and electrical/electronics fabrication.",
+    "architecturalFeatures": [
+      "Long-span steel portal frame with corrugated metal roof & ridge vent",
+      "Large industrial roller-shutter machinery loading doors",
+      "High clerestory daylight windows and perimeter concrete dado wall",
+      "External paved vehicle apron for heavy-machine delivery"
+    ],
+    "pois": [
+      { "id": "CWS-CNC", "name": "Machine Shop & CNC Milling Bay", "category": "Workshop", "floor": "Ground", "description": "Heavy-duty lathes, CNC milling, and metrology zone.", "restricted": true },
+      { "id": "CWS-CARP", "name": "Carpentry & Paint Booth Shop", "category": "Workshop", "floor": "Ground", "description": "Woodworking, pattern making, and enclosed finishing booth.", "restricted": true },
+      { "id": "CWS-WELD", "name": "Welding, Fitting & FRP Shop", "category": "Workshop", "floor": "Ground", "description": "Arc/TIG welding bays, fitting benches, and plastics/FRP area.", "restricted": true },
+      { "id": "CWS-ELEC", "name": "Fluid Power, Electrical & Electronics Bay", "category": "Workshop", "floor": "Mezzanine / Ground", "description": "Pneumatics, wiring harnesses, and circuit assembly." }
+    ],
+    "cameraOffset": { "dx": -48, "dy": 32, "dz": 56 },
+    "sourceRefs": [
+      "https://people.iith.ac.in/cws/",
+      "https://acr.iith.ac.in/assets/pdfs/INFRASTRUCTURE%20CSR%20PROPOSALS.docx.pdf"
+    ]
+  },
+  {
+    "id": "IITH-HR-SHED-02A",
+    "name": "Shed Lab 02A — Impact Mechanics Lab",
+    "shortName": "Shed 02A (IML)",
+    "category": "workshop_shed",
+    "zone": "Zone 2 — Workshop Sheds",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -306, "z": 128 },
+    "entranceNodeId": "ENT_SHED_02A",
+    "wgs84": { "lat": 17.59374, "lon": 78.12012 },
+    "footprint": { "width": 28, "depth": 14, "rotationDeg": 0 },
+    "floors": 1,
+    "floorLabel": "Single-storey lab shed",
+    "heightM": 7.6,
+    "areaNote": "Hosts MAE Impact Mechanics Lab beside Central Workshop",
+    "osmReference": "MAE official IML address: Shed No. 2A beside Central Workshop",
+    "verificationStatus": "VERIFIED",
+    "summary": "Independent steel-framed workshop shed housing the Department of Mechanical & Aerospace Engineering's Impact Mechanics Laboratory (IML), situated directly beside the Central Workshop.",
+    "architecturalFeatures": [
+      "Distinct low-slung steel portal frame shed with pitched roof",
+      "Acoustic insulated side panels and reinforced floor slab",
+      "Heavy equipment double-door bay opening onto service yard"
+    ],
+    "pois": [
+      { "id": "IML-MAIN", "name": "Impact Mechanics Laboratory (MAE)", "category": "Laboratory", "floor": "Ground", "description": "High-strain-rate testing & gas-gun experimental hall.", "restricted": true }
+    ],
+    "cameraOffset": { "dx": 42, "dy": 22, "dz": 40 },
+    "sourceRefs": [
+      "https://mae.iith.ac.in/labs/iml/index.html"
+    ]
+  },
+  {
+    "id": "IITH-HR-SHED-02B",
+    "name": "Shed Lab 02B & New Shed Extension",
+    "shortName": "Shed 02B",
+    "category": "workshop_shed",
+    "zone": "Zone 2 — Workshop Sheds",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -306, "z": 164 },
+    "entranceNodeId": "ENT_SHED_02B",
+    "wgs84": { "lat": 17.59342, "lon": 78.12012 },
+    "footprint": { "width": 26, "depth": 18.3, "rotationDeg": 0 },
+    "floors": 1,
+    "floorLabel": "Main shed + 15 m × 4.3 m lean-to extension",
+    "heightM": 7.4,
+    "areaNote": "Includes documented 15 m × 4.3 m new shed extension per NIT07 tender",
+    "osmReference": "Adjacent to Shed Lab 02B near Central Workshop",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "summary": "Workshop shed complex comprising the primary Shed Lab 02B bay alongside the documented 15 m × 4.3 m new shed extension (NIT07 tender). Explicitly distinct from the main 10,000 sq.ft. Central Workshop.",
+    "architecturalFeatures": [
+      "Primary steel-clad workshop bay with roof ventilators",
+      "Distinct 15 m × 4.3 m lean-to extension bay along south flank",
+      "Roll-up loading door & concrete service ramp"
+    ],
+    "pois": [
+      { "id": "S02B-EXT", "name": "New Workshop Extension (15 × 4.3 m)", "category": "Workshop", "floor": "Ground", "description": "Documented tender extension structure adjacent to Shed Lab 02B.", "restricted": true }
+    ],
+    "cameraOffset": { "dx": 42, "dy": 22, "dz": 44 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/NIT07_newshedatWorkshopsheds_digital.pdf"
+    ]
+  },
+  {
+    "id": "IITH-HR-UTIL-001",
+    "name": "Zone 2 Substation & Utility Block",
+    "shortName": "Substation",
+    "category": "utility",
+    "zone": "Zone 2 — Electrical & Utility Infrastructure",
+    "ownerSector": "SECTOR_05",
+    "position": { "x": -456, "z": 24 },
+    "entranceNodeId": "ENT_UTIL",
+    "wgs84": { "lat": 17.59468, "lon": 78.11870 },
+    "footprint": { "width": 22, "depth": 16, "rotationDeg": 0 },
+    "floors": 1,
+    "floorLabel": "Single-storey concrete utility hall",
+    "heightM": 6.4,
+    "areaNote": "Electrical substation, backup DG & water utility support",
+    "osmReference": "Zone 2 Electrical NIT support utility plot",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "summary": "Zone 2 electrical substation and backup utility structure serving the Hospital and Core Labs cluster. Restricted operational yard enclosed by perimeter safety fencing.",
+    "architecturalFeatures": [
+      "Precast concrete substation hall with acoustic intake louvers",
+      "Fenced outdoor transformer pad and safety bollards",
+      "Service driveway connecting directly west off campus road"
+    ],
+    "pois": [
+      { "id": "UTIL-SUB", "name": "HT Substation & Backup Generator Yard", "category": "Utility", "floor": "Ground", "description": "Restricted electrical maintenance zone.", "restricted": true }
+    ],
+    "cameraOffset": { "dx": -36, "dy": 24, "dz": 38 },
+    "sourceRefs": [
+      "https://iith.ac.in/assets/files/tenders/IITH_CMD_ELE_NIT_2024-25_33_Tendernotice.pdf#page=52"
+    ]
+  }
+]

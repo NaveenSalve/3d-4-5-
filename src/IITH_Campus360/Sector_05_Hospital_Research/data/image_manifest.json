@@ -1,0 +1,32 @@
+{
+  "manifestVersion": "1.0",
+  "sector": "Sector 05 — Hospital & Research Facilities",
+  "copyrightPolicy": "No third-party copyrighted photos downloaded or redistributed. No AI-generated photos used as architectural evidence. URLs are official references only.",
+  "folders": {
+    "hospital": [
+      { "imageId": "HOSP-REF-01", "assetId": "IITH-HR-HOSP-001", "url": "https://hospital.iith.ac.in/", "source": "IITH Hospital Official", "angle": "Services, floor distribution, pharmacy", "licensing": "Official institute reference", "confidence": "HIGH" },
+      { "imageId": "HOSP-REF-02", "assetId": "IITH-HR-HOSP-001", "url": "https://www.iith.ac.in/assets/files/pdf/BoG_MoM/39th%20BoG%20Minutes.pdf#page=8", "source": "39th BoG Minutes", "angle": "Inauguration history", "licensing": "Official public record", "confidence": "HIGH" }
+    ],
+    "married-student-housing": [
+      { "imageId": "MSH-REF-01", "assetId": "IITH-HR-MSH-001", "url": "https://www.iith.ac.in/assets/files/pdf/BoG_MoM/39th%20BoG%20Minutes.pdf#page=8", "source": "39th BoG Minutes", "angle": "Inauguration record (6 April 2022)", "licensing": "Official public record", "confidence": "HIGH" },
+      { "imageId": "MSH-REF-02", "assetId": "IITH-HR-MSH-002", "url": "https://iith.ac.in/assets/files/tenders/IITHCMDELENIT2024-2507tendernotice.pdf#page=160", "source": "IITH Master Plan Tender", "angle": "MSH plot footprint references", "licensing": "Official public tender", "confidence": "MEDIUM" }
+    ],
+    "core-labs": [
+      { "imageId": "CL-REF-01", "assetId": "IITH-HR-CORELAB-001", "url": "https://research.iith.ac.in/", "source": "IITH Research Facilities", "angle": "Institutional laboratory scope", "licensing": "Official institute reference", "confidence": "MEDIUM" },
+      { "imageId": "CL-REF-02", "assetId": "IITH-HR-CORELAB-001", "url": "https://ee.iith.ac.in/People/Staff.html", "source": "IITH EE Staff", "angle": "Core Labs technical occupancy", "licensing": "Official institute reference", "confidence": "MEDIUM" }
+    ],
+    "central-workshop": [
+      { "imageId": "CWS-REF-01", "assetId": "IITH-HR-CWS-001", "url": "https://people.iith.ac.in/cws/", "source": "IITH Central Workshop", "angle": "Shops & fabrication layout", "licensing": "Official institute reference", "confidence": "HIGH" },
+      { "imageId": "CWS-REF-02", "assetId": "IITH-HR-CWS-001", "url": "https://acr.iith.ac.in/assets/pdfs/INFRASTRUCTURE%20CSR%20PROPOSALS.docx.pdf", "source": "CSR Infrastructure Proposal", "angle": "10,000 sq.ft. shed, mezzanine & CNC bays", "licensing": "Official institute document", "confidence": "HIGH" }
+    ],
+    "shed-lab-02a": [
+      { "imageId": "IML-REF-01", "assetId": "IITH-HR-SHED-02A", "url": "https://mae.iith.ac.in/labs/iml/index.html", "source": "IITH MAE Impact Mechanics Lab", "angle": "Location verification: Shed No. 2A beside Central Workshop", "licensing": "Official institute reference", "confidence": "HIGH" }
+    ],
+    "shed-lab-02b": [
+      { "imageId": "S2B-REF-01", "assetId": "IITH-HR-SHED-02B", "url": "https://www.iith.ac.in/assets/files/tenders/NIT07_newshedatWorkshopsheds_digital.pdf", "source": "IITH Civil Tender NIT07", "angle": "15 m × 4.3 m new shed extension specification", "licensing": "Official public tender", "confidence": "HIGH" }
+    ],
+    "other-zone-2-utilities": [
+      { "imageId": "UTIL-REF-01", "assetId": "IITH-HR-UTIL-001", "url": "https://iith.ac.in/assets/files/tenders/IITH_CMD_ELE_NIT_2024-25_33_Tendernotice.pdf#page=52", "source": "IITH Electrical Tender", "angle": "Substation & electrical distribution reference", "licensing": "Official public tender", "confidence": "MEDIUM" }
+    ]
+  }
+}

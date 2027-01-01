@@ -1,0 +1,24 @@
+{
+  "auditDate": "2027-01-01",
+  "sideBySideComparisonStatus": "URL_REFERENCES_DOCUMENTED_LIVE_BINARY_IMAGES_NOT_DOWNLOADED",
+  "policy": "Zero fabricated URLs, zero AI-generated photos used as architectural evidence, zero copyrighted image redistribution.",
+  "researchedSources": [
+    { "id": "IGH-01", "buildingId": "IITH-SUP-IGH-001", "url": "https://www.apldw.co.jp/iith-2", "source": "APL design workshop", "status": "ACCESSIBLE_METADATA_CONFIRMED", "details": "11 m igeta bars, 2.85 m floor height, bengara red, 3 courtyards" },
+    { "id": "IGH-02", "buildingId": "IITH-SUP-IGH-001", "url": "https://architectures.jidipi.com/j00110596/en/international-guest-house-iit-hyderabad", "source": "JIDIPI", "status": "REFERENCE_LISTED", "details": "Exterior & courtyard photography" },
+    { "id": "CCE-01", "buildingId": "IITH-SUP-CCE-001", "url": "https://cce.iith.ac.in/img/gallery/convention_center_main.jpg", "source": "IITH CCE Official", "status": "REFERENCE_LISTED", "details": "Main exterior elevation" },
+    { "id": "CCE-02", "buildingId": "IITH-SUP-CCE-001", "url": "https://archello.com/", "source": "Archello / ArchDaily", "status": "ACCESSIBLE_METADATA_CONFIRMED", "details": "Exposed RC water-repellent, AAC mortar trowel, XPS roof, 14 village blocks, deep eaves" },
+    { "id": "TRP-01", "buildingId": "IITH-SUP-TRP-001", "url": "https://trp.iith.ac.in/images/trp.jpg", "source": "IITH TRP Official", "status": "ACCESSIBLE_METADATA_CONFIRMED", "details": "Raw exposed concrete + plaster + large glazing + steel/glass canopy" },
+    { "id": "TIP-01", "buildingId": "IITH-SUP-TIP-001", "url": "https://itic.iith.ac.in/static/media/iTIC%20Annual%20Report%202022-23.pdf", "source": "iTIC Annual Report", "status": "REFERENCE_LISTED", "details": "1.5 lakh sq.ft., 11 blocks, G+2 to G+4" },
+    { "id": "HOSP-01", "buildingId": "IITH-HR-HOSP-001", "url": "https://hospital.iith.ac.in/", "source": "IITH Hospital Official", "status": "ACCESSIBLE_METADATA_CONFIRMED", "details": "G+1 JICA building, fair-faced exposed concrete, 24×7 Emergency/Apollo Pharmacy" },
+    { "id": "CWS-01", "buildingId": "IITH-HR-CWS-001", "url": "https://people.iith.ac.in/cws/", "source": "IITH Central Workshop", "status": "ACCESSIBLE_METADATA_CONFIRMED", "details": "~10,000 sq.ft. industrial shed framework & shop inventory" },
+    { "id": "IML-01", "buildingId": "IITH-HR-SHED-02A", "url": "https://mae.iith.ac.in/labs/iml/index.html", "source": "IITH MAE IML", "status": "ACCESSIBLE_METADATA_CONFIRMED", "details": "Shed No. 2A beside Central Workshop" }
+  ],
+  "needsFieldPhotography": [
+    "Faculty Towers FT-1, FT-2, FT-3 individual close-up rear/side elevations",
+    "Staff Towers ST-1, ST-2 exterior facade & floor count confirmation",
+    "Married Student Housing MSH-A & MSH-B exterior elevations & exact block count",
+    "Core Labs (plot CL) north/south/east/west elevations",
+    "School Building (DAV) & PG Labs elevations",
+    "Badminton Shed, Swimming Pool Shed & Zone 2 Substation"
+  ]
+}

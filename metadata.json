@@ -1,0 +1,6 @@
+{
+  "name": "IIT Hyderabad Campus360 — Sector 04",
+  "description": "Interactive 3D architectural digital twin of IIT Hyderabad Sector 04 (Faculty, Staff & Support Facilities), covering Faculty Towers, Staff Towers, International Guest House, Convention Centre, TRP, TIP, School, PG Labs, and Support Sheds with GLB export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

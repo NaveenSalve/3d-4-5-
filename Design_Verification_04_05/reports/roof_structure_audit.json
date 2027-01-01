@@ -1,0 +1,11 @@
+{
+  "auditDate": "2027-01-01",
+  "roofEvaluations": [
+    { "id": "IITH-SUP-CCE-001", "current": "14 beveled rounded-rect extrusions (3.6–4.8 m overhang)", "gap": "Needs wider variable-radius organic curved cantilevers up to 9 m + XPS asphalt roof deck color.", "priority": "HIGH" },
+    { "id": "IITH-SUP-IGH-001", "current": "Flat RC slabs + louvers + solar strips", "gap": "Verify rooftop louver count & solar placement from aerial photography.", "priority": "LOW" },
+    { "id": "IITH-SUP-TRP-001", "current": "Flat stepped RC + curved hyperbolic tensile sail", "gap": "Matches brochure courtyard canopy concept; add perimeter steel tension cables.", "priority": "MEDIUM" },
+    { "id": "IITH-SUP-PGL-001", "current": "North-light sawtooth wedges", "gap": "Confirm actual bay count & orientation vs OSM aerial.", "priority": "MEDIUM" },
+    { "id": "IITH-HR-CWS-001", "current": "Gable pitched portal + ridge ventilator", "gap": "Well aligned with ~10k sq.ft. industrial shed; add subtle corrugated ridge flashing.", "priority": "LOW" },
+    { "id": "IITH-HR-SHED-02B", "current": "Main pitched bay + 15 m × 4.3 m lean-to extension", "gap": "Accurate tender dimensions; verify side attachment orientation on site.", "priority": "MEDIUM" }
+  ]
+}

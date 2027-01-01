@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+    background-color: #dce6f0;
+    color: #14202c;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-mono {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Custom hairline scrollbars for overlays */
+.s04-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.s04-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.s04-scroll::-webkit-scrollbar-thumb {
+  background: rgba(20, 32, 44, 0.2);
+  border-radius: 999px;
+}
+.s04-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 32, 44, 0.35);
+}

@@ -1,0 +1,472 @@
+[
+  {
+    "id": "IITH-SUP-IGH-001",
+    "name": "International Guest House",
+    "shortName": "IGH",
+    "category": "guest_house",
+    "zone": "Zone 1 — North Support Cluster",
+    "position": { "x": -60, "z": -165 },
+    "wgs84": { "lat": 17.59639, "lon": 78.12243 },
+    "footprint": { "width": 112, "depth": 64, "rotationDeg": 0 },
+    "floors": 5,
+    "floorLabel": "G+4 (5 storeys)",
+    "heightM": 16.2,
+    "areaSqm": 30123,
+    "areaNote": "30,123 m² reported total built-up area",
+    "completed": "2022",
+    "architect": "University of Tokyo IITH Campus Design Team + NIHON SEKKEI + APL design workshop",
+    "osmReference": "Pending live Overpass export (Kandi Plus Code H4Q9+2W)",
+    "verificationStatus": "verified",
+    "summary": "Flagship reinforced-concrete guest house completed in 2022. Organized in a crisscross igeta bar grid of 11 m wide wings enclosing three shaded courtyards with strategic voids for natural cross-ventilation.",
+    "architecturalFeatures": [
+      "Crisscross igeta concrete bar grid (11 m structural bays)",
+      "Three landscaped internal courtyards with wind-venting voids",
+      "Distinctive bengara (iron-oxide red) structural columns & galleries",
+      "Projecting horizontal floor slabs (2.85 m floor-to-floor clearance)",
+      "Exposed board-formed concrete exterior with deep shading corridors"
+    ],
+    "pois": [
+      { "id": "IGH-RECEP", "name": "Main Reception & Lobby", "category": "Hospitality", "floor": "Ground", "description": "South-facing ceremonial arrival portico off the northern campus loop." },
+      { "id": "IGH-COURT", "name": "Central Tri-Courtyard Garden", "category": "Landscape", "floor": "Ground", "description": "Interconnected passive-cooling courtyards with shade trees and paved walkways." },
+      { "id": "IGH-DINING", "name": "Guest Dining & Lounge Wing", "category": "Dining", "floor": "1st Floor", "description": "Overlooks the central landscaped courtyard and south approach." }
+    ],
+    "cameraOffset": { "dx": 92, "dy": 58, "dz": 112 },
+    "sourceRefs": [
+      "https://www.apldw.co.jp/iith-2",
+      "https://architectures.jidipi.com/j00110596/en/international-guest-house-iit-hyderabad",
+      "https://ir.iith.ac.in/photo_gallery"
+    ]
+  },
+  {
+    "id": "IITH-RES-FT1-001",
+    "name": "Faculty Tower 1 (FT-1)",
+    "shortName": "FT-1",
+    "category": "faculty_housing",
+    "zone": "Zone 1 — Faculty Residential",
+    "position": { "x": -118, "z": -48 },
+    "wgs84": { "lat": 17.59533, "lon": 78.12189 },
+    "footprint": { "width": 32, "depth": 24, "rotationDeg": 0 },
+    "floors": 19,
+    "floorLabel": "G+18 (19 storeys)",
+    "heightM": 58.5,
+    "areaNote": "Type-C 2BHK flats (~1,278 sq.ft. each)",
+    "completed": "2020",
+    "architect": "IITH Campus Master Plan Residential Phase",
+    "osmReference": "Kandi residential high-rise cluster (west tower)",
+    "verificationStatus": "verified",
+    "summary": "19-storey residential tower housing Type-C 2BHK faculty apartments. Features a compact double-bar cruciform plan with corner recessed balconies and central lift/stair core.",
+    "architecturalFeatures": [
+      "Distinct compact cruciform 2BHK floor plate",
+      "Projecting cantilevered corner balconies with glass-metal rails",
+      "Vertical utility/service shaft fins in warm plaster & grey concrete",
+      "Stilt/ground arrival portico with drop-off bay",
+      "Rooftop solar array pergola and elevator machine room"
+    ],
+    "pois": [
+      { "id": "FT1-LOBBY", "name": "FT-1 Entrance Lobby & Drop-off", "category": "Residential", "floor": "Ground", "description": "Covered portico facing the faculty residential avenue." }
+    ],
+    "cameraOffset": { "dx": -58, "dy": 42, "dz": 76 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13",
+      "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3"
+    ]
+  },
+  {
+    "id": "IITH-RES-FT2-001",
+    "name": "Faculty Tower 2 (FT-2)",
+    "shortName": "FT-2",
+    "category": "faculty_housing",
+    "zone": "Zone 1 — Faculty Residential",
+    "position": { "x": -62, "z": -48 },
+    "wgs84": { "lat": 17.59533, "lon": 78.12242 },
+    "footprint": { "width": 36, "depth": 26, "rotationDeg": 0 },
+    "floors": 19,
+    "floorLabel": "G+18 (19 storeys)",
+    "heightM": 59.5,
+    "areaNote": "Type-B 3BHK flats (~1,638 sq.ft. each)",
+    "completed": "2020",
+    "architect": "IITH Campus Master Plan Residential Phase",
+    "osmReference": "Kandi residential high-rise cluster (center tower)",
+    "verificationStatus": "verified",
+    "summary": "19-storey residential tower housing Type-B 3BHK faculty apartments. Features a broader H-plan footprint with deep dual-orientation balconies and central breeze breezeway.",
+    "architecturalFeatures": [
+      "Broader H-shaped 3BHK floor plate distinct from FT-1 and FT-3",
+      "Continuous horizontal balcony bands with vertical accent fins",
+      "Shaded ground-floor podium lounge & mailbox court",
+      "Solar water heater bank and water tank penthouse on roof"
+    ],
+    "pois": [
+      { "id": "FT2-LOBBY", "name": "FT-2 Entrance & Resident Lawn", "category": "Residential", "floor": "Ground", "description": "Connects to pedestrian walkway leading north to IGH." }
+    ],
+    "cameraOffset": { "dx": 42, "dy": 42, "dz": 82 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13",
+      "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3"
+    ]
+  },
+  {
+    "id": "IITH-RES-FT3-001",
+    "name": "Faculty Tower 3 (FT-3)",
+    "shortName": "FT-3",
+    "category": "faculty_housing",
+    "zone": "Zone 1 — Faculty Residential",
+    "position": { "x": -4, "z": -48 },
+    "wgs84": { "lat": 17.59533, "lon": 78.12296 },
+    "footprint": { "width": 40, "depth": 28, "rotationDeg": 0 },
+    "floors": 19,
+    "floorLabel": "G+18 (19 storeys)",
+    "heightM": 61.0,
+    "areaNote": "Type-A 4BHK flats (~1,987 sq.ft. each)",
+    "completed": "2021",
+    "architect": "IITH Campus Master Plan Residential Phase",
+    "osmReference": "Kandi residential high-rise cluster (east tower)",
+    "verificationStatus": "verified",
+    "summary": "Largest of the three Faculty Towers, housing Type-A 4BHK apartments. Positioned immediately west of the Convention Centre plaza with stepped wing massing and wrap-around balconies.",
+    "architecturalFeatures": [
+      "Largest 4BHK stepped-wing footprint with sky-terrace recesses",
+      "Wrap-around deep living balconies for solar shading",
+      "Pronounced architectural crown frame & rooftop solar pergola",
+      "Dedicated drop-off loop facing the central residential green"
+    ],
+    "pois": [
+      { "id": "FT3-LOBBY", "name": "FT-3 Main Foyer", "category": "Residential", "floor": "Ground", "description": "Eastern faculty tower facing Convention Centre pedestrian link." }
+    ],
+    "cameraOffset": { "dx": 56, "dy": 44, "dz": 82 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13",
+      "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3"
+    ]
+  },
+  {
+    "id": "IITH-RES-ST1-001",
+    "name": "Staff Tower 1 (ST-1)",
+    "shortName": "ST-1",
+    "category": "staff_housing",
+    "zone": "Zone 1 — Staff Residential",
+    "position": { "x": -96, "z": 48 },
+    "wgs84": { "lat": 17.59447, "lon": 78.12210 },
+    "footprint": { "width": 34, "depth": 18, "rotationDeg": 0 },
+    "floors": 12,
+    "floorLabel": "G+11 (12 storeys)",
+    "heightM": 37.5,
+    "areaNote": "Staff residential slab block",
+    "completed": "2020",
+    "architect": "IITH Campus Master Plan Residential Phase",
+    "osmReference": "Kandi staff housing cluster (west block)",
+    "verificationStatus": "verified",
+    "summary": "Independent staff residential tower south of Faculty Towers. Distinct linear slab proportions with warm terracotta-tinted sunshades, twin external stair cores, and shaded ground verandah.",
+    "architecturalFeatures": [
+      "Linear double-loaded slab distinct from Faculty Tower footprints",
+      "Warm cream stucco facade with terracotta vertical shading fins",
+      "External ventilated staircase cores on east and west flanks",
+      "Shared landscaped play area along south perimeter"
+    ],
+    "pois": [
+      { "id": "ST1-LOBBY", "name": "ST-1 Entry Portico & Play Court", "category": "Residential", "floor": "Ground", "description": "Direct pedestrian access to campus school corridor." }
+    ],
+    "cameraOffset": { "dx": -56, "dy": 32, "dz": 66 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13"
+    ]
+  },
+  {
+    "id": "IITH-RES-ST2-001",
+    "name": "Staff Tower 2 (ST-2)",
+    "shortName": "ST-2",
+    "category": "staff_housing",
+    "zone": "Zone 1 — Staff Residential",
+    "position": { "x": -36, "z": 48 },
+    "wgs84": { "lat": 17.59447, "lon": 78.12266 },
+    "footprint": { "width": 34, "depth": 18, "rotationDeg": 0 },
+    "floors": 14,
+    "floorLabel": "G+13 (14 storeys)",
+    "heightM": 43.5,
+    "areaNote": "Staff residential block (slightly taller eastern wing)",
+    "completed": "2021",
+    "architect": "IITH Campus Master Plan Residential Phase",
+    "osmReference": "Kandi staff housing cluster (east block)",
+    "verificationStatus": "verified",
+    "summary": "Second staff residential tower positioned east of ST-1 and south of FT-2/FT-3. Incorporates an offset corner wing, deep recessed loggia balconies, and covered bicycle parking.",
+    "architecturalFeatures": [
+      "Asymmetric offset wing adding 2 storeys over ST-1",
+      "Continuous precast drip-course ledges and brise-soleil screens",
+      "Shaded ground-level parking and community notice foyer"
+    ],
+    "pois": [
+      { "id": "ST2-LOBBY", "name": "ST-2 Ground Entry & Utility Wing", "category": "Residential", "floor": "Ground", "description": "Faces the Isthara Circle approach spine." }
+    ],
+    "cameraOffset": { "dx": 52, "dy": 36, "dz": 68 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13"
+    ]
+  },
+  {
+    "id": "IITH-SUP-CCE-001",
+    "name": "Convention Centre / CCE",
+    "shortName": "CCE",
+    "category": "convention",
+    "zone": "Zone 1 — East Institutional Node",
+    "position": { "x": 112, "z": -56 },
+    "wgs84": { "lat": 17.59541, "lon": 78.12406 },
+    "footprint": { "width": 108, "depth": 78, "rotationDeg": 0 },
+    "floors": 3,
+    "floorLabel": "G+2 (Village Pavilion Cluster)",
+    "heightM": 15.8,
+    "areaNote": "14 interconnected pavilions · 36 curved cantilevers up to 9 m",
+    "completed": "2022",
+    "architect": "University of Tokyo Campus Design Team + NIHON SEKKEI",
+    "osmReference": "Kandi Convention Centre (Plus Code H4Q9+2W)",
+    "verificationStatus": "verified",
+    "summary": "Conceived as a 'village' of 14 independent concrete pavilions rather than a monolith, situated east of the Faculty Towers. Connected by shaded ground colonnades and 2nd-floor sky alleys, capped with sweeping curved eaves.",
+    "architecturalFeatures": [
+      "14 modular pavilion blocks separated by expansion joints",
+      "Sweeping curved roof cantilevers (inspired by deep Indian eaves)",
+      "Elevated 2nd-floor 'sky alleys' bridging pavilion courts",
+      "Double-height Auditorium 1 volume (430-seat capacity)",
+      "Block E Ground Floor hosts the official CCE Office"
+    ],
+    "pois": [
+      { "id": "CCE-OFFICE", "name": "CCE Office — Block E, Ground Floor", "category": "Administration", "floor": "Ground (Block E)", "description": "Official Centre for Continuing Education administrative headquarters." },
+      { "id": "CCE-AUD1", "name": "Auditorium 1 (430 Seats)", "category": "Auditorium", "floor": "Ground", "description": "Main plenary auditorium for convocations and international conferences." },
+      { "id": "CCE-SEMINAR", "name": "Meeting & Seminar Halls Complex", "category": "Conference", "floor": "Ground–2nd", "description": "Multi-room seminar and breakout wings around shaded courtyards." }
+    ],
+    "cameraOffset": { "dx": 96, "dy": 56, "dz": 96 },
+    "sourceRefs": [
+      "https://cce.iith.ac.in/",
+      "https://cce.iith.ac.in/gallery.html",
+      "https://cce.iith.ac.in/meeting-halls.html",
+      "https://cce.iith.ac.in/img/gallery/convention_center_main.jpg"
+    ]
+  },
+  {
+    "id": "IITH-SUP-TRP-001",
+    "name": "Technology Research Park (TRP)",
+    "shortName": "TRP",
+    "category": "research_park",
+    "zone": "Zone 1 — Industry R&D Corridor",
+    "position": { "x": 146, "z": 92 },
+    "wgs84": { "lat": 17.59407, "lon": 78.12438 },
+    "footprint": { "width": 96, "depth": 68, "rotationDeg": 0 },
+    "floors": 5,
+    "floorLabel": "G+2 to G+4 (11 interconnected blocks)",
+    "heightM": 21.5,
+    "areaSqm": 13935,
+    "areaNote": "~1,50,000 sq.ft. · Distinct from TIP",
+    "completed": "2023",
+    "architect": "IITH Indo-Japanese R&D Infrastructure Program",
+    "osmReference": "East of Isthara Circle, west of Isthara Food Court",
+    "verificationStatus": "verified",
+    "summary": "Industry R&D and collaborative research park positioned east of Isthara Circle and immediately west of Isthara Food Court. Comprises 11 varied-height concrete towers linked around a central tensile-canopied courtyard.",
+    "architecturalFeatures": [
+      "11 stepped concrete blocks linked by glazed bridges",
+      "0.6–1.5 m cantilevered horizontal floor slabs",
+      "Central courtyard with sculptural tensile fabric canopy",
+      "Hybrid exposed concrete, painted plaster & curtain-wall glazing",
+      "Deep entrance canopy facing Isthara Circle approach road"
+    ],
+    "pois": [
+      { "id": "TRP-DRY", "name": "27 Dry Research Labs", "category": "Research", "floor": "1st–4th Floors", "description": "Facility record housing 27 reconfigurable dry R&D labs (electronics, computing, design)." },
+      { "id": "TRP-WET", "name": "20 Wet Research Labs", "category": "Research", "floor": "Ground–3rd Floors", "description": "Facility record housing 20 wet labs for materials, biotech & chemical R&D." },
+      { "id": "TRP-CONF", "name": "15 Conference Rooms & 2 Seminar Rooms", "category": "Collaboration", "floor": "All Levels", "description": "Dedicated industry-academia meeting spaces and 2 administrative offices." }
+    ],
+    "cameraOffset": { "dx": 86, "dy": 48, "dz": 84 },
+    "sourceRefs": [
+      "https://trp.iith.ac.in/",
+      "https://trp.iith.ac.in/gallery/index.html",
+      "https://trp.iith.ac.in/TRP%20Brochure%20May%202024.pdf",
+      "https://trp.iith.ac.in/images/trp.jpg"
+    ]
+  },
+  {
+    "id": "IITH-SUP-IST-001",
+    "name": "Isthara Food Court (Spatial Reference)",
+    "shortName": "Isthara",
+    "category": "landmark",
+    "zone": "Zone 1 — Spatial Reference Landmark",
+    "position": { "x": 230, "z": 92 },
+    "wgs84": { "lat": 17.59407, "lon": 78.12517 },
+    "footprint": { "width": 38, "depth": 24, "rotationDeg": 0 },
+    "floors": 1,
+    "floorLabel": "Single-storey canopy pavilion",
+    "heightM": 6.8,
+    "osmReference": "Immediately east of TRP along campus spine",
+    "verificationStatus": "spatial_reference",
+    "summary": "Key spatial validation landmark located immediately east of the Technology Research Park (TRP). Included to anchor the Isthara Circle → TRP → Isthara Food Court east–west axis from the official campus map.",
+    "architecturalFeatures": [
+      "Open-sided steel dining pavilion with pitched eaves",
+      "Outdoor shaded seating deck and tensile umbrella court"
+    ],
+    "pois": [
+      { "id": "IST-COURT", "name": "Dining Deck & Vendors", "category": "Amenities", "floor": "Ground", "description": "Popular student and researcher food court adjacent to TRP." }
+    ],
+    "cameraOffset": { "dx": 48, "dy": 28, "dz": 48 },
+    "sourceRefs": [
+      "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3"
+    ]
+  },
+  {
+    "id": "IITH-SUP-TIP-001",
+    "name": "Technology Innovation Park (TIP)",
+    "shortName": "TIP",
+    "category": "innovation_park",
+    "zone": "Zone 1 — Incubation & Startup Hub",
+    "position": { "x": 146, "z": 188 },
+    "wgs84": { "lat": 17.59320, "lon": 78.12438 },
+    "footprint": { "width": 92, "depth": 58, "rotationDeg": 0 },
+    "floors": 5,
+    "floorLabel": "G+2 to G+4 (11 expansion-joint blocks)",
+    "heightM": 20.4,
+    "areaSqm": 13935,
+    "areaNote": "~1.5 lakh sq.ft. incubation hub · Separate from TRP",
+    "completed": "2022–2023",
+    "architect": "IITH Campus Design Team + Incubation Infrastructure Wing",
+    "osmReference": "South of TRP across landscaped access road",
+    "verificationStatus": "verified",
+    "summary": "Dedicated Technology Innovation / Incubation Park housing iTIC Incubator, deep-tech startups, and placement/career offices. Deliberately modeled independently from TRP across the dividing service road.",
+    "architecturalFeatures": [
+      "11 distinct structural blocks partitioned by expansion joints",
+      "Double-height 'Mega Lab' plinth across Ground & 1st Floors",
+      "Stepped G+2 to G+4 upper floors with horizontal brise-soleil fins",
+      "Dedicated glass-roofed startup atrium and landscaped parking court"
+    ],
+    "pois": [
+      { "id": "TIP-ITIC", "name": "iTIC Incubator Headquarters", "category": "Incubation", "floor": "1st–2nd Floors", "description": "Official IITH deep-tech startup incubator, maker studios & co-working bays." },
+      { "id": "TIP-STARTUP", "name": "Startup Incubation & Modular Labs", "category": "Startup Hub", "floor": "2nd–4th Floors", "description": "Modular dry and wet incubation bays separated from heavy ground Mega Labs." },
+      { "id": "TIP-OCS", "name": "Career & Placement Offices (OCS)", "category": "Student Services", "floor": "Ground/1st Floor", "description": "Industry outreach, placement interview suites & seminar zones." }
+    ],
+    "cameraOffset": { "dx": 82, "dy": 46, "dz": 84 },
+    "sourceRefs": [
+      "https://itic.iith.ac.in/",
+      "https://itic.iith.ac.in/contact-us",
+      "https://itic.iith.ac.in/static/media/iTIC%20Annual%20Report%202022-23.pdf#page=79",
+      "https://ocs.iith.ac.in/Placement%20Brochures/MDI%20Placement%20Brochure%202026.pdf"
+    ]
+  },
+  {
+    "id": "IITH-SUP-SCH-001",
+    "name": "IITH School Building (DAV Public School)",
+    "shortName": "School",
+    "category": "education",
+    "zone": "Zone 1 — Community Facilities",
+    "position": { "x": -168, "z": 138 },
+    "wgs84": { "lat": 17.59365, "lon": 78.12142 },
+    "footprint": { "width": 64, "depth": 52, "rotationDeg": 0 },
+    "floors": 3,
+    "floorLabel": "G+2 (3 storeys)",
+    "heightM": 12.2,
+    "areaNote": "U-shaped courtyard academic block + assembly court",
+    "osmReference": "Campus residential community school plot",
+    "verificationStatus": "verified",
+    "summary": "On-campus school building serving children of faculty, staff, and Kandi residents. Low-rise U-shaped courtyard typology with shaded verandah corridors, stepped entrance porch, and adjacent fenced outdoor playfield.",
+    "architecturalFeatures": [
+      "U-shaped 3-storey classroom wings enclosing assembly courtyard",
+      "Continuous recessed verandah corridors for tropical shading",
+      "Terracotta parapet trim and pitched entrance canopy",
+      "Adjacent fenced multi-sport playground & court"
+    ],
+    "pois": [
+      { "id": "SCH-COURT", "name": "Central Assembly Courtyard", "category": "Education", "floor": "Ground", "description": "Paved courtyard used for morning assembly and school events." },
+      { "id": "SCH-PLAY", "name": "School Playfield", "category": "Recreation", "floor": "Ground", "description": "Outdoor play area adjoining the western classroom wing." }
+    ],
+    "cameraOffset": { "dx": -66, "dy": 38, "dz": 74 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13",
+      "https://www.iith.ac.in/about/campus_services/"
+    ]
+  },
+  {
+    "id": "IITH-SUP-PGL-001",
+    "name": "PG Labs Complex",
+    "shortName": "PG Labs",
+    "category": "labs",
+    "zone": "Zone 1 — Research Support Infrastructure",
+    "position": { "x": -44, "z": 158 },
+    "wgs84": { "lat": 17.59347, "lon": 78.12259 },
+    "footprint": { "width": 74, "depth": 44, "rotationDeg": 0 },
+    "floors": 2,
+    "floorLabel": "Low-rise modular bays (3 sheds)",
+    "heightM": 10.6,
+    "areaNote": "3 interconnected sawtooth-roof lab bays + service yard",
+    "osmReference": "Zone 1 PG Labs / Central Workshop support corridor",
+    "verificationStatus": "verified",
+    "summary": "Modular Post-Graduate Research Labs cluster built as three interconnected high-bay structures with north-light sawtooth skylights, external ventilation ducts, and an adjacent equipment service yard.",
+    "architecturalFeatures": [
+      "Three parallel steel-and-concrete laboratory bays",
+      "North-facing sawtooth clerestory skylights for glare-free daylight",
+      "Exposed galvanized HVAC duct runs and roof exhaust stacks",
+      "Covered central spine walkway linking all three bays"
+    ],
+    "pois": [
+      { "id": "PGL-BAY1", "name": "Bay A — Manufacturing & Materials", "category": "Laboratory", "floor": "Ground", "description": "Heavy fabrication & materials testing lab bay." },
+      { "id": "PGL-BAY2", "name": "Bay B — Thermal & Fluids PG Lab", "category": "Laboratory", "floor": "Ground", "description": "High-bay research instrumentation floor." },
+      { "id": "PGL-BAY3", "name": "Bay C — Impact & Structural Testing", "category": "Laboratory", "floor": "Ground", "description": "Dedicated heavy floor slab and overhead gantry zone." }
+    ],
+    "cameraOffset": { "dx": 52, "dy": 32, "dz": 68 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13",
+      "https://people.iith.ac.in/cws/",
+      "https://mae.iith.ac.in/labs/submanuf/index.html",
+      "https://mae.iith.ac.in/labs/iml/index.html"
+    ]
+  },
+  {
+    "id": "IITH-SUP-BDS-001",
+    "name": "Badminton Shed",
+    "shortName": "Badminton Shed",
+    "category": "support_shed",
+    "zone": "Zone 1 / Linked Sector 03 Interface",
+    "position": { "x": -196, "z": -48 },
+    "wgs84": { "lat": 17.59533, "lon": 78.12115 },
+    "footprint": { "width": 36, "depth": 22, "rotationDeg": 0 },
+    "floors": 1,
+    "floorLabel": "Long-span steel portal shed",
+    "heightM": 10.5,
+    "osmReference": "Zone 1 Tender inventory — linked to Sector 03 Sports",
+    "verificationStatus": "linked_sector_03",
+    "linkedCanonicalId": "IITH-SPT-BAD-001",
+    "linkedSector": "Sector 03 — Sports & Recreation",
+    "summary": "Standalone steel-truss Badminton Shed maintained under Zone 1 Civil Maintenance Tender. Explicitly linked to Sector 03 canonical asset IITH-SPT-BAD-001 to prevent duplication with primary sports venues.",
+    "architecturalFeatures": [
+      "Curved steel portal frame roof with standing-seam cladding",
+      "Translucent polycarbonate clerestory ventilation band",
+      "Louvred gable end walls and perimeter concrete plinth"
+    ],
+    "pois": [
+      { "id": "BDS-COURT", "name": "Indoor Badminton Courts (Covered)", "category": "Sports Support", "floor": "Ground", "description": "Linked to Sector 03 Sports & Recreation canonical registry." }
+    ],
+    "cameraOffset": { "dx": -48, "dy": 26, "dz": 48 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13"
+    ]
+  },
+  {
+    "id": "IITH-SUP-SPS-001",
+    "name": "Swimming Pool Shed",
+    "shortName": "Pool Shed",
+    "category": "support_shed",
+    "zone": "Zone 1 / Linked Sector 03 Interface",
+    "position": { "x": -196, "z": 10 },
+    "wgs84": { "lat": 17.59481, "lon": 78.12115 },
+    "footprint": { "width": 42, "depth": 24, "rotationDeg": 0 },
+    "floors": 1,
+    "floorLabel": "Open-sided arched truss canopy shed",
+    "heightM": 11.4,
+    "osmReference": "Zone 1 Tender inventory — linked to Sector 03 Sports",
+    "verificationStatus": "linked_sector_03",
+    "linkedCanonicalId": "IITH-SPT-SWP-001",
+    "linkedSector": "Sector 03 — Sports & Recreation",
+    "summary": "Open-sided long-span steel canopy shed shielding the campus lap pool basin, maintained under Zone 1 Civil Maintenance Tender. Explicitly linked to Sector 03 canonical asset IITH-SPT-SWP-001.",
+    "architecturalFeatures": [
+      "Long-span arched steel truss roof over tiled pool basin",
+      "Side-wall wind louvers and translucent daylight strips",
+      "Adjacent changing/pump-house annex block"
+    ],
+    "pois": [
+      { "id": "SPS-POOL", "name": "Covered Lap Pool Basin", "category": "Sports Support", "floor": "Ground", "description": "Linked to Sector 03 Sports & Recreation canonical registry." }
+    ],
+    "cameraOffset": { "dx": -52, "dy": 28, "dz": 52 },
+    "sourceRefs": [
+      "https://www.iith.ac.in/assets/files/tenders/Tendernotice_1-2026.pdf#page=13"
+    ]
+  }
+]

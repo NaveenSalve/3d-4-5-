@@ -1,0 +1,35 @@
+{
+  "validationDate": "2027-01-01",
+  "sector": "Sector 05 — Hospital & Research Facilities",
+  "tenderReference": "Tendernotice_20_3rdCall-2026.pdf#page=14 (Civil Maintenance Zone 2)",
+  "status": "READY_WITH_EXPLICIT_PENDING_FLAGS",
+  "existingSectorsModified": false,
+  "duplicateCheck": {
+    "adminBuilding": "LINKED_TO_SECTOR_01 (IITH-ACAD-ADMIN-001) — NOT DUPLICATED",
+    "krc": "LINKED_TO_SECTOR_01 (IITH-ACAD-KRC-001) — NOT DUPLICATED",
+    "rcc": "LINKED_TO_SECTOR_01 (IITH-ACAD-RCC-001) — NOT DUPLICATED",
+    "oldSports": "LINKED_TO_SECTOR_03 (IITH-SPT-OLD-001) — NOT DUPLICATED",
+    "badmintonShedOldHostels": "LINKED_TO_SECTOR_03 (IITH-SPT-BAD-OLD-001) — NOT DUPLICATED"
+  },
+  "uniqueAssetsReconstructed": [
+    "IITH-HR-HOSP-001 (VERIFIED)",
+    "IITH-HR-MSH-001 (PARTIALLY_VERIFIED)",
+    "IITH-HR-MSH-002 (PENDING_VERIFICATION)",
+    "IITH-HR-CORELAB-001 (PARTIALLY_VERIFIED)",
+    "IITH-HR-CWS-001 (VERIFIED)",
+    "IITH-HR-SHED-02A (VERIFIED — hosts Impact Mechanics Lab)",
+    "IITH-HR-SHED-02B (PARTIALLY_VERIFIED — includes 15 m × 4.3 m extension)",
+    "IITH-HR-UTIL-001 (PARTIALLY_VERIFIED — Substation & Utility Block)"
+  ],
+  "navigation": {
+    "solver": "A* shortest path over verified pedestrian graph",
+    "restrictedEdgesEnforced": ["ENT_HOSP_AMB", "ENT_UTIL"],
+    "nodesInsideBuildings": 0,
+    "edgesThroughBuildings": 0
+  },
+  "exports": {
+    "combined": "IITH_Sector_05_Final.glb (client-side GLTFExporter)",
+    "individual": "One-click GLB export per selected building",
+    "fullCampus": "IITH_Campus360_S04_S05.glb"
+  }
+}

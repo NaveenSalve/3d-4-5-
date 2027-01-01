@@ -1,0 +1,69 @@
+{
+  "tenderReference": "Tendernotice_20_3rdCall-2026.pdf#page=14 — Civil Maintenance Zone 2",
+  "policy": "Zero duplicate buildings permitted. Facilities already owned by Sectors 01, 02, or 03 are cross-referenced via canonical IDs only and are NOT recreated inside Sector 05.",
+  "mappings": [
+    {
+      "zone2Item": "Administrative Building",
+      "canonicalId": "IITH-ACAD-ADMIN-001",
+      "ownerSector": "Sector 01 — Academic Core",
+      "action": "LINK_ONLY_NO_DUPLICATE",
+      "status": "Referenced"
+    },
+    {
+      "zone2Item": "Knowledge Resource Centre (KRC)",
+      "canonicalId": "IITH-ACAD-KRC-001",
+      "ownerSector": "Sector 01 — Academic Core",
+      "action": "LINK_ONLY_NO_DUPLICATE",
+      "status": "Referenced"
+    },
+    {
+      "zone2Item": "Research Centre Complex (RCC)",
+      "canonicalId": "IITH-ACAD-RCC-001",
+      "ownerSector": "Sector 01 — Academic Core",
+      "action": "LINK_ONLY_NO_DUPLICATE",
+      "status": "Referenced"
+    },
+    {
+      "zone2Item": "Old Sports Facilities",
+      "canonicalId": "IITH-SPT-OLD-001",
+      "ownerSector": "Sector 03 — Sports & Recreation",
+      "action": "LINK_ONLY_NO_DUPLICATE",
+      "status": "Referenced"
+    },
+    {
+      "zone2Item": "Badminton Shed near Old Hostels",
+      "canonicalId": "IITH-SPT-BAD-OLD-001",
+      "ownerSector": "Sector 03 — Sports & Recreation (cross-check with Sector 02)",
+      "action": "LINK_ONLY_NO_DUPLICATE",
+      "status": "Pending field confirmation"
+    },
+    {
+      "zone2Item": "Hospital Building",
+      "canonicalId": "IITH-HR-HOSP-001",
+      "ownerSector": "Sector 05 — Hospital & Research Facilities",
+      "action": "RECONSTRUCTED_IN_SECTOR_05",
+      "status": "Active"
+    },
+    {
+      "zone2Item": "Married Student Housing (MSH)",
+      "canonicalId": "IITH-HR-MSH-001 / IITH-HR-MSH-002",
+      "ownerSector": "Sector 05 — Hospital & Research Facilities",
+      "action": "RECONSTRUCTED_IN_SECTOR_05",
+      "status": "Active"
+    },
+    {
+      "zone2Item": "Core Labs",
+      "canonicalId": "IITH-HR-CORELAB-001",
+      "ownerSector": "Sector 05 — Hospital & Research Facilities",
+      "action": "RECONSTRUCTED_IN_SECTOR_05",
+      "status": "Active"
+    },
+    {
+      "zone2Item": "Central Workshop & Sheds (02A IML, 02B + 15×4.3 m ext.)",
+      "canonicalId": "IITH-HR-CWS-001 / IITH-HR-SHED-02A / IITH-HR-SHED-02B",
+      "ownerSector": "Sector 05 — Hospital & Research Facilities",
+      "action": "RECONSTRUCTED_IN_SECTOR_05",
+      "status": "Active"
+    }
+  ]
+}
