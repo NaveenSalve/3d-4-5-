@@ -126,6 +126,52 @@ export function createSector04Materials(maxAnisotropy = 4): Sector04MaterialLibr
   );
   textures.push(paverTex);
 
+  // Linear PBR roughness map (NoColorSpace) for board-formed concrete & stone pavers
+  const concRoughCanvas = document.createElement('canvas');
+  concRoughCanvas.width = 256;
+  concRoughCanvas.height = 256;
+  const crCtx = concRoughCanvas.getContext('2d')!;
+  crCtx.fillStyle = 'rgb(212,212,212)';
+  crCtx.fillRect(0, 0, 256, 256);
+  for (let y = 0; y < 256; y += 32) {
+    const shade = 200 + Math.floor(seeded(y + 11) * 30);
+    crCtx.fillStyle = `rgb(${shade},${shade},${shade})`;
+    crCtx.fillRect(0, y, 256, 31);
+    crCtx.fillStyle = 'rgb(242,242,242)';
+    crCtx.fillRect(0, y + 31, 256, 1);
+  }
+  const concreteRoughTex = new THREE.CanvasTexture(concRoughCanvas);
+  concreteRoughTex.colorSpace = THREE.NoColorSpace;
+  concreteRoughTex.wrapS = THREE.RepeatWrapping;
+  concreteRoughTex.wrapT = THREE.RepeatWrapping;
+  concreteRoughTex.repeat.set(2, 2);
+  concreteRoughTex.anisotropy = aniso;
+  concreteRoughTex.needsUpdate = true;
+  textures.push(concreteRoughTex);
+
+  const paverRoughCanvas = document.createElement('canvas');
+  paverRoughCanvas.width = 256;
+  paverRoughCanvas.height = 256;
+  const prCtx = paverRoughCanvas.getContext('2d')!;
+  prCtx.fillStyle = 'rgb(246,246,246)';
+  prCtx.fillRect(0, 0, 256, 256);
+  for (let y = 0; y < 256; y += 32) {
+    const off = (y / 32) % 2 === 0 ? 0 : 16;
+    for (let x = -32; x < 288; x += 32) {
+      const v = 202 + Math.floor(seeded(x * 5 + y * 11) * 30);
+      prCtx.fillStyle = `rgb(${v},${v},${v})`;
+      prCtx.fillRect(x + off + 2, y + 2, 28, 28);
+    }
+  }
+  const paverRoughTex = new THREE.CanvasTexture(paverRoughCanvas);
+  paverRoughTex.colorSpace = THREE.NoColorSpace;
+  paverRoughTex.wrapS = THREE.RepeatWrapping;
+  paverRoughTex.wrapT = THREE.RepeatWrapping;
+  paverRoughTex.repeat.set(6, 6);
+  paverRoughTex.anisotropy = aniso;
+  paverRoughTex.needsUpdate = true;
+  textures.push(paverRoughTex);
+
   // Asphalt road surface with subtle aggregate speckle
   const asphaltTex = makeCanvasTexture(
     256,
@@ -200,8 +246,11 @@ export function createSector04Materials(maxAnisotropy = 4): Sector04MaterialLibr
 
   const concreteExposed = new THREE.MeshStandardMaterial({
     map: concreteTex,
+    roughnessMap: concreteRoughTex,
+    bumpMap: concreteTex,
+    bumpScale: 0.03,
     color: 0xffffff,
-    roughness: 0.86,
+    roughness: 1.0,
     metalness: 0.04,
   });
 
@@ -316,8 +365,11 @@ export function createSector04Materials(maxAnisotropy = 4): Sector04MaterialLibr
 
   const paverStone = new THREE.MeshStandardMaterial({
     map: paverTex,
+    roughnessMap: paverRoughTex,
+    bumpMap: paverTex,
+    bumpScale: 0.025,
     color: 0xffffff,
-    roughness: 0.9,
+    roughness: 1.0,
     metalness: 0.02,
     polygonOffset: true,
     polygonOffsetFactor: -1,
@@ -326,8 +378,9 @@ export function createSector04Materials(maxAnisotropy = 4): Sector04MaterialLibr
 
   const paverWarm = new THREE.MeshStandardMaterial({
     map: paverTex,
+    roughnessMap: paverRoughTex,
     color: 0xdccbb6,
-    roughness: 0.88,
+    roughness: 1.0,
     metalness: 0.02,
     polygonOffset: true,
     polygonOffsetFactor: -1,
@@ -376,13 +429,13 @@ export function createSector04Materials(maxAnisotropy = 4): Sector04MaterialLibr
   });
 
   const foliageCanopy = new THREE.MeshStandardMaterial({
-    color: 0x5d8247,
+    color: 0x4f7539,
     roughness: 0.88,
     metalness: 0.0,
   });
 
   const shrubGreen = new THREE.MeshStandardMaterial({
-    color: 0x4f7340,
+    color: 0x456934,
     roughness: 0.9,
     metalness: 0.0,
   });

@@ -1,0 +1,11 @@
+Phase,CanonicalID,ObjectName,Sector,ChangeSummary,GeometryModified,NavModified
+Phase3,IITH-AC-005,IITH_AC_005_ResearchCentre,S01,Upgraded from blockout to 10-vertex polygon & JICA heights [4.0 4.0 4.5 4.5 4.5] no solar PV,Yes (Phase 3),No
+Phase3,IITH-NODE-GATE,MainGateComplex,S04/Gate,Physical Main Gatehouse & Security Complex straddling NH-65 entry/exit lanes,Yes (Phase 3),No
+Phase3,IITH-IGH-LAKE,IGH_Stormwater_Recharge_Lake,S04,Water feature tracked separately (69 entities + 1 lake = 70 tracked items),Yes (Phase 3),No
+Phase3,9_S01_OSM_Blocks,Phase2AcademicBlocks,S01,9 OSM-verified academic core buildings integrated,Yes (Phase 3),No
+Phase4,SITE-SHELTERS-01..03,BusShelter_*,S01/S02/Gate,3 intra-campus shuttle bus shelters clear of curbs,Additive site prop,No
+Phase4,SITE-WAYFIND-01..04,Wayfinding_*,S01/S02/S04/Gate,4 canvas-textured Deccan granite wayfinding monoliths,Additive site prop,No
+Phase4,SITE-BENCHES-01..12,SiteDetailing_PlazaBenches,S01/S02/S04,12 instanced timber/steel plaza benches (2 draw calls),Additive site prop,No
+Phase4,SITE-BINS-01..12,SiteDetailing_WasteBins,S01/S02/S04/Gate,12 instanced steel waste bins (1 draw call),Additive site prop,No
+Phase4,SITE-ZEBRA-01..02,ZebraCrossing_*,S01/Gate,2 flush thermoplastic pedestrian zebra crossings,Additive site prop,No
+Phase5,ALL_S02_S03_S04_S05,Sector Material Libraries,S02-S05,Procedural linear roughnessMap + bumpMap + foliage harmonization + anisotropy 8,No (materials only),No

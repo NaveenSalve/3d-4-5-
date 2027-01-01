@@ -1,0 +1,31 @@
+{
+  "auditDate": "2027-01-01",
+  "status": "AWAITING_USER_APPROVAL_DO_NOT_APPLY_AUTOMATICALLY",
+  "phases": [
+    {
+      "phase": "Phase 1 — CRITICAL Scope, Duplication & CRS Alignment",
+      "items": [
+        { "id": "RM-01", "priority": "CRITICAL", "target": "S03", "action": "Remove TRP (IITH-OSM-1110938615) and TiHAN (MAIN/HANGAR/GCS + proving ground/test track) from Sector 03 so S03 is exclusively Sports & Recreation." },
+        { "id": "RM-02", "priority": "CRITICAL", "target": "S04 + S05", "action": "Re-register S04 and S05 buildings from schematic PDF coordinates (17.5949, 78.1230) to real OSM way coordinates (17.5922973, 78.1237173), eliminating 292 m – 1,182 m errors." },
+        { "id": "RM-03", "priority": "CRITICAL", "target": "S03 + S04", "action": "Deduplicate TRP and Swimming Pool; fix broken canonical IDs (IITH-SPT-SWP-001 -> IITH-S03-POOL-01, IITH-SPT-BAD-001 -> verified owner ID) and update S05 links to exact S01 IDs (IITH-AC-001/002/005)." },
+        { "id": "RM-04", "priority": "HIGH", "target": "S02", "action": "Resolve duplicate Ramanuja Hostel record (IITH-RES-NEW-02 vs IITH-RES-ADD-02)." }
+      ]
+    },
+    {
+      "phase": "Phase 2 — Navigation, Search & Export Parity",
+      "items": [
+        { "id": "RM-05", "priority": "HIGH", "target": "Navigation", "action": "Add missing labeled entrance nodes in campus_walk_graph.json for Mess A, Core Labs, and Football Ground so all 10/10 inter-sector routes pass." },
+        { "id": "RM-06", "priority": "HIGH", "target": "Search", "action": "Pass initialSelectedId prop from CampusSearch into Sector01Scene/Sector02Scene/Sector03Scene so cross-sector search focuses and opens the target building." },
+        { "id": "RM-07", "priority": "MEDIUM", "target": "S03", "action": "Add GLTFExporter and PNG screenshot capture to Sector03Scene." }
+      ]
+    },
+    {
+      "phase": "Phase 3 — Architectural Realism & Performance",
+      "items": [
+        { "id": "RM-08", "priority": "HIGH", "target": "S04 + S05", "action": "Execute Design_Verification_04_05 roadmap: Hospital fair-faced exposed concrete, CCE 9 m curved cantilevers, neutral TIP portico & FT-2/FT-3 fins." },
+        { "id": "RM-09", "priority": "HIGH", "target": "App.tsx / Build", "action": "Convert all 5 sector scene imports to React.lazy() + Suspense and remove unused duplicate public/data/*.json." },
+        { "id": "RM-10", "priority": "MEDIUM", "target": "S01-S05 UI", "action": "Standardize single header/dock visual system and standardize 'three/addons/' imports." }
+      ]
+    }
+  ]
+}

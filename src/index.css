@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+@theme {
+  --font-display: "Manrope", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, monospace;
+}
+
 @layer base {
   html,
   body,
@@ -18,6 +24,10 @@
   .font-mono {
     font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
   }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
 }
 
 /* Custom hairline scrollbars for overlays */
@@ -34,4 +44,19 @@
 }
 .s04-scroll::-webkit-scrollbar-thumb:hover {
   background: rgba(20, 32, 44, 0.35);
+}
+
+.campus-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.campus-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.campus-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+.campus-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
 }

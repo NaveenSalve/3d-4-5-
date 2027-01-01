@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01T18:30:00.000Z",
+  "sourceReference": "IITH_Student_Campus_Route_Report_c5e42b37.pdf (historical corridor guide; distances always recalculated live from Full_Campus_Navigation_Graph.json)",
+  "navigationGraphFrozen": {
+    "file": "src/IITH_Campus360/FullCampus/data/Full_Campus_Navigation_Graph.json",
+    "sha256": "729a9e3fd61769a4",
+    "nodes": 854,
+    "edges": 996,
+    "activeEdges": 992,
+    "blockedEdges": 4,
+    "destinations": 63
+  },
+  "namedAcademicConnectors": [
+    {
+      "name": "Connector_Admin_KRC",
+      "fromDestId": "IITH-AC-001",
+      "toDestId": "IITH-AC-002",
+      "meshPresent": true,
+      "graphEdgeTagPresent": false,
+      "routingNote": "Admin->KRC routes via plaza road nodes N-122 -> N-123 (122.4 m)."
+    },
+    {
+      "name": "Connector_DoD_LHC",
+      "fromDestId": "IITH-AC-004",
+      "toDestId": "IITH-AC-003",
+      "meshPresent": true,
+      "graphEdgeTagPresent": false,
+      "routingNote": "Visual ribbon realigned in Phase 2 (0.00 m overlap, 2.56 m min clr); active graph uses Connector_LHC_AcadBlockFootpath (274.7 m)."
+    },
+    {
+      "name": "Connector_KRC_LHC",
+      "fromDestId": "IITH-AC-002",
+      "toDestId": "IITH-AC-003",
+      "meshPresent": true,
+      "graphEdgeTagPresent": true,
+      "edgeLengthM": 37.16,
+      "routingNote": "Direct plaza connector active in graph (total KRC->LHC 325.8 m). Supersedes historical 1.88 km external detour."
+    },
+    {
+      "name": "Connector_ResCtr_RoadToRCC",
+      "fromDestId": "IITH-AC-005",
+      "toDestId": "ROAD-TO-RCC",
+      "meshPresent": true,
+      "graphEdgeTagPresent": false,
+      "routingNote": "East arrival apron tying RCC to OSM way/1215695221 (Road to RCC); active node snap N-461."
+    },
+    {
+      "name": "Connector_ResCtr_SouthSpine",
+      "fromDestId": "IITH-AC-005",
+      "toDestId": "IITH-AC-002",
+      "meshPresent": true,
+      "graphEdgeTagPresent": false,
+      "routingNote": "Visual ribbon realigned in Phase 2 along Acad Block Footpath (0.00 m overlap, 5.02 m min clr); graph routes cleanly around MPLA."
+    }
+  ],
+  "corridors": [
+    {
+      "id": "MAIN_CAMPUS_SPINE",
+      "name": "Main Campus Student Corridor (Main Gate → Hostel Circle)",
+      "pdfReference": "PDF Page 3",
+      "sequence": [
+        "MAIN-GATE",
+        "IITH-SUP-IST-001",
+        "IITH-AC-004",
+        "IITH-AC-001",
+        "IITH-AC-002",
+        "IITH-AC-005",
+        "HOSTEL-CIRCLE"
+      ],
+      "verificationStatus": "VERIFIED_GRAPH",
+      "note": "Primary student walking spine computed live via graph A* leg chaining; distances are estimates, not ground survey."
+    },
+    {
+      "id": "HOSPITAL_BRANCH",
+      "name": "Hospital Branch (Isthara Circle → Hospital)",
+      "pdfReference": "PDF Page 4",
+      "sequence": [
+        "IITH-SUP-IST-001",
+        "IITH-HR-HOSP-001"
+      ],
+      "verificationStatus": "VERIFIED_GRAPH",
+      "note": "Southern pedestrian branch from Isthara Circle to IITH Hospital perimeter entrance."
+    },
+    {
+      "id": "CCE_TRP_BRANCH",
+      "name": "Convention Centre & TRP Branch",
+      "pdfReference": "PDF Page 4",
+      "sequence": [
+        "IITH-SUP-IST-001",
+        "IITH-SUP-CCE-001",
+        "IITH-SUP-TRP-001"
+      ],
+      "verificationStatus": "VERIFIED_GRAPH",
+      "note": "Uses canonical IITH-SUP-CCE-001 without duplication."
+    },
+    {
+      "id": "DIRECT_KRC_LHC",
+      "name": "Direct Academic Connector (KRC ↔ LHC)",
+      "pdfReference": "PDF Page 4 (supersedes 1.88 km external detour)",
+      "sequence": [
+        "IITH-AC-002",
+        "IITH-AC-003"
+      ],
+      "preferredConnector": "Connector_KRC_LHC",
+      "verificationStatus": "VERIFIED_GRAPH",
+      "note": "Uses active 37.16 m Connector_KRC_LHC edge; historical 1.88 km external detour disabled."
+    },
+    {
+      "id": "DIRECT_DOD_LHC",
+      "name": "Direct Academic Connector (DoD ↔ LHC)",
+      "pdfReference": "PDF Page 4 (Phase 2 realigned)",
+      "sequence": [
+        "IITH-AC-004",
+        "IITH-AC-003"
+      ],
+      "preferredConnector": "Connector_LHC_AcadBlockFootpath",
+      "verificationStatus": "VERIFIED_GRAPH",
+      "note": "Uses Phase 2 realigned plaza link PLZ-ABF-LHC (0.00 m building overlap)."
+    },
+    {
+      "id": "OLD_HOSTEL_DINING_LOOP",
+      "name": "Old Hostel / Dining / Sports Loop",
+      "pdfReference": "PDF Page 5",
+      "sequence": [
+        "HOSTEL-CIRCLE",
+        "IITH-RES-GIRLS-01",
+        "IITH-RES-OLD-01",
+        "IITH-DIN-MESS-A",
+        "IITH-AMN-NESCAFE",
+        "OLD-SPORTS"
+      ],
+      "verificationStatus": "PARTIAL_ENTRANCE",
+      "note": "Wet Canteen exists as a Sector 02 prop without a separate canonical destination node in Full_Campus_Navigation_Graph.json; loop passes Mess A → Nescafe → Old Sports Ground."
+    },
+    {
+      "id": "NORTH_HOSTEL_SPORTS_CORRIDOR",
+      "name": "Northern Hostel & Sports Corridor (UNVERIFIED near SNCC/OAT)",
+      "pdfReference": "PDF Page 5 (subject to Phase 2 N-753 spur finding)",
+      "sequence": [
+        "HOSTEL-CIRCLE",
+        "IITH-DIN-MESS-B",
+        "IITH-RES-NEW-01",
+        "IITH-OSM-1242150847",
+        "IITH-OSM-1242150846"
+      ],
+      "verificationStatus": "UNVERIFIED_CORRIDOR",
+      "note": "UNVERIFIED: Phase 2 identified an unresolved dead-end spur gap at N-753 affecting Hostel Circle → SNCC and SNCC → OAT. Graph path is reachable as a fallback estimate only; requires on-site verification."
+    }
+  ]
+}

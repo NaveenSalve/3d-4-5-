@@ -1,0 +1,75 @@
+{
+  "auditDate": "2027-01-01",
+  "duplicateIdCount": 0,
+  "duplicatePhysicalGeometryIssues": [
+    {
+      "issueId": "XSEC-001",
+      "severity": "CRITICAL",
+      "asset": "Technology Research Park (TRP)",
+      "occurrences": [
+        { "sector": "S03", "id": "IITH-OSM-1110938615", "osmId": "way/1110938615", "latLon": [17.588988, 78.120025] },
+        { "sector": "S04", "id": "IITH-SUP-TRP-001", "osmId": null, "latLon": [17.59407, 78.12438] }
+      ],
+      "separationM": 729.7,
+      "finding": "Same physical facility exists as two distinct 3D models in both S03 and S04 at conflicting coordinates."
+    },
+    {
+      "issueId": "XSEC-002",
+      "severity": "CRITICAL",
+      "asset": "Swimming Pool / Pool Shed",
+      "occurrences": [
+        { "sector": "S03", "id": "IITH-S03-POOL-01", "latLon": [17.602543, 78.124057] },
+        { "sector": "S04", "id": "IITH-SUP-SPS-001", "latLon": [17.59481, 78.12115], "linkedCanonicalId": "IITH-SPT-SWP-001 (BROKEN_REF)" }
+      ],
+      "separationM": 913.4,
+      "finding": "Duplicate sports/pool structure across S03 and S04; S04 links to non-existent canonical ID IITH-SPT-SWP-001 instead of IITH-S03-POOL-01."
+    },
+    {
+      "issueId": "XSEC-003",
+      "severity": "HIGH",
+      "asset": "Ramanuja Hostel",
+      "occurrences": [
+        { "sector": "S02", "id": "IITH-RES-NEW-02", "osmWayId": "1270804258" },
+        { "sector": "S02", "id": "IITH-RES-ADD-02", "osmWayId": "1021365358", "status": "PENDING_VERIFICATION" }
+      ],
+      "finding": "Duplicate Ramanuja Hostel entry inside S02 ('East Compound Footprint') pending official identity verification."
+    },
+    {
+      "issueId": "XSEC-004",
+      "severity": "CRITICAL",
+      "asset": "TiHAN Research Facilities inside Sector 03",
+      "occurrences": [
+        "S03:IITH-S03-TIHAN-MAIN",
+        "S03:IITH-S03-TIHAN-HANGAR",
+        "S03:IITH-S03-TIHAN-GCS"
+      ],
+      "finding": "Non-sports research infrastructure owned & rendered inside S03 despite exclusive Sports & Recreation scope."
+    },
+    {
+      "issueId": "XSEC-005",
+      "severity": "MEDIUM",
+      "asset": "Badminton Shed Canonical Link",
+      "occurrences": [
+        "S04:IITH-SUP-BDS-001 -> linkedCanonicalId: IITH-SPT-BAD-001 (NOT_FOUND_IN_S03)"
+      ],
+      "finding": "S04 references a canonical ID that does not match any existing S03 record."
+    },
+    {
+      "issueId": "XSEC-006",
+      "severity": "MEDIUM",
+      "asset": "SNCC Shared OSM Way ID",
+      "osmWayId": "1242150847",
+      "finding": "5 distinct S03 records share parent way/1242150847 without distinct sub-building footprints."
+    }
+  ],
+  "zone2CrossSectorOwnershipVerification": {
+    "status": "COMPLIANT_NO_DUPLICATE_MODELS_IN_S05",
+    "verifiedLinks": [
+      "Admin Block -> S01:IITH-AC-001 (metadata link only, not duplicated in S05)",
+      "KRC -> S01:IITH-AC-002 (metadata link only, not duplicated in S05)",
+      "RCC -> S01:IITH-AC-005 (metadata link only, not duplicated in S05)",
+      "Old Sports Facilities / Badminton Shed near Old Hostels -> S03 scope (not duplicated in S05)"
+    ],
+    "note": "S05 canonical link IDs in sector_05_cross_sector_assets.json should be updated to match the exact imported S01 IDs (IITH-AC-001, IITH-AC-002, IITH-AC-005)."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "auditDate": "2027-01-01",
+  "liveBrowserVerification": "NOT_RUN (headless audit environment lacks WebGL browser automation; checks are static code & build verification only)",
+  "compileStatus": "PASS (vite build + tsc --noEmit passed with zero errors prior to audit)",
+  "views": [
+    { "view": "S01", "component": "Sector01Scene", "status": "PASS_STATIC", "glbExport": true, "screenshot": true, "note": "5 core academic buildings; top-center global switcher clear of UI." },
+    { "view": "S02", "component": "Sector02Scene", "status": "PASS_STATIC", "glbExport": true, "screenshot": true, "note": "27 buildings + A* nav + audit modal; switcher shifted to top-[68px] left-3 to avoid wide S02 header." },
+    { "view": "S03", "component": "Sector03Scene", "status": "ISSUE_SCOPE", "glbExport": false, "screenshot": false, "note": "Renders sports complex cleanly, but violates scope by including TRP and TiHAN; lacks GLTFExporter & PNG screenshot." },
+    { "view": "S04", "component": "Campus360Scene (sector04)", "status": "ISSUE_GEO", "glbExport": true, "screenshot": true, "note": "14 buildings, clay/golden/night/day modes, compass, GIS modal; schematic layout misaligned vs OSM (538-1182 m)." },
+    { "view": "S05", "component": "Campus360Scene (sector05)", "status": "ISSUE_GEO", "glbExport": true, "screenshot": true, "note": "8 buildings, restricted ambulance/substation routing, clay/golden/night/day modes; schematic layout misaligned vs OSM (292-919 m)." },
+    { "view": "S04 + S05", "component": "Campus360Scene (full)", "status": "PASS_INTERNAL_ONLY", "glbExport": true, "screenshot": true, "note": "22 buildings rendered together with 0 internal bounding-box overlaps and unified spine road; still offset from real OSM geography." },
+    { "view": "OSM Map", "component": "CampusScene", "status": "PASS_REFERENCE", "glbExport": true, "screenshot": false, "note": "Full-campus reference overview (way/305851274, 64 buildings, 845-node walk graph). Correctly treated as reference layer, not Sector 06." }
+  ]
+}

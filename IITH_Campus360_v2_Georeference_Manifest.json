@@ -1,0 +1,72 @@
+{
+  "version": "v2",
+  "generatedAt": "2027-01-01",
+  "exportFilename": "IITH_Campus360_Updated_v2.glb",
+  "note": "No static .glb exists in the repository; FullCampusScene.tsx exports the updated unified scene dynamically as IITH_Campus360_Updated_v2.glb without overwriting any original sector assets.",
+  "coordinateSystem": {
+    "crs": "Local ENU Tangent Plane (meters)",
+    "origin": {
+      "lat": 17.5922973,
+      "lon": 78.1237173,
+      "source": "OSM way/305851274 centroid (campus boundary)"
+    },
+    "axes": {
+      "plusX": "East (+meters)",
+      "minusZ": "North (-meters)",
+      "plusZ": "South (+meters)",
+      "plusY": "Up (+meters)"
+    },
+    "terrainBoundsMeters": {
+      "size": 5400,
+      "minX": -2700,
+      "maxX": 2700,
+      "minZ": -2700,
+      "maxZ": 2700,
+      "osmRoadClipBounds": { "minX": -2480, "maxX": 2480, "minZ": -2480, "maxZ": 2480 }
+    }
+  },
+  "suppliedReference": {
+    "lat": 17.596188,
+    "lon": 78.125242,
+    "localENU_110680_111320": { "x": 161.79, "z": -430.62 },
+    "localENU_WGS84": { "x": 161.84, "z": -430.61 },
+    "nearestCampusBuildings": [
+      { "id": "IITH-OSM-742763426", "name": "Girls Hostel Block I - maitreyi", "localENU": { "x": 211.67, "z": -434.02 }, "distanceM": 50.0 },
+      { "id": "IITH-NODE-HOSTEL-CIRCLE", "name": "Hostel Circle", "localENU": { "x": 182.17, "z": -496.70 }, "distanceM": 69.2 },
+      { "id": "IITH-OSM-742763425", "name": "Girls Hostel Block J (gargi)", "localENU": { "x": 222.11, "z": -393.08 }, "distanceM": 71.0 },
+      { "id": "IITH-OSM-1213984496", "name": "Department of Computer Science and Electrical Engineering", "localENU": { "x": 64.84, "z": -379.16 }, "distanceM": 109.8 },
+      { "id": "IITH-OSM-742764803", "name": "Varahamihra Hostel", "localENU": { "x": 203.60, "z": -542.50 }, "distanceM": 119.4 }
+    ]
+  },
+  "controlPoints": [
+    { "label": "Main Gate (NH-65 Entrance)", "id": "IITH-NODE-GATE", "localENU": { "x": -305.21, "y": 0, "z": 1224.93 } },
+    { "label": "Knowledge Resource Centre (KRC)", "id": "IITH-OSM-1249792333", "localENU": { "x": 81.23, "y": 0, "z": 1.71 } },
+    { "label": "Academic Block A", "id": "IITH-OSM-742438559", "localENU": { "x": -43.33, "y": 0, "z": -261.39 } },
+    { "label": "Hostel Circle", "id": "IITH-NODE-HOSTEL-CIRCLE", "localENU": { "x": 182.17, "y": 0, "z": -496.70 } },
+    { "label": "Sports & Cultural Complex (SNCC)", "id": "IITH-OSM-1242150847", "localENU": { "x": -6.34, "y": 0, "z": -1063.74 } },
+    { "label": "Convention Centre / CCE", "id": "IITH-SUP-CCE-001", "osmId": "IITH-OSM-1217761063", "localENU": { "x": -401.75, "y": 0, "z": 500.08 }, "objectName": "IITH-SUP-CCE-001_CCE", "status": "verified_existing_not_modified" }
+  ],
+  "nh65Correction": {
+    "sourceReference": "https://mae.iith.ac.in/files/2022/Guidelines%20for%20Traveling%20to%20IIT%20Hyderabad%20Campus%20from%20Railway%20Station%20and%20Airport.pdf",
+    "osmWestTrunkWaysClipped": ["OSM-WAY-1549539597", "OSM-WAY-1549539599"],
+    "osmEastTrunkWaysConnected": ["OSM-WAY-1239017017", "OSM-WAY-1239017018"],
+    "osmMainGateWaysConnected": ["OSM-WAY-305851979", "OSM-WAY-742766566"],
+    "kandiJunctionUTurnOpeningX": [-662, -592],
+    "closedOldGateConnected": false,
+    "separatedFromPedestrianGraph": true
+  },
+  "verification": {
+    "foliageWhiteBaseMaterials": 0,
+    "foliageSetColorAtCalls": 0,
+    "nh65BuildingPolygonHits": 0,
+    "pedestrianGraphNodes": 844,
+    "pedestrianGraphActiveEdges": 979,
+    "pedestrianGraphBlockedEdges": 4,
+    "connectedComponents": [844],
+    "trueOsmBuildingPolygonCollisions": 0,
+    "pedestrianMedianCrossings": 0,
+    "pedestrianWestboundCrossings": 0,
+    "exhaustiveRouteTests": { "total": 3782, "pass": 3422, "partialFallback": 360, "fail": 0 },
+    "visualScreenshots": "NOT VERIFIED (no headless browser available in environment)"
+  }
+}

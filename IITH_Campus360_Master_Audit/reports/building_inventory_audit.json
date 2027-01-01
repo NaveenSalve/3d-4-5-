@@ -1,0 +1,90 @@
+{
+  "auditDate": "2027-01-01",
+  "auditMode": "AUDIT_ONLY",
+  "crsNote": "Two distinct local origins exist: OSM centroid (17.5922973 N, 78.1237173 E) for S01-S03 & OSM Map; schematic PDF-derived origin (17.5949 N, 78.1230 E) for S04-S05.",
+  "counts": {
+    "sector01": 5,
+    "sector02": 27,
+    "sector03": 11,
+    "sector04": 14,
+    "sector05": 8,
+    "totalSectorRecords": 65,
+    "osmOverviewReferenceRecords": 64
+  },
+  "duplicateIds": [],
+  "duplicateExactNames": [
+    {
+      "name": "Technology Research Park (TRP)",
+      "occurrences": ["S03:IITH-OSM-1110938615", "S04:IITH-SUP-TRP-001"]
+    }
+  ],
+  "sharedOsmWayCollisions": [
+    {
+      "osmWayId": "1242150847",
+      "sector": "S03",
+      "records": [
+        "IITH-OSM-1242150847 (Sports and Cultural Complex SNCC)",
+        "IITH-S03-SNCC-GYM-1 (West Arena)",
+        "IITH-S03-SNCC-GYM-2 (Central Arena)",
+        "IITH-S03-SNCC-GYM-3 (East Arena)",
+        "IITH-S03-SNCC-CULTURAL (Cultural Activity Building)"
+      ]
+    }
+  ],
+  "sectorInventorySummaries": {
+    "sector01": {
+      "sourceDir": "src/sector01/",
+      "glbExport": "Runtime GLTFExporter (combined + individual)",
+      "buildings": [
+        { "id": "IITH-AC-001", "osmWayId": "1249792332", "name": "Admin Block / Hall of Fame", "floors": 4, "heightM": 14.7, "status": "PARTIALLY_VERIFIED" },
+        { "id": "IITH-AC-002", "osmWayId": "1249792333", "name": "Knowledge Resource Centre (KRC)", "floors": 4, "heightM": 19.1, "status": "VERIFIED" },
+        { "id": "IITH-AC-003", "osmWayId": "1249792334", "name": "Lecture Hall Complex (LHC)", "floors": 3, "heightM": 11.4, "status": "VERIFIED" },
+        { "id": "IITH-AC-004", "osmWayId": "1252801129", "name": "Department of Design (DoD)", "floors": 4, "heightM": 14.7, "status": "PARTIALLY_VERIFIED" },
+        { "id": "IITH-AC-005", "osmWayId": "1110938613", "name": "Research Centre / Research Complex", "floors": 5, "heightM": 18.0, "status": "PENDING_VERIFICATION" }
+      ]
+    },
+    "sector02": {
+      "sourceDir": "src/sector02/",
+      "glbExport": "Runtime GLTFExporter",
+      "count": 27,
+      "groups": {
+        "newHostels": "8 blocks (10 floors / 34.5 m each, PARTIALLY_VERIFIED) — Raman, Ramanuja, Kalam, New Hostel 1, Sarabhai, New Hostel 2, Visweswaraya, Bhabha",
+        "oldHostels": "8 blocks (6 floors / 21.3 m each) — Aryabhatta, Bhaskara, Block C, Block D, Kautilya (E), Block F, Block G, Varahamihira (H)",
+        "girlsHostels": "2 blocks (6 floors / 21.3 m each) — Maitreyi (I), Gargi (J)",
+        "additional": "2 blocks — Kapila (10 floors, PARTIALLY_VERIFIED), Ramanuja East Compound Duplicate (PENDING_VERIFICATION)",
+        "diningAndAmenities": "7 blocks — Mess A, Mess B, Tinker's Lab, Hostel Rec Room, Gym & Fitness Centre, NESCAFÉ, Old Gym"
+      }
+    },
+    "sector03": {
+      "sourceDir": "src/sector03/",
+      "glbExport": "MISSING (no GLTFExporter in Sector03Scene.tsx)",
+      "sportsAssetsCount": 7,
+      "outOfScopeResearchAssetsCount": 4,
+      "buildings": [
+        { "id": "IITH-OSM-1242150847", "osmId": "way/1242150847", "name": "Sports and Cultural Complex (SNCC)", "subzone": "SPORTS_SNCC", "status": "VERIFIED" },
+        { "id": "IITH-S03-SNCC-GYM-1", "osmId": "way/1242150847", "name": "SNCC Indoor Gymnasium 1 (West Arena)", "subzone": "SPORTS_SNCC", "status": "PARTIALLY_VERIFIED" },
+        { "id": "IITH-S03-SNCC-GYM-2", "osmId": "way/1242150847", "name": "SNCC Indoor Gymnasium 2 (Central Arena)", "subzone": "SPORTS_SNCC", "status": "PARTIALLY_VERIFIED" },
+        { "id": "IITH-S03-SNCC-GYM-3", "osmId": "way/1242150847", "name": "SNCC Indoor Gymnasium 3 (East Arena)", "subzone": "SPORTS_SNCC", "status": "PARTIALLY_VERIFIED" },
+        { "id": "IITH-S03-SNCC-CULTURAL", "osmId": "way/1242150847", "name": "SNCC Cultural Activity Building", "subzone": "SPORTS_SNCC", "status": "PARTIALLY_VERIFIED" },
+        { "id": "IITH-S03-POOL-01", "osmId": null, "name": "SNCC Swimming Pool Complex", "subzone": "SPORTS_SNCC", "status": "PARTIALLY_VERIFIED" },
+        { "id": "IITH-OSM-1242150846", "osmId": "way/1242150846", "name": "Open Amphitheatre, SNCC (OAT)", "subzone": "SPORTS_SNCC", "status": "VERIFIED" },
+        { "id": "IITH-OSM-1110938615", "osmId": "way/1110938615", "name": "Technology Research Park (TRP)", "subzone": "RESEARCH_TRP", "status": "OUT_OF_SCOPE_DUPLICATE" },
+        { "id": "IITH-S03-TIHAN-MAIN", "osmId": null, "name": "TiHAN Main Building & Control Hub", "subzone": "RESEARCH_TIHAN", "status": "OUT_OF_SCOPE" },
+        { "id": "IITH-S03-TIHAN-HANGAR", "osmId": null, "name": "TiHAN UAV & Autonomous Vehicle Hangar", "subzone": "RESEARCH_TIHAN", "status": "OUT_OF_SCOPE" },
+        { "id": "IITH-S03-TIHAN-GCS", "osmId": null, "name": "TiHAN Ground Control Station (GCS)", "subzone": "RESEARCH_TIHAN", "status": "OUT_OF_SCOPE" }
+      ]
+    },
+    "sector04": {
+      "sourceDir": "src/IITH_Campus360/Sector_04_Faculty_Staff_Support/",
+      "glbExport": "Runtime GLTFExporter (sector + per-building)",
+      "count": 14,
+      "note": "Detailed per-building dimensions/scores documented in Design_Verification_04_05/reports/complete_asset_inventory.json. No individual OSM way IDs assigned."
+    },
+    "sector05": {
+      "sourceDir": "src/IITH_Campus360/Sector_05_Hospital_Research/",
+      "glbExport": "Runtime GLTFExporter (sector + per-building)",
+      "count": 8,
+      "note": "Hospital, MSH A/B, Core Labs, Central Workshop, Shed Lab 02A (IML), Shed Lab 02B + 15x4.3m extension, Zone 2 Substation. Zero internal bounding-box overlaps with S04."
+    }
+  }
+}

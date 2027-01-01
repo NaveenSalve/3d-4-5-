@@ -1,0 +1,32 @@
+{
+  "auditDate": "2027-01-01",
+  "referenceLayer": "OSM way/305851274 (565.7 acres, live Overpass extraction, ODbL 1.0)",
+  "referenceOrigin": { "lat": 17.5922973, "lon": 78.1237173, "axis": "+X East, +Y Up, -Z North, meters" },
+  "campusBoundsM": { "minX": -853.91, "maxX": 853.91, "minZ": -1412.66, "maxZ": 1412.66, "widthM": 1707.82, "depthM": 2825.32 },
+  "sectorCrsComparison": [
+    { "sector": "S01", "originLat": 17.5922973, "originLon": 78.1237173, "alignedToOsm": true, "note": "Matches OSM building polygons directly." },
+    { "sector": "S02", "originLat": 17.5922973, "originLon": 78.1237173, "alignedToOsm": true, "note": "25/27 OSM footprints matched directly; Kapila & Ramanuja East flagged for review." },
+    { "sector": "S03", "originLat": 17.5922973, "originLon": 78.1237173, "alignedToOsm": true, "note": "Geographically aligned to OSM, but includes out-of-scope TRP and TiHAN." },
+    { "sector": "S04", "originLat": 17.5949, "originLon": 78.1230, "originOffsetFromOsmM": 299.2, "alignedToOsm": false, "note": "CRITICAL: Schematic PDF-derived internal layout; building errors range 538.2 m to 1182.0 m vs OSM." },
+    { "sector": "S05", "originLat": 17.5949, "originLon": 78.1230, "originOffsetFromOsmM": 299.2, "alignedToOsm": false, "note": "CRITICAL: Schematic PDF-derived layout; building errors range 292.0 m to 919.4 m vs OSM." }
+  ],
+  "exactPositionDiscrepanciesVsOsm": [
+    { "sector": "S04", "buildingId": "IITH-RES-FT3-001", "osmWayId": "742765715", "name": "Faculty Tower 3", "dxM": 145.6, "dzM": -1173.0, "errorM": 1182.0 },
+    { "sector": "S04", "buildingId": "IITH-RES-FT1-001", "osmWayId": "742765533", "name": "Faculty Tower 1", "dxM": 87.5, "dzM": -1160.2, "errorM": 1163.5 },
+    { "sector": "S04", "buildingId": "IITH-RES-FT2-001", "osmWayId": "742765534", "name": "Faculty Tower 2", "dxM": 111.8, "dzM": -1148.8, "errorM": 1154.2 },
+    { "sector": "S04", "buildingId": "IITH-RES-ST2-001", "osmWayId": "742767993", "name": "Staff Tower 2", "dxM": 334.5, "dzM": -1075.4, "errorM": 1126.2 },
+    { "sector": "S04", "buildingId": "IITH-RES-ST1-001", "osmWayId": "742767992", "name": "Staff Tower 1", "dxM": 342.1, "dzM": -1068.9, "errorM": 1122.3 },
+    { "sector": "S04", "buildingId": "IITH-SUP-IGH-001", "osmWayId": "1213984935", "name": "International Guest House", "dxM": 391.2, "dzM": -1047.9, "errorM": 1118.6 },
+    { "sector": "S04", "buildingId": "IITH-SUP-CCE-001", "osmWayId": "1217761063", "name": "Convention Centre / CCE", "dxM": 438.1, "dzM": -844.6, "errorM": 951.5 },
+    { "sector": "S05", "buildingId": "IITH-HR-HOSP-001", "osmWayId": "1213984937", "name": "IITH Hospital", "dxM": -465.7, "dzM": -792.7, "errorM": 919.4 },
+    { "sector": "S05", "buildingId": "IITH-HR-MSH-001", "osmWayId": "1213984936", "name": "Married Student Housing (MSH)", "dxM": -652.9, "dzM": -624.2, "errorM": 903.3 },
+    { "sector": "S04", "buildingId": "IITH-SUP-TRP-001", "osmWayId": "1110938615", "name": "Technology Research Park (TRP)", "dxM": 461.9, "dzM": -563.1, "errorM": 728.3 },
+    { "sector": "S04", "buildingId": "IITH-SUP-TIP-001", "osmWayId": "1110938616", "name": "Technology Innovation Park (TIP)", "dxM": 279.4, "dzM": -460.0, "errorM": 538.2 },
+    { "sector": "S05", "buildingId": "IITH-HR-CWS-001", "osmWayId": "1213984934", "name": "Workshop Shed Labs / Central Workshop", "dxM": -127.9, "dzM": 262.5, "errorM": 292.0 }
+  ],
+  "combinedS04S05InternalOverlapCheck": {
+    "pairsChecked": 231,
+    "boundingBoxOverlaps": 0,
+    "verdict": "Internally collision-free within schematic PDF coordinate frame, but NOT geo-registered to real OSM."
+  }
+}

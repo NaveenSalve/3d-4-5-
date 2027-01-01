@@ -1,0 +1,4 @@
+Test,Origin,Destination,Before_Distance_m,After_Distance_m,Delta_m,Before_Edges,After_Edges,Uses_Connector_KRC_LHC,Symmetric_Distance_m,Blocked_Edges,Poly_Hits,Status
+"KRC -> LHC","IITH-AC-002 (DEST-IITH-AC-002)","IITH-AC-003 (DEST-IITH-AC-003)",1423.58,325.77,-1097.81,32,9,true,325.77,0,0,PASS
+"LHC -> KRC","IITH-AC-003 (DEST-IITH-AC-003)","IITH-AC-002 (DEST-IITH-AC-002)",1423.58,325.77,-1097.81,32,9,true,325.77,0,0,PASS
+"Admin -> KRC (Unchanged check)","IITH-AC-001 (DEST-IITH-AC-001)","IITH-AC-002 (DEST-IITH-AC-002)",122.41,122.41,0.00,3,3,false,122.41,0,0,PASS

@@ -1,0 +1,81 @@
+Source,Canonical_Or_OSM_ID,OSM_Way_ID,Name,Short_Name,Sector,X_ENU,Z_ENU,Floors,Height_M,Pre_Phase3_Rendered,Post_Phase3_Rendered,Evidence_Status,Phase3_Action,Notes
+Canonical_Registry,IITH-AC-001,1249792332,Admin Block / Hall of Fame,Admin Block,S01,87.98,79.49,4,14.7,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AC-002,1249792333,Knowledge Resource Centre (KRC),KRC,S01,81.23,1.71,4,19.1,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AC-003,1249792334,Lecture Hall Complex (LHC),LHC,S01,-77.71,-27.81,3,11.4,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AC-004,1252801129,Department of Design (DoD),Design Dept.,S01,-21.45,68.78,4,14.7,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AC-005,1110938613,Research Centre / Research Complex,Research Centre,S01,57.94,-250.51,5,18,YES,YES,PENDING_VERIFICATION,UPGRADED_FACADE,JICA G+4 fair-faced concrete + fins (no PV)
+Canonical_Registry,IITH-RES-NEW-01,1270804257,Raman Hostel,Raman,S02,-35.23,-793.83,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-NEW-02,1270804258,Ramanuja Hostel,Ramanuja,S02,-83.77,-789.51,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-NEW-03,1270804256,Kalam Hostel,Kalam,S02,-20.71,-743.08,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-NEW-04,1270804259,New Hostel 1,New Hostel 1,S02,-118.94,-741.37,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-NEW-05,1270804255,Sarabhai Hostel,Sarabhai,S02,-74.75,-725.66,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-NEW-06,1270804260,New Hostel 2,New Hostel 2,S02,-158.33,-696.51,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-NEW-07,1270804253,Visweswaraya Hostel,Visweswaraya,S02,-110.05,-687.58,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-NEW-08,1270804254,Bhabha Hostel,Bhabha,S02,-40.01,-687.39,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-01,742764799,Aryabhatta Hostel,Aryabhatta,S02,188.32,-591.27,6,21.3,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-02,742764800,Bhaskara Hostel,Bhaskara,S02,247.15,-601.96,6,21.3,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-03,742764801,Hostel Block C,Block C,S02,296.34,-592.82,6,21.3,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-04,742764802,Hostel Block D,Block D,S02,350.07,-603.96,6,21.3,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-05,742764806,Kautilya Block (Block E),Kautilya,S02,358.91,-549.33,6,21.3,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-06,742764805,Hostel Block F,Block F,S02,298.23,-545.74,6,21.3,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-07,742764804,Hostel Block G,Block G,S02,252.41,-555.71,6,21.3,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-OLD-08,742764803,Varahamihira Hostel (Block H),Varahamihira,S02,203.6,-542.5,6,21.3,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-GIRLS-01,742763426,Maitreyi Hostel (Block I),Maitreyi,S02,211.67,-434.02,6,21.3,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-GIRLS-02,742763425,Gargi Hostel (Block J),Gargi,S02,222.11,-393.08,6,21.3,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-ADD-01,1021365360,Kapila Block (Project Staff & Interns),Kapila,S02,230.41,-862.73,10,34.5,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-RES-ADD-02,1021365358,Ramanuja Hostel (East Compound Footprint),Ramanuja (E),S02,292.91,-737.4,10,34.5,NO,NO,UNVERIFIED_DUPLICATE_FLAGGED,KEPT_EXCLUDED_DUP,
+Canonical_Registry,IITH-DIN-MESS-A,742763407,Mess A — Old Hostel Mess,Mess A,S02,206.01,-668.02,2,8.1,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-DIN-MESS-B,1214028278,Mess B — New Hostel Mess,Mess B,S02,-104.25,-619.27,2,8.1,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AMN-TINKERS,742764807,Tinker's Lab,Tinker's Lab,S02,221.97,-572.2,1,4.8,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AMN-REC,742764808,Hostel Recreation Room,Rec Room,S02,217.06,-593.28,2,8.1,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AMN-GYM,1021365359,Gym and Fitness Centre,Hostel Gym,S02,189.13,-843.82,2,8.1,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AMN-NESCAFE,743234721,NESCAFÉ Coffee Shop,NESCAFÉ,S02,342.25,-458.88,1,4.8,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-AMN-OLD-GYM,742764810,Old Gym (Fitness Centre),Old Gym,S02,333.32,-555.09,1,5.2,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-OSM-1242150847,1242150847,Sports and Cultural Complex (SNCC),SNCC,S03,-9.73,-1076.64,,12,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-S03-SNCC-GYM-1,1242150847,SNCC Indoor Gymnasium 1 (West Arena),Gym 1,S03,-41,-1126,,12,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-S03-SNCC-GYM-2,1242150847,SNCC Indoor Gymnasium 2 (Central Arena),Gym 2,S03,-41,-1064,,12,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-S03-SNCC-GYM-3,1242150847,SNCC Indoor Gymnasium 3 (East Arena),Gym 3,S03,35,-1068,,12,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-S03-SNCC-CULTURAL,1242150847,SNCC Cultural Activity Building,Cultural Bldg,S03,-12,-1016,,12,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-S03-POOL-01,,SNCC Swimming Pool Complex,Swimming Pool,S03,36,-1134,,12,YES,YES,PARTIALLY_VERIFIED,PRESERVED,
+Canonical_Registry,IITH-OSM-1242150846,1242150846,"Open Amphitheatre, SNCC (OAT)",OAT / Amphitheatre,S03,120.88,-1052.9,,12,YES,YES,VERIFIED,PRESERVED,
+Canonical_Registry,IITH-SUP-IGH-001,1213984935,International Guest House,IGH,S04,-527.84,594.95,5,16.2,YES,YES,OSM_ALIGNED,ENHANCED_WITH_LAKE,Added verified north stormwater recharge lake
+Canonical_Registry,IITH-RES-FT1-001,742765533,Faculty Tower 1 (FT-1),FT-1,S04,-281.45,824.59,19,58.5,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-RES-FT2-001,742765534,Faculty Tower 2 (FT-2),FT-2,S04,-249.47,813.16,19,59.5,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-RES-FT3-001,742765715,Faculty Tower 3 (FT-3),FT-3,S04,-225.95,837.3,19,61,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-RES-ST1-001,742767992,Staff Tower 1 (ST-1),ST-1,S04,-513.7,828.43,12,37.5,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-RES-ST2-001,742767993,Staff Tower 2 (ST-2),ST-2,S04,-446.71,834.91,14,43.5,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-SUP-CCE-001,1217761063,Convention Centre / CCE,CCE,S04,-401.75,500.08,3,15.8,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-SUP-TRP-001,1110938615,Technology Research Park (TRP),TRP,S04,-391.62,366.9,5,21.5,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-SUP-IST-001,,Isthara Food Court (Spatial Reference),Isthara,S04,-305,364,1,6.8,YES,YES,INFERRED,PRESERVED,
+Canonical_Registry,IITH-SUP-TIP-001,1110938616,Technology Innovation Park (TIP),TIP,S04,-209.06,360.13,5,20.4,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-SUP-SCH-001,,IITH School Building (DAV Public School),School,S04,-365,695,3,12.2,YES,YES,INFERRED,PRESERVED,
+Canonical_Registry,IITH-SUP-PGL-001,,PG Labs Complex,PG Labs,S04,-155,215,2,10.6,YES,YES,INFERRED,PRESERVED,
+Canonical_Registry,IITH-SUP-BDS-001,,Badminton Shed,Badminton Shed,S04,-445,675,1,10.5,YES,YES,UNVERIFIED,PRESERVED,
+Canonical_Registry,IITH-SUP-SPS-001,,Swimming Pool Shed,Pool Shed,S04,-445,725,1,11.4,NO,NO,CROSS_REF_ONLY,KEPT_EXCLUDED_DUP,
+Canonical_Registry,IITH-HR-HOSP-001,1213984937,IIT Hyderabad Hospital,Hospital,S05,37.33,528.98,2,9.8,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-HR-MSH-001,1213984936,Married Student Housing — Block A,MSH-A,S05,228.78,217.73,6,19.2,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-HR-MSH-002,,Married Student Housing — Block B,MSH-B,S05,228.78,174,5,16.2,YES,YES,INFERRED,PRESERVED,
+Canonical_Registry,IITH-HR-CORELAB-001,,Core Labs Building,Core Labs,S05,-195,-180,3,14.8,YES,YES,INFERRED,PRESERVED,
+Canonical_Registry,IITH-HR-CWS-001,1213984934,Central Workshop,Central Workshop,S05,-303.66,-402.23,1,9.6,YES,YES,OSM_ALIGNED,PRESERVED,
+Canonical_Registry,IITH-HR-SHED-02A,,Shed Lab 02A — Impact Mechanics Lab,Shed 02A (IML),S05,-246,-412,1,7.6,YES,YES,INFERRED,PRESERVED,
+Canonical_Registry,IITH-HR-SHED-02B,,Shed Lab 02B & New Shed Extension,Shed 02B,S05,-246,-372,1,7.4,YES,YES,INFERRED,PRESERVED,
+Canonical_Registry,IITH-HR-UTIL-001,,Zone 2 Substation & Utility Block,Substation,S05,-32,529,1,6.4,YES,YES,INFERRED,PRESERVED,
+campus_buildings.json,IITH-OSM-742438559,742438559,Academic Block A,Academic Block A,S01,-43.33,-261.39,7,28.1,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-742763190,742763190,Academic Block B,Academic Block B,S01,-144.77,-319.63,6,24.3,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-742763191,742763191,Academic Block C,Academic Block C,S01,-37.86,-383.44,7,28.1,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-742763192,742763192,C Block Annex,C Block Annex,S01,-92.04,-379.51,7,28.1,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-742764913,742764913,Campus Structure 19,Campus Structure 19,REF,357.51,-455.4,4,16.7,NO,NO,UNVERIFIED,LEFT_UNMODELED,Small unidentified campus structures near NESCAFE; left unmodeled
+campus_buildings.json,IITH-OSM-742764914,742764914,Campus Structure 20,Campus Structure 20,REF,364.1,-455.25,4,16.7,NO,NO,UNVERIFIED,LEFT_UNMODELED,Small unidentified campus structures near NESCAFE; left unmodeled
+campus_buildings.json,IITH-OSM-742766565,742766565,FACULTY TOWER,Faculty Tower,REF,-505.26,765.87,18,59.1,NO,NO,DUPLICATE_OF_S04,SKIPPED_DUPLICATE,Already represented by canonical Faculty Towers (S04)
+campus_buildings.json,IITH-OSM-1021431279,1021431279,FT,FT,REF,-426.98,769.79,14,46.3,NO,NO,DUPLICATE_OF_S04,SKIPPED_DUPLICATE,Already represented by canonical Faculty Towers (S04)
+campus_buildings.json,IITH-OSM-1021431280,1021431280,MSME Building,MSME Building,S01,-24.15,-98.18,4,16.7,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-1078115928,1078115928,BioMed Building,BioMed Building,S01,-125.52,-139.7,5,20.5,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-1110938612,1110938612,Chemistry Department Building,Chemistry Dept.,S01,-45.8,-174.96,5,20.5,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-1213984496,1213984496,Department of Computer Science and Electrical Engineering,CS & EE Dept.,S01,64.84,-379.16,6,24.3,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-OSM-1270800308,1270800308,"Department of Mathematics, Physics & Liberal Arts","Math, Physics & LA",S01,68.96,-112.83,5,20.5,NO,YES,OSM_FOOTPRINT_VERIFIED,ADDED_PHASE3,Mounted via Phase2AcademicBlocks.tsx from exact OSM polygon
+campus_buildings.json,IITH-NODE-GATE,11728381308,Main Gate (NH-65 Entrance),Main Gate,S04,-305.21,1224.93,1,9.5,NO,YES,OFFICIAL_SITE_VERIFIED,ADDED_PHASE3,"Physical gatehouse at (-272.5,1296.0) straddling NH-65 entry/exit lanes"
+campus_buildings.json,IITH-NODE-ISTHARA,11801430399,Isthara Food Court (Isthara Circle),Isthara Circle,REF,-353.6,354.43,2,8.5,NO,NO,ALREADY_MODELED_S04,SKIPPED_DUPLICATE,Rendered via IITH-SUP-IST-001 in S04
+campus_buildings.json,IITH-NODE-HOSTEL-CIRCLE,11728400508,Hostel Circle,Hostel Circle,REF,182.17,-496.7,1,1.8,NO,NO,POINT_NODE_OR_ZONE_REF,NOT_ENCLOSED_BUILDING,OSM point/zone reference; no standalone building polygon to add
+campus_buildings.json,IITH-NODE-TIHAN,10653818286,TiHAN Autonomous Navigation Testbed,TiHAN Testbed,REF,297.62,-1006.71,2,11.5,NO,NO,POINT_NODE_OR_ZONE_REF,NOT_ENCLOSED_BUILDING,OSM point/zone reference; no standalone building polygon to add
+campus_buildings.json,IITH-NODE-STAFF-STOP,11728398091,Staff Tower & Faculty Plaza,Staff Tower,REF,-369.1,823.49,14,45,NO,NO,POINT_NODE_OR_ZONE_REF,NOT_ENCLOSED_BUILDING,OSM point/zone reference; no standalone building polygon to add
+campus_buildings.json,IITH-NODE-BVR,11828738924,Dr. BVR Mohan Reddy School / IITH Tower Zone,BVR / Tower Zone,REF,39.76,286.03,4,16,NO,NO,POINT_NODE_OR_ZONE_REF,NOT_ENCLOSED_BUILDING,OSM point/zone reference; no standalone building polygon to add

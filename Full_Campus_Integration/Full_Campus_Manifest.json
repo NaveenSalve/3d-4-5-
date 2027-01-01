@@ -1,0 +1,31 @@
+{
+  "name": "IIT Hyderabad Campus360 — Unified Full Campus",
+  "version": "2.0.0",
+  "generatedAt": "2027-01-01",
+  "sectors": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "views": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S04+05",
+    "FULL CAMPUS",
+    "OSM MAP"
+  ],
+  "osmReferenceNote": "OSM MAP is a complete-campus geographic reference overview, NOT Sector 06.",
+  "glbExportName": "IITH_Campus360_FullCampus.glb (runtime GLTFExporter in FULL CAMPUS view)",
+  "counts": {
+    "physicalRendered": 59,
+    "totalRegistry": 61,
+    "navNodes": 907,
+    "navEdges": 1046,
+    "destinations": 62
+  }
+}

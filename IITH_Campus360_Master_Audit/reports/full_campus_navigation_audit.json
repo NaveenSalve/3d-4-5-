@@ -1,0 +1,22 @@
+{
+  "auditDate": "2027-01-01",
+  "graphInventory": {
+    "osmUnifiedCampus": { "file": "src/data/campus_walk_graph.json", "nodes": 845, "edges": 984, "connectedComponents": 1, "note": "Single connected graph across OSM nodes." },
+    "sector02": { "file": "src/sector02/data/sector_02_walk_graph.json", "nodes": 182, "edges": 573, "note": "Isolated to Sector 02." },
+    "sector03": { "file": "src/sector03/data/sector_03_walk_graph.json", "nodes": 33, "edges": 35, "note": "Isolated to Sector 03." },
+    "sector05": { "file": "src/IITH_Campus360/Sector_05_Hospital_Research/data/sector_05_walk_graph.json", "nodes": 16, "edges": 17, "note": "Isolated to Sector 05 (schematic frame); includes restricted ambulance/substation edge flags." }
+  },
+  "requiredInterSectorRouteTests": [
+    { "route": "KRC → Hostel Circle", "sourceNode": "ENT-IITH-OSM-1249792333", "destNode": "N-465", "status": "PASS", "distanceM": 618.2, "estWalkMin": 7.7, "hops": 17 },
+    { "route": "Admin Block → Mess A", "sourceNode": "ENT-IITH-OSM-1249792332", "destNode": null, "status": "FAIL_MISSING_ENDPOINT", "reason": "No explicitly labeled Mess A entrance node in unified OSM walk graph." },
+    { "route": "Hostel → SNCC", "sourceNode": "N-75", "destNode": "ENT-IITH-OSM-1242150847", "status": "PASS", "distanceM": 1946.1, "estWalkMin": 24.3, "hops": 36 },
+    { "route": "SNCC → Faculty Towers", "sourceNode": "ENT-IITH-OSM-1242150847", "destNode": "N-165", "status": "PASS", "distanceM": 2826.5, "estWalkMin": 35.3, "hops": 64 },
+    { "route": "Hospital → Hostel Circle", "sourceNode": "N-336", "destNode": "N-465", "status": "PASS", "distanceM": 1287.8, "estWalkMin": 16.1, "hops": 22 },
+    { "route": "International Guest House → KRC", "sourceNode": "ENT-IITH-OSM-1213984935", "destNode": "ENT-IITH-OSM-1249792333", "status": "PASS", "distanceM": 1270.2, "estWalkMin": 15.9, "hops": 34 },
+    { "route": "Staff Towers → Sports Complex", "sourceNode": "ENT-IITH-OSM-742767992", "destNode": "ENT-IITH-OSM-1242150847", "status": "PASS", "distanceM": 3014.8, "estWalkMin": 37.7, "hops": 63 },
+    { "route": "MSH → Core Labs", "sourceNode": "ENT-IITH-OSM-1213984936", "destNode": null, "status": "FAIL_MISSING_ENDPOINT", "reason": "No explicitly labeled Core Labs node in unified OSM walk graph." },
+    { "route": "New Hostels → Football Ground", "sourceNode": "ENT-IITH-OSM-1021365358", "destNode": null, "status": "FAIL_MISSING_ENDPOINT", "reason": "No explicitly labeled Football Ground entrance node in unified OSM walk graph." },
+    { "route": "Kautilya → Convention Centre", "sourceNode": "ENT-IITH-OSM-742764806", "destNode": "ENT-IITH-OSM-1217761063", "status": "PASS", "distanceM": 1631.0, "estWalkMin": 20.4, "hops": 46 }
+  ],
+  "summary": { "passed": 7, "failed": 3, "note": "Walk times computed at 80 m/min (4.8 km/h) Euclidean edge sum; polygon-collision checking requires unified single-CRS geometry." }
+}

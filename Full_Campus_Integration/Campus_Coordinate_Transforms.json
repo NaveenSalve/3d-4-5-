@@ -1,0 +1,226 @@
+{
+  "generatedAt": "2027-01-01",
+  "commonReference": {
+    "datum": "WGS84 (EPSG:4326)",
+    "projectedReference": "UTM Zone 44N (EPSG:32644) / Local ENU Tangent Plane (meters)",
+    "origin": {
+      "lat": 17.5922973,
+      "lon": 78.1237173,
+      "source": "OSM way/305851274 centroid"
+    },
+    "axes": {
+      "x": "East (+lon)",
+      "y": "Up (meters)",
+      "z": "South (-lat, Three.js North = -Z)"
+    },
+    "compassNote": "Official iCoRD25 event map shows North pointing RIGHT (-90 deg rotation applied); OSM data is natively North-Up."
+  },
+  "sectorTransforms": {
+    "S01": {
+      "mode": "NATIVE_OSM_ENU",
+      "translate": [
+        0,
+        0,
+        0
+      ],
+      "rotateYDeg": 0,
+      "scale": 1
+    },
+    "S02": {
+      "mode": "NATIVE_OSM_ENU",
+      "translate": [
+        0,
+        0,
+        0
+      ],
+      "rotateYDeg": 0,
+      "scale": 1
+    },
+    "S03": {
+      "mode": "NATIVE_OSM_ENU_SPORTS_ONLY",
+      "translate": [
+        0,
+        0,
+        0
+      ],
+      "rotateYDeg": 0,
+      "scale": 1,
+      "excludedOutOfScope": [
+        "IITH-OSM-1110938615 (TRP -> S04)",
+        "IITH-S03-TIHAN-* (Research -> excluded from Sports)"
+      ]
+    },
+    "S04": {
+      "mode": "PER_BUILDING_OSM_ANCHOR_REGISTRATION",
+      "previousSchematicOrigin": {
+        "lat": 17.5949,
+        "lon": 78.123
+      },
+      "buildings": {
+        "IITH-RES-FT1-001": {
+          "x": -281.45,
+          "z": 824.59,
+          "osmWayId": "742765533",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/742765533 + CMD Zone 1 NIT"
+        },
+        "IITH-RES-FT2-001": {
+          "x": -249.47,
+          "z": 813.16,
+          "osmWayId": "742765534",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/742765534 + CMD Zone 1 NIT"
+        },
+        "IITH-RES-FT3-001": {
+          "x": -225.95,
+          "z": 837.3,
+          "osmWayId": "742765715",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/742765715 + CMD Zone 1 NIT"
+        },
+        "IITH-RES-ST1-001": {
+          "x": -513.7,
+          "z": 828.43,
+          "osmWayId": "742767992",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/742767992 + CMD Zone 1 NIT"
+        },
+        "IITH-RES-ST2-001": {
+          "x": -446.71,
+          "z": 834.91,
+          "osmWayId": "742767993",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/742767993 + CMD Zone 1 NIT"
+        },
+        "IITH-SUP-IGH-001": {
+          "x": -527.84,
+          "z": 594.95,
+          "osmWayId": "1213984935",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/1213984935 + APLdw + CMD Zone 1 NIT"
+        },
+        "IITH-SUP-CCE-001": {
+          "x": -401.75,
+          "z": 500.08,
+          "osmWayId": "1217761063",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/1217761063 + cce.iith.ac.in + CMD Zone 1 NIT"
+        },
+        "IITH-SUP-TRP-001": {
+          "x": -391.62,
+          "z": 366.9,
+          "osmWayId": "1110938615",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/1110938615 + trp.iith.ac.in (sole canonical TRP)"
+        },
+        "IITH-SUP-TIP-001": {
+          "x": -209.06,
+          "z": 360.13,
+          "osmWayId": "1110938616",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/1110938616 + itic.iith.ac.in"
+        },
+        "IITH-SUP-IST-001": {
+          "x": -305,
+          "z": 364,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "Reference dining pavilion between TRP and TIP"
+        },
+        "IITH-SUP-SCH-001": {
+          "x": -365,
+          "z": 695,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "CMD Zone 1 NIT; inferred residential corridor placement"
+        },
+        "IITH-SUP-PGL-001": {
+          "x": -155,
+          "z": 215,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "CMD Zone 1 NIT; inferred academic-research edge placement"
+        },
+        "IITH-SUP-BDS-001": {
+          "x": -445,
+          "z": 675,
+          "osmWayId": null,
+          "verification": "UNVERIFIED",
+          "source": "Zone 1 shed reference; pending physical separation confirmation from S03 Old Sports"
+        },
+        "IITH-SUP-SPS-001": {
+          "x": -445,
+          "z": 725,
+          "osmWayId": null,
+          "verification": "CROSS_REF_ONLY",
+          "source": "Excluded from duplicate Full Campus draw; canonical pool is S03:IITH-S03-POOL-01"
+        }
+      }
+    },
+    "S05": {
+      "mode": "PER_BUILDING_OSM_ANCHOR_REGISTRATION",
+      "previousSchematicOrigin": {
+        "lat": 17.5949,
+        "lon": 78.123
+      },
+      "buildings": {
+        "IITH-HR-HOSP-001": {
+          "x": 37.33,
+          "z": 528.98,
+          "osmWayId": "1213984937",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/1213984937 + hospital.iith.ac.in + CMD Zone 2 NIT-20"
+        },
+        "IITH-HR-MSH-001": {
+          "x": 228.78,
+          "z": 217.73,
+          "osmWayId": "1213984936",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/1213984936 + 39th BoG Minutes + CMD Zone 2 NIT-20"
+        },
+        "IITH-HR-MSH-002": {
+          "x": 228.78,
+          "z": 174,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "Companion block north of OSM MSH anchor"
+        },
+        "IITH-HR-CWS-001": {
+          "x": -303.66,
+          "z": -402.23,
+          "osmWayId": "1213984934",
+          "verification": "OSM_ALIGNED",
+          "source": "OSM way/1213984934 + people.iith.ac.in/cws/ + CMD Zone 2 NIT-20"
+        },
+        "IITH-HR-SHED-02A": {
+          "x": -246,
+          "z": -412,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "mae.iith.ac.in confirms Shed 2A beside Central Workshop"
+        },
+        "IITH-HR-SHED-02B": {
+          "x": -246,
+          "z": -372,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "Adjacent Shed 2B + 15x4.3m extension beside Central Workshop"
+        },
+        "IITH-HR-CORELAB-001": {
+          "x": -195,
+          "z": -180,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "CMD Zone 2 NIT-20; west of Academic Core"
+        },
+        "IITH-HR-UTIL-001": {
+          "x": -32,
+          "z": 529,
+          "osmWayId": null,
+          "verification": "INFERRED",
+          "source": "Utility perimeter west of Hospital"
+        }
+      }
+    }
+  }
+}

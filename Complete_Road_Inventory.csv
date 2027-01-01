@@ -1,0 +1,123 @@
+Object_ID,Name,Geometry_Type,Category,Highway_Type,Sector,Start_X,Start_Z,End_X,End_Z,Length_m,Width_m,Clipped_To_2480,Building_Hits,Source_Provenance,Verification_Status
+OSM-WAY-305851979,"Main Road IITH",polyline_ribbon,Vehicle,service,S04,-330.69,1375.29,-296.80,502.58,944.72,11.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-712894620,"Unnamed",polyline_ribbon,Vehicle,residential,S03,-371.62,-1137.44,-191.38,-1273.51,256.69,6.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742617004,"Unnamed",polyline_ribbon,Vehicle,service,S02,142.49,-475.45,-222.51,-470.89,365.03,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742764915,"Unnamed",polyline_ribbon,Vehicle,service,S02,150.43,-460.05,150.43,-460.05,123.45,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742764916,"Unnamed",polyline_ribbon,Vehicle,service,S02,182.06,-475.54,394.70,-642.10,379.24,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742766566,"Main Road IITH",polyline_ribbon,Vehicle,service,S04,-290.88,514.67,-221.12,1400.98,951.01,11.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742766636,"Main road IITH",polyline_ribbon,Vehicle,service,S01,139.01,104.19,161.59,-456.16,571.46,11.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742766834,"Unnamed",polyline_ribbon,Vehicle,service,S04,-260.42,509.92,-260.42,509.92,121.18,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742766846,"Main Gate - Hostel Road",polyline_ribbon,Vehicle,service,S01,139.01,104.19,-258.46,504.61,630.00,11.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-743234722,"Faculty Tower Service Road",polyline_ribbon,Vehicle,service,S04,-370.82,706.20,-284.20,1217.10,555.70,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898464921,"Unnamed",polyline_ribbon,Vehicle,service,S05,-210.81,-1.42,-222.51,-470.89,484.78,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898464922,"Unnamed",polyline_ribbon,Vehicle,service,S01,-473.44,-469.00,-222.51,-470.89,250.94,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898466266,"TiHAN",polyline_ribbon,Vehicle,unclassified,S02,329.29,-972.55,525.79,-641.99,518.94,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898466267,"Unnamed",polyline_ribbon,Vehicle,service,S03,-162.48,-1001.74,-162.48,-1001.74,117.55,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898466268,"Unnamed",polyline_ribbon,Vehicle,service,S01,-310.11,-470.50,-162.48,-1001.74,613.03,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898469365,"Unnamed",polyline_ribbon,Vehicle,service,S04,-365.48,742.65,-349.21,742.74,16.27,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898469366,"Unnamed",polyline_ribbon,Vehicle,service,S04,-368.11,617.17,-350.48,616.75,17.64,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898470529,"Unnamed",polyline_ribbon,Vehicle,service,S04,-543.53,669.67,-302.55,1169.21,798.89,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898470530,"Unnamed",polyline_ribbon,Vehicle,service,S04,-371.30,681.46,-566.79,-68.65,999.18,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898476303,"Unnamed",polyline_ribbon,Vehicle,service,S04,-182.55,572.77,-178.84,778.73,205.99,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898476304,"Unnamed",polyline_ribbon,Vehicle,service,S04,-241.92,1167.85,-78.10,834.70,486.55,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898476305,"Unnamed",polyline_ribbon,Vehicle,service,S04,-327.36,778.11,-268.45,517.79,1372.97,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898476306,"Unnamed",polyline_ribbon,Vehicle,service,S04,-241.85,1216.95,-262.20,1216.71,20.35,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898476307,"Unnamed",polyline_ribbon,Vehicle,service,S04,-346.97,678.68,-241.89,1225.68,572.88,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898476308,"Unnamed",polyline_ribbon,Vehicle,service,S04,-279.85,1180.77,-264.82,1183.48,15.27,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898478669,"Unnamed",polyline_ribbon,Vehicle,service,S01,24.28,329.87,16.13,317.32,14.96,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898478670,"Unnamed",polyline_ribbon,Vehicle,service,S05,128.78,160.23,283.88,158.96,155.11,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898480337,"Main road IITH",polyline_ribbon,Vehicle,service,S01,-274.49,481.64,139.01,104.19,607.36,11.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898482012,"Unnamed",polyline_ribbon,Vehicle,service,S01,248.19,-206.92,166.59,-206.24,81.60,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898482013,"IIT H Hospital Road",polyline_ribbon,Vehicle,service,S01,194.21,570.57,287.74,-476.55,1184.55,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898482014,"Unnamed",polyline_ribbon,Vehicle,service,S04,-287.31,484.07,-301.41,33.85,453.78,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-898484932,"Unnamed",polyline_ribbon,Vehicle,service,S02,-44.19,-472.96,-43.80,-416.52,56.44,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-995492086,"Unnamed",polyline_ribbon,Vehicle,service,S04,-300.08,436.56,-617.73,439.78,317.67,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-995493130,"Unnamed",polyline_ribbon,Vehicle,residential,S05,735.77,448.51,368.21,266.48,520.63,6.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-995495653,"Unnamed",polyline_ribbon,Vehicle,service,S02,746.58,-540.87,525.79,-641.99,243.04,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-995495700,"Unnamed",polyline_ribbon,Vehicle,residential,S03,-248.95,-1531.98,-191.38,-1273.51,270.81,6.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-995495701,"Unnamed",polyline_ribbon,Vehicle,residential,S01,-191.38,-1273.51,-594.52,-0.87,1999.29,6.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-995503760,"Unnamed",polyline_ribbon,Vehicle,residential,S05,-594.52,-0.87,-654.32,120.24,136.86,6.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-995506033,"Unnamed",polyline_ribbon,Vehicle,residential,S01,138.89,1102.38,-27.72,998.30,259.66,6.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1021365361,"TiHAN",polyline_ribbon,Vehicle,unclassified,S02,332.14,-783.88,184.64,-779.44,147.57,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1021365362,"TiHAN",polyline_ribbon,Vehicle,unclassified,S02,272.29,-782.08,272.75,-702.29,79.79,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1078115929,"Unnamed",polyline_ribbon,Vehicle,service,S01,-514.41,-468.79,-620.33,-466.38,105.95,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1078115930,"Unnamed",polyline_ribbon,Vehicle,service,S01,-514.41,-468.79,-514.41,-468.79,128.08,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1078124396,"Unnamed",polyline_ribbon,Vehicle,service,S05,-620.33,-466.38,-636.37,-86.44,389.39,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1144594287,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,297.78,-972.82,297.05,-1164.72,191.90,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1152506090,"Unnamed",polyline_ribbon,Vehicle,trunk,S05,819.30,449.34,896.02,50.13,413.64,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1215695221,"Road to RCC",polyline_ribbon,Vehicle,service,S01,166.59,-206.24,100.08,-235.87,95.63,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017010,"Unnamed",polyline_ribbon,Vehicle,trunk,S01,872.11,-581.08,907.46,34.83,616.93,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017015,"Unnamed",polyline_ribbon,Vehicle,trunk,S01,907.46,34.83,908.59,57.87,23.07,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017016,"Unnamed",polyline_ribbon,Vehicle,trunk,S05,908.59,57.87,835.13,454.05,411.03,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017017,"Unnamed",polyline_ribbon,Vehicle,trunk,S05,835.13,454.05,528.98,1403.12,1003.16,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017018,"Unnamed",polyline_ribbon,Vehicle,trunk,S05,517.60,1405.25,819.30,449.34,1009.13,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017025,"Unnamed",polyline_ribbon,Vehicle,trunk,S03,796.90,-1865.20,872.11,-581.08,1286.33,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017055,"Unnamed",polyline_ribbon,Vehicle,trunk,S01,896.02,50.13,895.12,27.11,23.04,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017056,"Unnamed",polyline_ribbon,Vehicle,trunk,S01,895.12,27.11,851.33,-646.16,674.71,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1239017057,"Unnamed",polyline_ribbon,Vehicle,trunk,S03,851.33,-646.16,778.14,-1863.92,1219.96,12.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897161,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,301.06,-987.34,352.40,-978.74,58.64,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1272671025,"Unnamed",polyline_ribbon,Vehicle,service,S04,-543.16,661.65,-543.16,661.65,140.58,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1272671026,"Unnamed",polyline_ribbon,Vehicle,service,S04,-459.15,580.79,-458.96,615.59,135.80,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1272671027,"Unnamed",polyline_ribbon,Vehicle,service,S04,-334.97,386.07,-334.97,386.07,83.32,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1272671028,"Unnamed",polyline_ribbon,Vehicle,service,S04,-335.11,338.02,-335.11,338.02,84.33,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1272671029,"Unnamed",polyline_ribbon,Vehicle,service,S04,-161.77,321.57,-161.77,321.57,67.15,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1272671748,"Unnamed",polyline_ribbon,Vehicle,service,S01,-6.19,507.03,-6.19,507.03,102.85,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1304444202,"Unnamed",polyline_ribbon,Vehicle,service,S04,-458.08,682.80,-459.15,580.79,102.02,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1304446023,"Unnamed",polyline_ribbon,Vehicle,service,S04,-300.74,369.59,-324.26,369.59,23.52,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1304446024,"Unnamed",polyline_ribbon,Vehicle,service,S04,-324.04,385.99,-324.46,354.66,31.33,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1304446458,"Unnamed",polyline_ribbon,Vehicle,service,S01,-99.08,388.38,-143.23,328.93,90.63,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1304446705,"Unnamed",polyline_ribbon,Vehicle,service,S01,-23.02,572.05,-6.42,545.62,41.92,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1409400297,"Unnamed",polyline_ribbon,Vehicle,service,S01,-16.51,-648.71,-312.41,-647.40,295.90,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1409400977,"Unnamed",polyline_ribbon,Vehicle,service,S05,-548.44,-86.03,-548.44,-86.03,132.86,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1409400978,"Unnamed",polyline_ribbon,Vehicle,service,S05,-590.70,-88.73,-637.70,-309.96,551.54,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1409400979,"Unnamed",polyline_ribbon,Vehicle,service,S05,-550.38,-99.16,-493.82,-449.01,383.17,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1458225334,"Unnamed",polyline_ribbon,Vehicle,service,S01,164.96,-308.74,113.89,-398.64,137.98,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1458225335,"Unnamed",polyline_ribbon,Vehicle,service,S01,132.60,-308.89,132.42,-398.43,89.54,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1458225336,"Unnamed",polyline_ribbon,Vehicle,service,S01,140.66,-308.62,140.95,-241.03,67.59,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1458225337,"Unnamed",polyline_ribbon,Vehicle,service,S01,116.09,-309.80,27.50,-308.47,88.60,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710398,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,329.74,-941.38,354.08,-941.18,24.34,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710399,"Unnamed",polyline_ribbon,Vehicle,service,S03,330.22,-917.28,350.89,-917.06,20.67,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710400,"Unnamed",polyline_ribbon,Vehicle,service,S02,331.36,-847.83,347.29,-847.89,15.93,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710401,"TiHAN",polyline_ribbon,Vehicle,unclassified,S02,184.64,-779.44,208.12,-718.88,119.47,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710402,"TiHAN",polyline_ribbon,Vehicle,unclassified,S02,209.27,-780.18,208.12,-718.88,61.32,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710403,"TiHAN",polyline_ribbon,Vehicle,unclassified,S02,272.31,-770.31,272.75,-702.29,141.44,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710404,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,-144.35,-1008.96,329.29,-972.55,483.19,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710405,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,297.72,-985.24,306.25,-1007.81,30.49,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710406,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,306.25,-1007.81,302.35,-1198.43,190.68,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710408,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,306.11,-1073.22,304.74,-1119.02,155.82,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710409,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,337.29,-1072.94,313.97,-1118.86,72.18,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710410,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,331.33,-1073.00,332.11,-1052.37,20.64,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710411,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,306.25,-1007.81,352.33,-1006.19,52.67,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710412,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,352.01,-998.20,358.39,-1073.62,75.70,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710414,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,304.06,-1141.41,364.18,-1146.64,70.81,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710418,"TiHAN",polyline_ribbon,Vehicle,unclassified,S03,302.46,-1194.78,362.33,-1119.38,117.94,7.5,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710427,"Unnamed",polyline_ribbon,Vehicle,service,S04,-447.23,1169.99,-448.87,1099.48,70.53,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710428,"Unnamed",polyline_ribbon,Vehicle,service,S04,-273.57,1027.10,-257.72,1026.89,559.60,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468710429,"Unnamed",polyline_ribbon,Vehicle,service,S04,-326.76,861.29,-313.66,855.99,375.95,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742425,"Unnamed",polyline_ribbon,Vehicle,service,S03,-101.99,-986.40,126.60,-994.22,241.22,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742426,"Unnamed",polyline_ribbon,Vehicle,service,S03,-90.01,-1002.16,9.08,-1312.27,440.21,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742427,"Unnamed",polyline_ribbon,Vehicle,service,S03,9.08,-1312.27,86.83,-1277.55,85.15,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742428,"Unnamed",polyline_ribbon,Vehicle,service,S03,9.08,-1312.27,10.86,-1110.77,201.51,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742429,"Unnamed",polyline_ribbon,Vehicle,service,S01,-115.71,352.75,-116.57,301.96,50.80,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742436,"Unnamed",polyline_ribbon,Vehicle,service,S01,55.89,288.60,129.33,176.82,196.11,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742437,"Unnamed",polyline_ribbon,Vehicle,service,S01,36.18,259.08,81.76,178.56,105.36,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742438,"Unnamed",polyline_ribbon,Vehicle,service,S01,35.29,235.97,81.75,208.42,54.01,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742439,"Unnamed",polyline_ribbon,Vehicle,service,S01,34.56,216.92,81.76,187.17,55.83,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742440,"Unnamed",polyline_ribbon,Vehicle,service,S01,34.85,203.78,62.96,178.15,54.95,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742441,"Unnamed",polyline_ribbon,Vehicle,service,S01,34.58,211.10,-42.00,211.83,76.61,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742442,"Unnamed",polyline_ribbon,Vehicle,service,S01,4.40,210.49,-13.50,210.81,141.95,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742443,"Unnamed",polyline_ribbon,Vehicle,service,S05,-463.06,70.70,-610.34,58.55,153.30,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742445,"Unnamed",polyline_ribbon,Vehicle,service,S04,-536.56,251.03,-636.03,251.43,99.47,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1469147208,"Unnamed",polyline_ribbon,Vehicle,service,S03,-176.30,-1029.95,-119.62,-1440.05,485.14,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1469147210,"Unnamed",polyline_ribbon,Vehicle,service,S05,-490.44,-257.96,-439.20,-259.27,51.26,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1469147211,"Unnamed",polyline_ribbon,Vehicle,service,S05,-210.81,-1.42,-210.81,-1.42,275.85,7.2,false,"NONE",OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1549539597,"Unnamed",polyline_ribbon,Vehicle,trunk,S04,-629.03,1319.03,-4825.28,229.51,4368.79,12.5,true,"NONE",OSM Overpass (ODbL),PASS_CLIPPED_IN_GLB
+OSM-WAY-1549539599,"Unnamed",polyline_ribbon,Vehicle,trunk,S04,-4174.75,491.78,-627.28,1309.34,3653.69,12.5,true,"NONE",OSM Overpass (ODbL),PASS_CLIPPED_IN_GLB
+NH65_Carriageway_Eastbound_Hyderabad,"NH-65 Eastbound (to Hyderabad & Main Gate)",polyline_ribbon,Vehicle,trunk_synth,EXT/NH65,-627.28,1309.34,517.6,1405.25,1154,11.5,false,"NONE","Official IITH Travel PDF + OSM tie-in",PASS_SOURCE_B_UNVERIFIED
+NH65_Carriageway_Westbound_Kandi,"NH-65 Westbound (from Hyderabad to Kandi)",polyline_ribbon,Vehicle,trunk_synth,EXT/NH65,528.98,1403.12,-629.03,1325.5,1168,11.5,false,"NONE","Official IITH Travel PDF + OSM tie-in",PASS_SOURCE_B_UNVERIFIED
+NH65_Median_Barrier_West,"NH-65 Concrete Median (West of Kandi)",extruded_barrier,Restricted,median_barrier,EXT/NH65,-1240,1184.5,-662,1309.5,591.2,1.8,false,"NONE","Official IITH Travel PDF",PASS_RESTRICTED
+NH65_Median_Barrier_East_MainGate,"NH-65 Concrete Median (Main Gate Frontage)",extruded_barrier,Restricted,median_barrier,EXT/NH65,-592,1325.2,523.3,1404.2,1126.8,1.8,false,"NONE","Official IITH Travel PDF",PASS_RESTRICTED
+NH65_Kandi_Junction_UTurn_Apron,"Kandi Junction U-Turn Apron",polygon_pad,Vehicle,uturn_apron,EXT/NH65,-660,1300,-594,1338,71.7,24,false,"NONE","Official IITH Travel PDF (approx gap)",PARTIAL_SURVEY_APPROX
+MainGate_Entry_Apron_From_NH65_EB,"Main Gate Entry Flare (NH-65 EB)",polyline_ribbon,Vehicle,entry_flare,EXT/NH65,-342,1370.5,-315.9,1357.62,35.1,13.5,false,"NONE","Official IITH Travel PDF + OSM-WAY-305851979",PASS_SOURCE_B_UNVERIFIED
+MainGate_Exit_Apron_To_NH65_EB,"Main Gate Exit Flare (to NH-65 EB)",polyline_ribbon,Vehicle,exit_flare,EXT/NH65,-231.14,1376.12,-206,1399.5,42,13.5,false,"NONE","Official IITH Travel PDF + OSM-WAY-742766566",PASS_SOURCE_B_UNVERIFIED
+IITH_OLD_GATE_CLOSED,"Closed Old Campus Gate (Unconnected)",restricted_reference,Restricted,closed_gate,EXT/NH65,0,0,0,0,0,0,false,"NONE","Official IITH Travel PDF (closed)",PASS_NOT_CONNECTED_EXACT_LOC_UNVERIFIED

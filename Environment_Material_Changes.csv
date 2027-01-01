@@ -1,0 +1,6 @@
+File,AssetOrMaterial,ChangeType,Details,ColorSpace
+src/IITH_Campus360/FullCampus/CampusSiteDetailing.tsx,ZebraCrossingThermoplastic,New Material,Off-white matte thermoplastic (0xebe8df) roughness 0.78 polygonOffset -3/-3,sRGB
+src/IITH_Campus360/FullCampus/CampusSiteDetailing.tsx,Wayfinding_*_SignFace,New Material,512x512 procedural CanvasTexture directory board roughness 0.38 anisotropy 8,sRGB
+src/IITH_Campus360/Sector_04_Faculty_Staff_Support/models/materials.ts,foliageCanopy,Harmonized,Adjusted to 0x4f7539 Deccan olive-green to match S01-S03 vegetation palette,sRGB
+src/IITH_Campus360/Sector_04_Faculty_Staff_Support/models/materials.ts,shrubGreen,Harmonized,Adjusted to 0x456934 Deccan olive-green to match S01-S03 vegetation palette,sRGB
+src/sector03/sector03Materials.ts,turfNatural,PBR Upgrade,Added linear turfRoughTex roughnessMap (roughness=1.0) and anisotropy 8,NoColorSpace

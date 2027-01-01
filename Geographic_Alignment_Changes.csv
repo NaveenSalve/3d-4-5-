@@ -1,0 +1,7 @@
+Entity_ID,Name,CRS_System,Old_Position_ENU,New_Position_ENU,Coordinate_Changed,Alignment_Verification_Note
+ALL_EXISTING_59,Existing Canonical Buildings (S01-S05),"Local ENU (X=+East, Y=+Up, Z=-North; origin 17.5922973N 78.1237173E)",Unchanged,Unchanged,NO,Zero shifts applied to any existing S01-S05 building or sector boundary.
+IITH-AC-005,Research Centres Complex (RCC),Local ENU,"(57.94, 0, -250.51)","(57.94, 0, -250.51)",NO,Exact 10-vertex OSM way/1110938613 polygon and JICA heights preserved.
+IITH-OSM-1270800308..1110938612,9 Newly Mounted Academic Core Buildings,Local ENU,Not rendered,Native OSM polygon coordinates,NEW_MOUNT,Exact polygons loaded directly from src/data/campus_buildings.json (0.00 m shift).
+IITH-NODE-GATE,Main Gatehouse & Security Complex,Local ENU,Junction node only (-305.2 1224.9 ref),"(-272.5, groundHeightAt, 1296.0)",NEW_MOUNT,"Centered strictly between OSM-WAY-305851979 (x=-289.7) and OSM-WAY-742766566 (x=-255.3); piers at -299.7, -281.7, -263.3, -245.3; kiosks tucked at +/-25.0 clear of footways."
+IITH-IGH-LAKE,IGH Stormwater Storage & Recharge Lake,Local ENU,Not modeled,"(-532.84, 0.08, 525.95) world / (-5, 0, -69) IGH local",NEW_MOUNT,"Placed on verified open ground north of IGH: 0 road overlaps, ~13 m north of IGH, ~40 m east of OSM-WAY-898470530, ~87 m west of CCE."
+NAV_GRAPHS,All 4 Navigation Graphs,Local ENU,Unchanged,Unchanged,NO,Full_Campus_Navigation_Graph.json (sha256:729a9e3fd61769a4) and campus_walk_graph.json (sha256:effa97d804a6b162) strictly unmodified.

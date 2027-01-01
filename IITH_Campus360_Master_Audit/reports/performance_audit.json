@@ -1,0 +1,34 @@
+{
+  "auditDate": "2027-01-01",
+  "sourceMetrics": {
+    "sector01": { "files": 24, "lines": 7903, "kb": 221.6 },
+    "sector02": { "files": 36, "lines": 18997, "kb": 428.4 },
+    "sector03": { "files": 39, "lines": 15015, "kb": 336.4 },
+    "sector04": { "files": 26, "lines": 3987, "kb": 145.2 },
+    "sector05": { "files": 19, "lines": 1765, "kb": 66.2 },
+    "osmSrcData": { "files": 6, "lines": 6438, "kb": 341.8 },
+    "osmPublicDataDuplicate": { "files": 5, "lines": 6358, "kb": 339.0 }
+  },
+  "findings": [
+    {
+      "issueId": "PERF-001",
+      "severity": "HIGH",
+      "finding": "No lazy loading: initial JS bundle compiles all 5 sector engines (~47.6k lines of TS/JSON) on first paint even though only 1 view mounts."
+    },
+    {
+      "issueId": "PERF-002",
+      "severity": "MEDIUM",
+      "finding": "Duplicate OSM data payload: 339.0 KB in public/data/*.json mirrors 341.8 KB statically imported from src/data/*.json."
+    },
+    {
+      "issueId": "PERF-003",
+      "severity": "MEDIUM",
+      "finding": "Draw-call/triangle profiling and runtime FPS measurements require live browser profiling (not available headless). Procedural geometry in S02 (19k lines) and S03 (15k lines) should be audited for InstancedMesh reuse on trees, benches, and louvers."
+    }
+  ],
+  "recommendations": [
+    "Wrap Sector01Scene, Sector02Scene, Sector03Scene, CampusScene, and Campus360Scene in React.lazy() + Suspense.",
+    "Consolidate redundant public/data/*.json copies if unused via runtime fetch().",
+    "Add LOD / InstancedMesh pass for foliage & street furniture on mobile."
+  ]
+}

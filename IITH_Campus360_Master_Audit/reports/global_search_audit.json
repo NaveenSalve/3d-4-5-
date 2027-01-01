@@ -1,0 +1,28 @@
+{
+  "auditDate": "2027-01-01",
+  "unifiedSearchComponent": "src/IITH_Campus360/CampusSearch.tsx",
+  "totalSearchableBuildings": 65,
+  "sectorBreakdown": { "S01": 5, "S02": 27, "S03": 11, "S04": 14, "S05": 8 },
+  "issues": [
+    {
+      "issueId": "SRCH-001",
+      "severity": "HIGH",
+      "finding": "Cross-sector selection handoff bug: selecting an S01, S02, or S03 result in CampusSearch (from S04/S05 view) switches the active viewMode to that sector, but drops the buildingId instead of focusing/opening the target building inspector inside Sector01Scene/Sector02Scene/Sector03Scene."
+    },
+    {
+      "issueId": "SRCH-002",
+      "severity": "CRITICAL",
+      "finding": "Duplicate exact name result: searching 'Technology Research Park (TRP)' returns two distinct entries (S03:IITH-OSM-1110938615 and S04:IITH-SUP-TRP-001)."
+    },
+    {
+      "issueId": "SRCH-003",
+      "severity": "MEDIUM",
+      "finding": "One-way global search: S01, S02, and S03 scenes still show their own local search bars that only search within that single sector rather than sharing the unified 5-sector CampusSearch."
+    },
+    {
+      "issueId": "SRCH-004",
+      "severity": "LOW",
+      "finding": "S01-S03 records lack POI-level sub-entries (e.g. rooms, pharmacies, labs) inside CampusSearch unlike S04/S05."
+    }
+  ]
+}

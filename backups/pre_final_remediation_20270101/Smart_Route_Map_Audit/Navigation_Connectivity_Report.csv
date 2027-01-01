@@ -1,0 +1,7 @@
+"Graph_Name","Scope","Total_Nodes","Total_Edges","Active_Edges","Blocked_Edges","Connected_Components","Component_Sizes","Isolated_Nodes","Duplicate_Edges","Self_Loops","Active_Edges_Hitting_True_OSM_Buildings","Active_Edges_Passing_Node_Proxies","Status","Notes"
+"Full_Campus_Navigation_Graph.json","S01-S05 Unified ENU","843","982","978","4","1","843","0","0","0","3","20","PARTIAL","N-610<->N-611(75.9m:IITH-OSM-742438559) | N-688<->N-689(63.09m:IITH-OSM-1021365358) | N-689<->N-438(39.22m:IITH-OSM-1021365358) (4 colliding road shortcuts blocked; IITH-NODE-* proxies are plazas/gates/stops, not solid enclosed walls)"
+"campus_walk_graph.json","Standalone S01/OSM","845","984","984","0","1","845","0","0","0","N/A (pre-fix baseline)","N/A","PARTIAL","Pre-fix standalone OSM graph"
+"sector_02_walk_graph.json","Standalone S02 Hostels","182","573","573","0","1","182","0","0","0","N/A (local frame)","N/A","PASS","Single connected component in S02 local frame"
+"sector_03_walk_graph.json","Standalone S03 Sports","33","35","35","0","1","33","0","0","0","N/A (local frame)","N/A","PASS","Single connected component in S03 local frame"
+"Sector_04 (none)","Standalone S04","0","0","0","0","0","0","0","0","0","N/A","N/A","FAIL","No standalone S04 route graph; routed solely via Full Campus graph"
+"Sector_05 navigation.ts","Standalone S05 Hospital/Research","inline TS","inline TS","inline TS","0","1","single","0","0","0","N/A (local coords)","N/A","PARTIAL","Local S05 TS graph; not directly connected to S01-S03 outside Full Campus view"

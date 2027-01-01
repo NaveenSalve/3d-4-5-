@@ -243,6 +243,140 @@ export function buildInternationalGuestHouse(
     group.add(pCol);
   });
 
+  // Verified IGH Stormwater Storage & Groundwater Recharge Lake
+  // Official evidence: Part of IITH's 4.79-crore-litre stormwater storage & recharge network
+  // designed alongside the International Guest House (U-Tokyo / Nihon Sekkei / APLdw).
+  // Placed strictly inside verified open ground north of IGH (local center (-5, -69) -> world (-532.8, 526.0)),
+  // clearing IGH north wall by ~13 m, west road OSM-WAY-898470530 by ~40 m, and CCE by ~87 m.
+  const lakeGroup = new THREE.Group();
+  lakeGroup.name = 'IITH_IGH_Stormwater_Recharge_Lake';
+  lakeGroup.position.set(-5, 0, -69);
+  lakeGroup.userData = {
+    isLandscapeFeature: true,
+    evidenceStatus: 'OFFICIAL_SITE_VERIFIED',
+    phaseAdded: 'Phase3',
+    note: 'Stormwater storage & groundwater recharge lake adjacent to IGH (4.79 crore L network).',
+  };
+
+  // Organic curved retention basin shape (~88 m x 44 m)
+  const basinPts: Array<[number, number]> = [
+    [-42, -6], [-34, -18], [-16, -21], [4, -19], [24, -16],
+    [38, -8], [41, 4], [32, 16], [14, 20], [-8, 19],
+    [-28, 17], [-40, 9],
+  ];
+
+  // Outer stone rip-rap embankment berm
+  const bermShape = new THREE.Shape();
+  basinPts.forEach(([px, pz], idx) => {
+    const sx = px * 1.1;
+    const sy = -pz * 1.12;
+    if (idx === 0) bermShape.moveTo(sx, sy);
+    else bermShape.lineTo(sx, sy);
+  });
+  bermShape.closePath();
+
+  const innerHole = new THREE.Path();
+  basinPts.forEach(([px, pz], idx) => {
+    const sx = px * 0.96;
+    const sy = -pz * 0.96;
+    if (idx === 0) innerHole.moveTo(sx, sy);
+    else innerHole.lineTo(sx, sy);
+  });
+  innerHole.closePath();
+  bermShape.holes.push(innerHole);
+
+  const bermGeo = new THREE.ExtrudeGeometry(bermShape, {
+    depth: 0.42,
+    bevelEnabled: true,
+    bevelThickness: 0.08,
+    bevelSize: 0.25,
+    bevelSegments: 1,
+  });
+  bermGeo.rotateX(-Math.PI / 2);
+  const berm = new THREE.Mesh(bermGeo, mats.curbConcrete);
+  berm.name = 'IGH_Lake_RipRapBerm';
+  berm.position.y = 0.02;
+  berm.receiveShadow = true;
+  berm.castShadow = true;
+  lakeGroup.add(berm);
+
+  // Dark lakebed membrane under water
+  const waterShape = new THREE.Shape();
+  basinPts.forEach(([px, pz], idx) => {
+    const sx = px * 0.98;
+    const sy = -pz * 0.98;
+    if (idx === 0) waterShape.moveTo(sx, sy);
+    else waterShape.lineTo(sx, sy);
+  });
+  waterShape.closePath();
+
+  const waterGeo = new THREE.ShapeGeometry(waterShape);
+  waterGeo.rotateX(-Math.PI / 2);
+
+  const bedMesh = new THREE.Mesh(waterGeo.clone(), mats.concreteDark);
+  bedMesh.name = 'IGH_Lake_Bed';
+  bedMesh.position.y = 0.08;
+  lakeGroup.add(bedMesh);
+
+  // Reflective water plane
+  const lakeWater = new THREE.Mesh(waterGeo, mats.poolWater);
+  lakeWater.name = 'IGH_Lake_WaterSurface';
+  lakeWater.position.y = 0.28;
+  lakeWater.receiveShadow = true;
+  lakeGroup.add(lakeWater);
+
+  // Concrete stormwater overflow weir on the east edge
+  const weir = new THREE.Mesh(
+    new THREE.BoxGeometry(2.8, 0.72, 11.5),
+    mats.concreteExposed,
+  );
+  weir.name = 'IGH_Lake_OverflowWeir';
+  weir.position.set(41.5, 0.36, 1.5);
+  weir.castShadow = true;
+  weir.receiveShadow = true;
+  lakeGroup.add(weir);
+
+  // Small Deccan shoreline trees & native boulders framing the embankment
+  const shoreTrees: Array<[number, number, number]> = [
+    [-44, -14, 1.05], [-26, -24, 0.9], [16, -24, 1.1],
+    [43, -15, 0.95], [38, 19, 1.0], [-14, 24, 0.92],
+  ];
+  shoreTrees.forEach(([tx, tz, sc]) => {
+    const tTrunk = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.22 * sc, 0.32 * sc, 3.0 * sc, 7),
+      mats.trunkBark,
+    );
+    tTrunk.position.set(tx, 1.5 * sc, tz);
+    tTrunk.castShadow = true;
+    lakeGroup.add(tTrunk);
+
+    const tCrown = new THREE.Mesh(
+      new THREE.DodecahedronGeometry(2.7 * sc, 1),
+      mats.foliageCanopy,
+    );
+    tCrown.position.set(tx, 3.6 * sc, tz);
+    tCrown.scale.set(1.2, 0.75, 1.2);
+    tCrown.castShadow = true;
+    lakeGroup.add(tCrown);
+  });
+
+  const boulderSpots: Array<[number, number, number]> = [
+    [-38, 15, 1.1], [-22, -21, 0.8], [28, -18, 0.95], [32, 18, 1.2], [4, 21, 0.75],
+  ];
+  boulderSpots.forEach(([bx, bz, bs]) => {
+    const rock = new THREE.Mesh(
+      new THREE.DodecahedronGeometry(1.1 * bs, 0),
+      mats.concreteDark,
+    );
+    rock.position.set(bx, 0.42 * bs, bz);
+    rock.scale.set(1.4, 0.65, 1.0);
+    rock.rotation.y = bx * 0.4;
+    rock.castShadow = true;
+    lakeGroup.add(rock);
+  });
+
+  group.add(lakeGroup);
+
   attachBuildingHitProxy(group, 'IITH-SUP-IGH-001', 114, 16.5, 68);
   return group;
 }

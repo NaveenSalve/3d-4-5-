@@ -1,0 +1,87 @@
+Object_ID,Name,Geometry_Type,Category,Highway_Type,Sector,Start_X,Start_Z,End_X,End_Z,Length_m,Width_m,Building_Hits,In_Nav_Graph,Source_Provenance,Verification_Status
+OSM-WAY-742764917,"Old Hostel outer path",polyline_ribbon,Pedestrian,cycleway,S02,184.46,-523.01,184.46,-523.01,587.08,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742767160,"Unnamed",polyline_ribbon,Pedestrian,cycleway,S02,206.21,-618.34,233.12,-523.67,118.56,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742767161,"Unnamed",polyline_ribbon,Pedestrian,cycleway,S02,260.88,-584.46,232.90,-558.21,50.45,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742767162,"Unnamed",polyline_ribbon,Pedestrian,cycleway,S02,271.96,-524.21,260.88,-584.46,83.91,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742767163,"Unnamed",polyline_ribbon,Pedestrian,cycleway,S02,281.48,-584.53,281.43,-619.40,34.87,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742767164,"Unnamed",polyline_ribbon,Pedestrian,cycleway,S02,207.69,-559.85,172.82,-560.38,34.87,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742767165,"Unnamed",polyline_ribbon,Pedestrian,cycleway,S02,317.04,-619.91,271.52,-561.04,104.85,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-742767166,"Unnamed",polyline_ribbon,Pedestrian,cycleway,S02,317.56,-585.32,380.18,-586.14,62.63,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-982108218,"Unnamed",polyline_ribbon,Pedestrian,path,S02,197.86,-523.20,188.60,-475.13,48.95,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1258853412,"New Mess - Old Hostel",polyline_ribbon,Pedestrian,path,S02,-12.35,-585.33,172.90,-586.16,185.25,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259738767,"Hostel Circle - Old Hostel",polyline_ribbon,Pedestrian,path,S02,149.69,-499.48,166.92,-544.19,50.19,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259740229,"Old Hostel - Dry Cafteria",polyline_ribbon,Pedestrian,path,S02,194.53,-505.93,360.95,-482.72,188.19,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259741315,"Main Road - Old Hostel",polyline_ribbon,Pedestrian,path,S02,230.25,-498.02,230.92,-482.62,15.41,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259742509,"Old Hostel Footpath",polyline_ribbon,Pedestrian,path,S02,189.71,-480.88,305.03,-634.34,431.47,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746207,"Main Road IIT H Foothpath",polyline_ribbon,Pedestrian,path,S01,174.24,-451.55,169.35,-209.34,245.56,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746208,"Unnamed",polyline_ribbon,Pedestrian,path,S02,390.93,-452.78,391.23,-437.99,14.79,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746209,"Unnamed",polyline_ribbon,Pedestrian,path,S02,397.32,-478.18,669.35,-305.85,343.04,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746210,"Foothpath",polyline_ribbon,Pedestrian,path,S02,391.23,-437.99,667.22,-301.39,309.17,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746211,"Unnamed",polyline_ribbon,Pedestrian,path,S02,174.24,-451.55,243.84,-469.52,76.40,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746212,"Unnamed",polyline_ribbon,Pedestrian,footway,S01,243.18,-212.54,251.39,-470.06,287.91,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746213,"Unnamed",polyline_ribbon,Pedestrian,path,S01,243.18,-212.54,169.35,-209.34,76.68,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746214,"Unnamed",polyline_ribbon,Pedestrian,path,S02,288.67,-469.93,307.72,-471.78,19.41,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746215,"Unnamed",polyline_ribbon,Pedestrian,footway,S05,249.52,768.84,272.66,769.09,23.14,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746976,"Unnamed",polyline_ribbon,Pedestrian,footway,EXT/NH65,-310.51,1345.45,-297.65,1252.33,159.96,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746977,"Main Gate Exit",polyline_ribbon,Pedestrian,footway,EXT/NH65,-247.92,1228.22,-232.95,1365.27,163.79,11.5,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746979,"Main Road Foot Path",polyline_ribbon,Pedestrian,footway,S04,-343.61,695.39,-252.79,1214.92,545.38,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746980,"Main Road Foot Path",polyline_ribbon,Pedestrian,footway,S04,-294.48,1212.74,-375.12,724.70,512.56,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746981,"Faculty Tower Sidewalk",polyline_ribbon,Pedestrian,footway,S04,-294.48,1212.74,-375.12,724.70,513.74,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746982,"Bus Stop Footh Path",polyline_ribbon,Pedestrian,footway,S04,-307.76,1233.51,-386.89,1176.38,135.69,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746983,"Outer Ring Footpath",polyline_ribbon,Pedestrian,footway,S01,-238.40,1224.55,249.52,768.84,904.37,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746984,"Outer Ring - Old Hostel",polyline_ribbon,Pedestrian,footway,S05,249.52,768.84,288.67,-469.93,1391.02,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746985,"Faculty Tower Sidewalk",polyline_ribbon,Pedestrian,footway,S04,-252.79,1214.92,-343.61,695.39,546.35,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746986,"Faculty Tower Bus-stop crossing",polyline_ribbon,Pedestrian,footway,S04,-348.56,841.39,-333.62,841.37,14.94,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259746987,"Faculty Tower Bus-stop crossing",polyline_ribbon,Pedestrian,footway,S04,-383.34,832.81,-367.06,832.61,16.28,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259747306,"Unnamed",polyline_ribbon,Pedestrian,path,S02,316.77,-471.81,390.93,-452.78,91.74,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1259747626,"Unnamed",polyline_ribbon,Pedestrian,path,S02,230.25,-498.02,230.50,-507.43,9.41,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897148,"Main Road Foot Path",polyline_ribbon,Pedestrian,footway,S02,126.11,-465.08,136.46,-311.14,187.23,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897149,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,126.11,-465.08,20.95,-464.17,105.16,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897150,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,6.96,-464.34,-37.90,-463.83,44.86,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897151,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,-51.71,-463.99,-217.19,-463.31,165.48,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897152,"Unnamed",polyline_ribbon,Pedestrian,footway,S01,-234.62,-464.34,-373.87,-462.28,139.27,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897153,"Unnamed",polyline_ribbon,Pedestrian,footway,S05,-388.29,-462.22,-488.49,-443.86,107.39,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897154,"Unnamed",polyline_ribbon,Pedestrian,footway,S05,-501.78,-443.85,-542.57,-463.12,49.15,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897155,"Unnamed",polyline_ribbon,Pedestrian,footway,S01,-540.72,-470.91,-319.06,-520.94,286.05,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897156,"Unnamed",polyline_ribbon,Pedestrian,footway,S01,-318.33,-533.59,-316.23,-680.11,147.02,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897157,"Unnamed",polyline_ribbon,Pedestrian,footway,S01,-310.74,-691.23,-185.53,-771.35,149.38,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897158,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,-178.01,-775.90,-184.79,-1031.11,270.85,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897159,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,-181.65,-1035.96,-139.00,-1034.66,49.33,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897160,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,-135.74,-1029.10,289.68,-986.44,458.83,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897162,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,337.20,-970.64,352.51,-970.92,15.31,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897163,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,337.20,-970.64,530.00,-645.02,517.93,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897164,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,-155.39,-993.08,-71.76,-967.33,95.19,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897165,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,-62.67,-963.37,57.45,-966.91,121.75,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897166,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,67.56,-966.32,314.35,-838.43,393.62,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897167,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,314.45,-834.29,316.93,-785.42,63.35,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897168,"Unnamed",polyline_ribbon,Pedestrian,footway,S03,-155.39,-993.08,-155.48,-919.67,73.65,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897169,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,-155.87,-913.95,-143.46,-822.42,98.14,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897170,"Unnamed",polyline_ribbon,Pedestrian,footway,S01,-144.88,-814.48,-263.40,-652.04,297.30,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897171,"Acad - Hostel Circle Foot Path",polyline_ribbon,Pedestrian,footway,S02,-296.22,-642.90,189.71,-480.88,691.40,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897172,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,20.95,-464.17,20.86,-437.78,26.39,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897173,"Unnamed",polyline_ribbon,Pedestrian,footway,S02,7.23,-440.01,6.96,-464.34,24.33,2.6,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897174,"Acad Block Footpath",polyline_ribbon,Pedestrian,pedestrian,S01,12.92,-440.10,39.12,176.56,617.22,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897175,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S01,22.12,-219.71,16.47,-355.03,376.47,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897176,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S01,-32.79,-354.80,-32.92,-278.91,75.89,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897177,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S01,-92.91,-283.99,19.45,-283.77,112.36,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897178,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S02,-74.84,-354.60,14.42,-404.14,139.28,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897179,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S02,-74.95,-404.51,-102.07,-354.46,98.14,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897180,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S01,-92.64,-219.93,-90.64,-180.47,39.51,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897181,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S01,-90.64,-180.47,25.66,-135.22,141.95,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1261897182,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S01,-42.12,-139.40,-28.13,-102.83,45.73,4.2,"MSME Building",OSM_BASE,OSM Overpass (ODbL),FLAG_BLD_OVERLAP
+OSM-WAY-1261897183,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S01,-90.64,-180.47,-39.41,-105.80,139.44,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1270804261,"New Block Pedestrian Lane",polyline_ribbon,Pedestrian,pedestrian,S02,5.76,-817.08,8.60,-585.43,231.67,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1270804262,"New Mess - Acads Pedestrian Bridge",polyline_ribbon,Pedestrian,pedestrian,S02,-141.04,-566.59,-141.30,-476.21,90.38,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742430,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S04,-301.56,285.41,-536.56,251.03,274.46,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742431,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S04,-459.72,289.78,-458.35,438.16,148.39,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742432,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S05,-459.38,250.72,-463.06,70.70,180.06,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742433,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S05,-301.41,33.85,-466.93,70.77,223.04,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742434,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S05,-353.67,36.05,-382.30,-385.22,433.65,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742435,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S05,-439.20,-259.27,-377.90,-260.84,61.32,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1468742444,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S05,-463.06,70.70,-421.79,36.38,72.69,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+OSM-WAY-1469147209,"Unnamed",polyline_ribbon,Pedestrian,pedestrian,S05,-301.41,33.85,-229.07,33.98,72.34,4.2,"NONE",OSM_BASE,OSM Overpass (ODbL),PASS_IN_GLB_SOURCE_B_UNVERIFIED
+Connector_Admin_KRC,"Connector_Admin_KRC",polyline_ribbon,Named_Academic_Connector,plaza_connector,S01,93.00,44.00,88.00,36.00,9.43,10.0,"NONE","NO (Admin ent faces east N-122)",Sector 01 pathwaysBuilder.ts,PARTIAL_VISUAL_ONLY
+Connector_DoD_LHC,"Connector_DoD_LHC",polyline_ribbon,Named_Academic_Connector,plaza_connector,S01,-39.00,48.00,12.00,-12.00,83.72,4.5,"Lecture Hall Complex","NO (overlaps LHC polygon!)",Sector 01 pathwaysBuilder.ts,FLAG_BLD_OVERLAP
+Connector_KRC_LHC,"Connector_KRC_LHC",polyline_ribbon,Named_Academic_Connector,plaza_connector,S01,46.00,2.00,12.00,-13.00,37.16,5.5,"NONE","YES (PLZ-KRC-W <-> PLZ-LHC-E)",Sector 01 pathwaysBuilder.ts,PASS_IN_GLB_AND_NAV
+Connector_ResCtr_RoadToRCC,"Connector_ResCtr_RoadToRCC",polyline_ribbon,Named_Academic_Connector,plaza_connector,S01,84.00,-248.00,100.00,-236.00,20.00,4.4,"NONE","YES (DEST-IITH-AC-005 <-> N-461)",Sector 01 pathwaysBuilder.ts,PASS_IN_GLB_AND_NAV
+Connector_ResCtr_SouthSpine,"Connector_ResCtr_SouthSpine",polyline_ribbon,Named_Academic_Connector,plaza_connector,S01,58.00,-214.00,58.00,-34.00,180.00,3.6,"Department of Mathematics, Physics & Liberal Arts","NO (overlaps Math/Phys/LA polygon!)",Sector 01 pathwaysBuilder.ts,FLAG_BLD_OVERLAP

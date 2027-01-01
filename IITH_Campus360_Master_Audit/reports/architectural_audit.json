@@ -1,0 +1,45 @@
+{
+  "auditDate": "2027-01-01",
+  "photoComparisonLimitation": "Binary original photographs and side-by-side comparison PNGs could not be downloaded/rendered in this headless environment. S04/S05 assessments draw on Design_Verification_04_05/ evidence; S01-S03 rely on embedded verification metadata and geometry code inspection.",
+  "sectorAudits": {
+    "sector01": {
+      "verifiedAssets": ["IITH-AC-002 (KRC)", "IITH-AC-003 (LHC)"],
+      "partiallyVerified": ["IITH-AC-001 (Admin Block / Hall of Fame — height/floor count confirmation pending)", "IITH-AC-004 (DoD — facade details pending)"],
+      "pendingVerification": ["IITH-AC-005 (Research Centre / Complex — facade & height confirmation pending)"]
+    },
+    "sector02": {
+      "statusSummary": "Mix of VERIFIED (Old Hostels A/B/E/H, Maitreyi/Gargi, Mess A/B, amenities), PARTIALLY_VERIFIED (8 New Hostels, C/D/F/G, Kapila, Old Gym), and PENDING_VERIFICATION (Ramanuja East).",
+      "flaggedIssues": [
+        "All 8 New Hostels share uniform 10-floor / 34.5 m template parameterization — needs per-block roof/facade differentiation check.",
+        "Kapila Block wing footprint approximation requires direct plan verification.",
+        "Ramanuja duplicate (IITH-RES-NEW-02 vs IITH-RES-ADD-02) needs official identity resolution.",
+        "Mess A/B and Wet Canteen schematic detailing need photographic confirmation."
+      ]
+    },
+    "sector03": {
+      "statusSummary": "SNCC main complex and OAT marked VERIFIED; indoor arenas, cultural building, pool, and TiHAN marked PARTIALLY_VERIFIED.",
+      "flaggedIssues": [
+        "Out-of-scope research buildings (TRP, TiHAN Main, Hangar, GCS) are rendered inside Sports & Recreation sector.",
+        "SNCC sub-buildings share single parent OSM way/1242150847."
+      ]
+    },
+    "sector04": {
+      "referenceScores": { "architecturalAccuracy": 6.4, "buildingProportions": 6.9, "facadeAccuracy": 6.1, "materialAccuracy": 6.2, "roofAccuracy": 6.0, "visualRealism": 6.8 },
+      "topDiscrepancies": [
+        "CCE (IITH-SUP-CCE-001): rounded bevel roof extrusions (3.6-4.8 m) understate documented 36 curved cantilevers up to 9 m; Block E bengara red trim unverified.",
+        "TIP (IITH-SUP-TIP-001): unverified bengara red north portico (palette bleed from IGH).",
+        "Faculty Towers FT-2/FT-3: speculative terracotta/red fins deviate from documented neutral concrete/off-white framing.",
+        "IGH (IITH-SUP-IGH-001): strongest match (7.76/10); middle courtyard reflecting pool unconfirmed.",
+        "TRP (IITH-SUP-TRP-001): missing 7-block covered-walkway lab wing & fine curtain-wall mullions."
+      ]
+    },
+    "sector05": {
+      "referenceScores": { "architecturalAccuracy": 5.7, "buildingProportions": 6.5, "facadeAccuracy": 5.1, "materialAccuracy": 4.9, "roofAccuracy": 6.2, "visualRealism": 6.0 },
+      "topDiscrepancies": [
+        "Hospital (IITH-HR-HOSP-001): stylized teal fins (#1e6c78) & bright red canopy (#c0322b) deviate from JICA fair-faced exposed concrete exterior.",
+        "MSH A/B: exact floor counts (G+5/G+4) & balcony rail colors lack direct photographic confirmation.",
+        "Shed Lab 02A: low-poly 6-part shell with unverified bengara door tint."
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+AssetID,Category,Name,Sector,ENU_X,ENU_Z,Instanced,DrawCalls,Material,ClearanceStatus
+BUS-01,Shuttle Shelter,BusShelter_MainGate,S04/Gate,-306.5,1236.0,No,6,curb/darkMetal/concreteWhite/glassSkylight/woodDeck,PASS
+BUS-02,Shuttle Shelter,BusShelter_AcademicCore,S01,127.0,58.0,No,6,curb/darkMetal/concreteWhite/glassSkylight/woodDeck,PASS
+BUS-03,Shuttle Shelter,BusShelter_HostelCircle,S02,164.0,-492.0,No,6,curb/darkMetal/concreteWhite/glassSkylight/woodDeck,PASS
+WAY-01,Wayfinding Monolith,Wayfinding_MainGate,S04/Gate,-299.0,1244.0,No,4,dryStone/darkMetal/CanvasTexture,PASS
+WAY-02,Wayfinding Monolith,Wayfinding_IstharaCircle,S04,-286.0,368.0,No,4,dryStone/darkMetal/CanvasTexture,PASS
+WAY-03,Wayfinding Monolith,Wayfinding_AcademicCore,S01,56.0,42.0,No,4,dryStone/darkMetal/CanvasTexture,PASS
+WAY-04,Wayfinding Monolith,Wayfinding_HostelCircle,S02,173.0,-488.0,No,4,dryStone/darkMetal/CanvasTexture,PASS
+BNC-01..12,Plaza Bench,SiteDetailing_PlazaBenches_12,S01/S02/S04,Multi,Multi,Yes,2,woodDeck/darkMetal,PASS
+BIN-01..12,Waste Bin,SiteDetailing_WasteBins_12,S01/S02/S04/Gate,Multi,Multi,Yes,1,darkMetal,PASS
+ZEB-01,Crosswalk,ZebraCrossing_AcademicCore_Spine,S01,118.5,42.0,No,7,ZebraCrossingThermoplastic,PASS
+ZEB-02,Crosswalk,ZebraCrossing_MainGate_Approach,S04/Gate,-289.6,1265.0,No,7,ZebraCrossingThermoplastic,PASS

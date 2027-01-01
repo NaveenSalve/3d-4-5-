@@ -1,0 +1,8 @@
+Category,File,KeyCount,Notes
+MaterialLibrary,src/materials/campusMaterials.ts,32 std + 1 phys,Base OSM terrain/roads/campus environment
+MaterialLibrary,src/sector01/sector01Materials.ts,27 std,Phase 3 linear roughnessMap preserved
+MaterialLibrary,src/sector02/sector02Materials.ts,47 std,Phase 5 concRoughMap + paverRoughMap + anisotropy 8
+MaterialLibrary,src/sector03/sector03Materials.ts,45 std,Phase 5 concRoughTex + trackRoughTex + turfRoughTex + anisotropy 8
+MaterialLibrary,src/IITH_Campus360/Sector_04_Faculty_Staff_Support/models/materials.ts,24 std + 4 phys,Phase 5 concreteRoughTex + paverRoughTex + harmonized Deccan foliage
+SiteDetailing,src/IITH_Campus360/FullCampus/CampusSiteDetailing.tsx,33 units (13 groups/instanced sets),3 shelters + 4 monoliths + 12 benches + 12 bins + 2 zebra crossings
+CorridorRegistry,Preferred_Campus_Corridor_Registry.json,7 corridors + 5 named connectors,Matches src/IITH_Campus360/FullCampus/data/ copy (sha256 bed525b6d6b24c1c)

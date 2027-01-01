@@ -1,0 +1,9 @@
+TextureName,SourceFile,SourceType,Resolution,ColorSpace,Role,TargetMaterials
+concRoughMap,src/sector02/sector02Materials.ts,Procedural CanvasTexture,256x256,NoColorSpace,RoughnessMap,gmpWhitePlaster/gmpRedLouver/oldConcrete/messWall
+paverRoughMap,src/sector02/sector02Materials.ts,Procedural CanvasTexture,256x256,NoColorSpace,RoughnessMap,courtyardStone/asphalt/footpath
+concRoughTex,src/sector03/sector03Materials.ts,Procedural CanvasTexture,256x256,NoColorSpace,RoughnessMap,snccConcrete/snccRoofFold/oatConcrete
+trackRoughTex,src/sector03/sector03Materials.ts,Procedural CanvasTexture,256x256,NoColorSpace,RoughnessMap,trackSynthetic
+turfRoughTex,src/sector03/sector03Materials.ts,Procedural CanvasTexture,256x256,NoColorSpace,RoughnessMap,turfNatural
+concreteRoughTex,src/IITH_Campus360/Sector_04_Faculty_Staff_Support/models/materials.ts,Procedural CanvasTexture,256x256,NoColorSpace,RoughnessMap,concreteExposed
+paverRoughTex,src/IITH_Campus360/Sector_04_Faculty_Staff_Support/models/materials.ts,Procedural CanvasTexture,256x256,NoColorSpace,RoughnessMap,paverStone/paverWarm
+WayfindingSign_*,src/IITH_Campus360/FullCampus/CampusSiteDetailing.tsx,Procedural CanvasTexture,512x512,SRGBColorSpace,AlbedoMap,Wayfinding monolith sign faces (4)

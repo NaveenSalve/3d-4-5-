@@ -5,8 +5,10 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
 import { SECTOR_04_BUILDINGS } from './Sector_04_Faculty_Staff_Support/sector04Data';
 import { SECTOR_05_BUILDINGS } from './Sector_05_Hospital_Research/sector05Data';
-import type { LightingPreset, ProjectedLabel } from './Sector_04_Faculty_Staff_Support/types';
+import type { ProjectedLabel } from './Sector_04_Faculty_Staff_Support/types';
 import type { RouteResult } from './Sector_05_Hospital_Research/navigation';
+
+export type CampusLightingPreset = 'day' | 'golden' | 'night' | 'clay';
 import { createSector04Materials } from './Sector_04_Faculty_Staff_Support/models/materials';
 import { buildInternationalGuestHouse } from './Sector_04_Faculty_Staff_Support/models/InternationalGuestHouse';
 import { buildConventionCentre } from './Sector_04_Faculty_Staff_Support/models/ConventionCentre';
@@ -73,13 +75,14 @@ export interface Campus360SceneHandle {
   focusSectorPreset: (key: string) => void;
   exportActiveGLB: () => Promise<void>;
   exportBuildingGLB: (buildingId: string) => Promise<void>;
+  captureScreenshot: () => void;
 }
 
 interface Campus360SceneProps {
   activeSector: ActiveSectorMode;
   selectedId: string | null;
   hoveredId: string | null;
-  lighting: LightingPreset;
+  lighting: CampusLightingPreset;
   showRoads: boolean;
   showTrees: boolean;
   showLabels: boolean;
@@ -179,11 +182,12 @@ export const Campus360Scene = forwardRef<Campus360SceneHandle, Campus360ScenePro
 
     const apiRef = useRef<{
       applyCameraTarget: (pos: [number, number, number], look: [number, number, number]) => void;
-      applyLighting: (preset: LightingPreset) => void;
+      applyLighting: (preset: CampusLightingPreset) => void;
       applySectorAndVisibility: () => void;
       updateSelectionBox: (id: string | null, hoverId: string | null) => void;
       updateRouteMesh: (route: RouteResult | null) => void;
       exportTarget: (target: THREE.Object3D, filename: string) => Promise<void>;
+      capturePng: () => void;
       buildingGroups: Map<string, THREE.Group>;
       s04Root: THREE.Group;
       s05Root: THREE.Group;
@@ -231,6 +235,9 @@ export const Campus360Scene = forwardRef<Campus360SceneHandle, Campus360ScenePro
         const grp = apiRef.current?.buildingGroups.get(buildingId);
         if (!grp || !apiRef.current) return;
         await apiRef.current.exportTarget(grp, `${buildingId}.glb`);
+      },
+      captureScreenshot: () => {
+        apiRef.current?.capturePng();
       },
     }));
 
@@ -530,7 +537,7 @@ export const Campus360Scene = forwardRef<Campus360SceneHandle, Campus360ScenePro
         });
       };
 
-      const applyLighting = (preset: LightingPreset) => {
+      const applyLighting = (preset: CampusLightingPreset) => {
         const isClay = preset === 'clay';
         originalMaterials.forEach((origMat, mesh) => {
           mesh.material = isClay ? mats.clayNeutral : origMat;
@@ -545,15 +552,45 @@ export const Campus360Scene = forwardRef<Campus360SceneHandle, Campus360ScenePro
           hemiLight.color.setHex(0xbdd6ef);
           hemiLight.groundColor.setHex(0x8d836f);
           hemiLight.intensity = 0.85;
-        } else if (preset === 'sunset') {
-          scene.background = new THREE.Color(0xe6c7a8);
-          (scene.fog as THREE.Fog).color.setHex(0xe6c7a8);
-          sunLight.color.setHex(0xffb470);
-          sunLight.intensity = 2.4;
-          sunLight.position.set(-340, 102, 180);
-          hemiLight.color.setHex(0xa89ec2);
-          hemiLight.groundColor.setHex(0x6e5848);
-          hemiLight.intensity = 0.65;
+          rimLight.color.setHex(0xa4c8eb);
+          rimLight.intensity = 0.55;
+          renderer.toneMappingExposure = 1.06;
+          mats.glassFacade.emissive.setHex(0x000000);
+          mats.glassFacade.emissiveIntensity = 0;
+          mats.glassDark.emissive.setHex(0x000000);
+          mats.glassDark.emissiveIntensity = 0;
+        } else if (preset === 'golden') {
+          scene.background = new THREE.Color(0xecc29c);
+          (scene.fog as THREE.Fog).color.setHex(0xe5bd9b);
+          sunLight.color.setHex(0xffb268);
+          sunLight.intensity = 2.65;
+          sunLight.position.set(-340, 88, 175);
+          hemiLight.color.setHex(0xf4c9a2);
+          hemiLight.groundColor.setHex(0x624f42);
+          hemiLight.intensity = 0.82;
+          rimLight.color.setHex(0x9fb8db);
+          rimLight.intensity = 0.45;
+          renderer.toneMappingExposure = 1.12;
+          mats.glassFacade.emissive.setHex(0xf5b873);
+          mats.glassFacade.emissiveIntensity = 0.24;
+          mats.glassDark.emissive.setHex(0xeaa055);
+          mats.glassDark.emissiveIntensity = 0.18;
+        } else if (preset === 'night') {
+          scene.background = new THREE.Color(0x0e1624);
+          (scene.fog as THREE.Fog).color.setHex(0x101928);
+          sunLight.color.setHex(0x8db0e6);
+          sunLight.intensity = 0.78;
+          sunLight.position.set(-180, 220, -160);
+          hemiLight.color.setHex(0x2a3f66);
+          hemiLight.groundColor.setHex(0x1b1e24);
+          hemiLight.intensity = 0.58;
+          rimLight.color.setHex(0x476a9c);
+          rimLight.intensity = 0.35;
+          renderer.toneMappingExposure = 0.98;
+          mats.glassFacade.emissive.setHex(0xffd28a);
+          mats.glassFacade.emissiveIntensity = 0.52;
+          mats.glassDark.emissive.setHex(0xf5ba68);
+          mats.glassDark.emissiveIntensity = 0.42;
         } else {
           scene.background = new THREE.Color(0xe8e9ec);
           (scene.fog as THREE.Fog).color.setHex(0xe8e9ec);
@@ -563,6 +600,13 @@ export const Campus360Scene = forwardRef<Campus360SceneHandle, Campus360ScenePro
           hemiLight.color.setHex(0xf2f4f7);
           hemiLight.groundColor.setHex(0x9a9c9f);
           hemiLight.intensity = 1.0;
+          rimLight.color.setHex(0xd4d8de);
+          rimLight.intensity = 0.4;
+          renderer.toneMappingExposure = 1.02;
+          mats.glassFacade.emissive.setHex(0x000000);
+          mats.glassFacade.emissiveIntensity = 0;
+          mats.glassDark.emissive.setHex(0x000000);
+          mats.glassDark.emissiveIntensity = 0;
         }
         requestRender();
       };
@@ -683,6 +727,21 @@ export const Campus360Scene = forwardRef<Campus360SceneHandle, Campus360ScenePro
         });
       };
 
+      const capturePng = () => {
+        renderer.render(scene, camera);
+        const dataUrl = renderer.domElement.toDataURL('image/png');
+        const mode = stateRef.current.activeSector;
+        const filename = `IITH_Campus360_${mode}_${stateRef.current.lighting}.png`;
+        const a = document.createElement('a');
+        a.href = dataUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        stateRef.current.onExportStatus?.(`Saved ${filename}`);
+        window.setTimeout(() => stateRef.current.onExportStatus?.(null), 2400);
+      };
+
       apiRef.current = {
         applyCameraTarget,
         applyLighting,
@@ -690,6 +749,7 @@ export const Campus360Scene = forwardRef<Campus360SceneHandle, Campus360ScenePro
         updateSelectionBox,
         updateRouteMesh,
         exportTarget,
+        capturePng,
         buildingGroups,
         s04Root,
         s05Root,

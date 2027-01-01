@@ -1,0 +1,48 @@
+{
+  "auditDate": "2027-01-01",
+  "scale": "0-10 (never awarded 10/10 without direct live WebGL & multi-angle photographic verification)",
+  "domainScores": {
+    "geographical": {
+      "overall": 4.6,
+      "individualSectorAlignment": { "S01": 8.6, "S02": 8.2, "S03": 7.6, "S04": 2.4, "S05": 2.8 },
+      "overallCampusAlignment": 4.2,
+      "buildingPosition": 4.5,
+      "footprintMatching": 5.2
+    },
+    "architectural": {
+      "overall": 6.3,
+      "buildingMassing": 7.0,
+      "facade": 5.8,
+      "roof": 6.2,
+      "materials": 5.8,
+      "buildingDetail": 6.4
+    },
+    "functional": {
+      "overall": 7.1,
+      "sectorSwitching": 8.4,
+      "search": 6.6,
+      "locationMarkers": 7.0,
+      "navigation": 6.9,
+      "routeValidity": 6.6
+    },
+    "technical": {
+      "overall": 7.4,
+      "glbIntegrity": 7.2,
+      "threeJsRendering": 8.2,
+      "performance": 6.2,
+      "memoryManagement": 7.8,
+      "desktopCompatibility": 8.0,
+      "mobileCompatibility": 6.8
+    },
+    "visual": {
+      "overall": 6.8,
+      "realWorldResemblance": 6.4,
+      "environmentalCompleteness": 6.9,
+      "lighting": 8.0,
+      "materials": 6.2,
+      "overallPresentation": 6.7
+    }
+  },
+  "overallMasterScore": 6.44,
+  "verdict": "NOT_YET_READY_FOR_SINGLE_CANVAS_RELEASE — Resolve Phase 1 (S04/S05 OSM geo-registration, S03 TRP/TiHAN scope cleanup, duplicate TRP/Pool/Ramanuja) first."
+}

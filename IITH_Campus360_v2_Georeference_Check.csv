@@ -1,0 +1,16 @@
+Control_Point_ID,Name,Sector_Region,Source_Lat_Deg,Source_Lon_Deg,Standard_ENU_East_m,Standard_ENU_North_m,Expected_App_X_m,Expected_App_Z_m,Actual_Model_X_m,Actual_Model_Z_m,Axis_Transform,Err_X_m,Err_Z_m,Total_Error_m,Status
+IITH-LOC-059,"Main Gate (NH-65 Entrance)","Gate",17.5812300,78.1208410,-305.31,-1224.88,-305.31,1224.88,-305.21,1224.93,"X=+East; Y=+Up; Z=-North",0.097,0.048,0.108,PASS
+IITH-LOC-047,"Knowledge Research Centre","Library",17.5922820,78.1244830,81.28,-1.69,81.28,1.69,81.23,1.71,"X=+East; Y=+Up; Z=-North",-0.046,0.017,0.049,PASS
+IITH-LOC-001,"Academic Block A","Academic",17.5946590,78.1233090,-43.34,261.38,-43.34,-261.38,-43.33,-261.39,"X=+East; Y=+Up; Z=-North",0.009,-0.007,0.012,PASS
+IITH-LOC-061,"Hostel Circle","Admin",17.5967850,78.1254340,182.22,496.68,182.22,-496.68,182.17,-496.70,"X=+East; Y=+Up; Z=-North",-0.050,-0.020,0.054,PASS
+IITH-LOC-007,"Girls Hostel Block I - maitreyi","Hostel",17.5962190,78.1257120,211.73,434.04,211.73,-434.04,211.67,-434.02,"X=+East; Y=+Up; Z=-North",-0.059,0.017,0.061,PASS
+IITH-LOC-053,"Sarabhai Hostel","Hostel",17.5988540,78.1230130,-74.76,725.67,-74.76,-725.67,-74.75,-725.66,"X=+East; Y=+Up; Z=-North",0.008,0.008,0.012,PASS
+IITH-LOC-045,"Sports and Cultural Complex","Sports",17.6019080,78.1236580,-6.29,1063.67,-6.29,-1063.67,-6.34,-1063.74,"X=+East; Y=+Up; Z=-North",-0.046,-0.068,0.082,PASS
+IITH-LOC-062,"TiHAN Autonomous Navigation Testbed","Research",17.6013930,78.1265220,297.71,1006.67,297.71,-1006.67,297.62,-1006.71,"X=+East; Y=+Up; Z=-North",-0.087,-0.036,0.094,PASS
+IITH-LOC-044,"Convention Center","Academic",17.5877790,78.1199310,-401.90,-500.07,-401.90,500.07,-401.75,500.08,"X=+East; Y=+Up; Z=-North",0.149,0.014,0.150,PASS
+IITH-LOC-042,"IITH Hospital","Admin",17.5875180,78.1240690,37.33,-528.95,37.33,528.95,37.33,528.98,"X=+East; Y=+Up; Z=-North",-0.001,0.027,0.027,PASS
+IITH-LOC-021,"FACULTY TOWER","Residential",17.5848470,78.1210650,-281.53,-824.57,-281.53,824.57,-281.45,824.59,"X=+East; Y=+Up; Z=-North",0.080,0.022,0.083,PASS
+IITH-LOC-040,"International Guest House","Residential",17.5869220,78.1187430,-528.00,-594.92,-528.00,594.92,-527.84,594.95,"X=+East; Y=+Up; Z=-North",0.160,0.034,0.164,PASS
+IITH-LOC-020,"Campus Structure 20","Academic",17.5964110,78.1271490,364.26,455.29,364.26,-455.29,364.10,-455.25,"X=+East; Y=+Up; Z=-North",-0.160,0.037,0.164,PASS
+SUPPLIED-REF,"User Supplied Reference (near Girls Hostel I - maitreyi)","Reference",17.5961880,78.1252420,161.84,430.61,161.84,-430.61,161.79,-430.62,"X=+East; Y=+Up; Z=-North",-0.050,-0.014,0.052,PASS
+ORIGIN,"OSM way/305851274 Campus Centroid","Origin",17.5922973,78.1237173,0.00,0.00,0.00,0.00,0.00,0.00,"X=+East; Y=+Up; Z=-North",0.000,0.000,0.000,PASS
